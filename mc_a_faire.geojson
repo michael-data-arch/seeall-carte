@@ -201,8 +201,8 @@
    },
    "properties": {
     "name": "FRA01800065 — CELON_A71",
-    "description": "**Numéro de Work Order** : WO-247295\n**État du WO** : Devis Envoyé\n**Travaux à réaliser** : Présence importante de lierres et de nombreux arbustes sur le site. Une intervention de débroussaillage, de taille et de maîtrise de la végétation est à prévoir dans le cadre de l’entretien des espaces verts.\n**Scope de maintenance** : EV - Espaces Verts\n**Priorité** : P4\n**Date de planification** : 2026-12-04\n**Verdict d'autonomie** : autonome\n**Motif du verdict** : clé électronique ILOQ ou ABLOY\n**Numéro de DAS** : DAS-N0269116\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-01\n**Fin de validité** : 2026-12-02\n**Délai de prévenance** : non renseigné par TOTEM\n**Origine de la DAS** : airtable\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : L K\n**Date de la déclaration** : 2026-11-30\n**Provenance du repère** : airtable\n**Numéro de département** : 18\n**Nom du site** : CELON_A71\n**Coordonnées** : 46.894696, 2.414810\n[[https://www.google.com/maps?q=46.894696,2.414810|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=46.894696,2.414810|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=46.9356,2.39866|Déchèterie de Levet (Levet, 4.7 km)]] — 0248606689\n[[https://www.google.com/maps?q=46.8679,2.30169|Déchèterie de Venesmes (Venesmes, 9.1 km)]] — 0248606690\n[[https://www.google.com/maps?q=46.8056,2.36593|Déchèterie de Vallenay (Vallenay, 10.6 km)]] — 0248606689\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@46.894696,2.414810,12z|Toutes les déchèteries autour du site 🗑️]]\n**Pièces jointes du WO** (4) :\n[[https://drive.google.com/file/d/1FaU4_3mjZD_hqMLw1SCMS2iSNDW5RNBP/view|{{https://drive.google.com/thumbnail?id=1FaU4_3mjZD_hqMLw1SCMS2iSNDW5RNBP&sz=w200}}]] [[https://drive.google.com/file/d/1jlCVkZ_dfQ6CFbMukt_oEGAD6X-5c5E6/view|{{https://drive.google.com/thumbnail?id=1jlCVkZ_dfQ6CFbMukt_oEGAD6X-5c5E6&sz=w200}}]] [[https://drive.google.com/file/d/1nScbuGXRA_HDUmHuY-8wckOA17k_2DYZ/view|{{https://drive.google.com/thumbnail?id=1nScbuGXRA_HDUmHuY-8wckOA17k_2DYZ&sz=w200}}]] [[https://drive.google.com/file/d/1XcU2edugHDJ3e01AUZjRkmH6y-G0TGaX/view|{{https://drive.google.com/thumbnail?id=1XcU2edugHDJ3e01AUZjRkmH6y-G0TGaX&sz=w200}}]]\n[[https://drive.google.com/drive/folders/1T3bfXYW32v20a8GsL0-_V3bV1jp9Ik9O|📁 Toutes les pièces (4)]]\n**Parties liées** :\nMarie Cecile DESDIONS — Bailleur, Contact Bailleur (Migration GID part2) — 0248253237\n\n**Fiche d'accès**\nDigicode: NON\nBadge: NON\nBoite à clés: Non\nPortail / Portillon:\nDélais de prévenance:\nAccès autonome ? Oui\n\nAccès équipement(s):\nBadge:\nClés: Clé électronique ABLOY\nCadenas:\n\nAccès aérien(s):\nDigicode:\nBadge:\nClés: Clé électronique ABLOY\nCadenas:\n\nCommentaire d'accès: 02/06/2026 M cockpit O+M\nSite en accès libre",
-    "etat_wo": "Devis Envoyé",
+    "description": "**Numéro de Work Order** : WO-247295\n**État du WO** : Travaux planifiés\n**Travaux à réaliser** : Présence importante de lierres et de nombreux arbustes sur le site. Une intervention de débroussaillage, de taille et de maîtrise de la végétation est à prévoir dans le cadre de l’entretien des espaces verts.\n**Scope de maintenance** : EV - Espaces Verts\n**Priorité** : P4\n**Date de planification** : 2026-12-04\n**Verdict d'autonomie** : autonome\n**Motif du verdict** : clé électronique ILOQ ou ABLOY\n**Numéro de DAS** : DAS-N0269116\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-01\n**Fin de validité** : 2026-12-02\n**Délai de prévenance** : non renseigné par TOTEM\n**Origine de la DAS** : airtable\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : L K\n**Date de la déclaration** : 2026-11-30\n**Provenance du repère** : airtable\n**Numéro de département** : 18\n**Nom du site** : CELON_A71\n**Coordonnées** : 46.894696, 2.414810\n[[https://www.google.com/maps?q=46.894696,2.414810|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=46.894696,2.414810|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=46.9356,2.39866|Déchèterie de Levet (Levet, 4.7 km)]] — 0248606689\n[[https://www.google.com/maps?q=46.8679,2.30169|Déchèterie de Venesmes (Venesmes, 9.1 km)]] — 0248606690\n[[https://www.google.com/maps?q=46.8056,2.36593|Déchèterie de Vallenay (Vallenay, 10.6 km)]] — 0248606689\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@46.894696,2.414810,12z|Toutes les déchèteries autour du site 🗑️]]\n**Pièces jointes du WO** (4) :\n[[https://drive.google.com/file/d/1FaU4_3mjZD_hqMLw1SCMS2iSNDW5RNBP/view|{{https://drive.google.com/thumbnail?id=1FaU4_3mjZD_hqMLw1SCMS2iSNDW5RNBP&sz=w200}}]] [[https://drive.google.com/file/d/1jlCVkZ_dfQ6CFbMukt_oEGAD6X-5c5E6/view|{{https://drive.google.com/thumbnail?id=1jlCVkZ_dfQ6CFbMukt_oEGAD6X-5c5E6&sz=w200}}]] [[https://drive.google.com/file/d/1nScbuGXRA_HDUmHuY-8wckOA17k_2DYZ/view|{{https://drive.google.com/thumbnail?id=1nScbuGXRA_HDUmHuY-8wckOA17k_2DYZ&sz=w200}}]] [[https://drive.google.com/file/d/1XcU2edugHDJ3e01AUZjRkmH6y-G0TGaX/view|{{https://drive.google.com/thumbnail?id=1XcU2edugHDJ3e01AUZjRkmH6y-G0TGaX&sz=w200}}]]\n[[https://drive.google.com/drive/folders/1T3bfXYW32v20a8GsL0-_V3bV1jp9Ik9O|📁 Toutes les pièces (4)]]\n**Parties liées** :\nMarie Cecile DESDIONS — Bailleur, Contact Bailleur (Migration GID part2) — 0248253237\n\n**Fiche d'accès**\nDigicode: NON\nBadge: NON\nBoite à clés: Non\nPortail / Portillon:\nDélais de prévenance:\nAccès autonome ? Oui\n\nAccès équipement(s):\nBadge:\nClés: Clé électronique ABLOY\nCadenas:\n\nAccès aérien(s):\nDigicode:\nBadge:\nClés: Clé électronique ABLOY\nCadenas:\n\nCommentaire d'accès: 02/06/2026 M cockpit O+M\nSite en accès libre",
+    "etat_wo": "Travaux planifiés",
     "origine": "airtable",
     "nom_site": "CELON_A71",
     "wo": "WO-247295",
@@ -270,6 +270,38 @@
      "iconClass": "LargeCircle",
      "iconSize": 32,
      "iconUrl": "E"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.478005,
+     48.408438
+    ]
+   },
+   "properties": {
+    "name": "FRA02900077 — BREST_KERINOU",
+    "description": "**Numéro de Work Order** : WO-247893\n**État du WO** : Activé\n**Travaux à réaliser** : Lierre partout sur le grillage, branches sur l'antenne (prévoir élagage)\n**Scope de maintenance** : EV - Espaces Verts\n**Priorité** : Travaux Programmés\n**Verdict d'autonomie** : autonome\n**Motif du verdict** : clé électronique ILOQ ou ABLOY\n**Délai de prévenance** : 1 jour\n**Provenance du repère** : airtable\n**Numéro de département** : 29\n**Nom du site** : BREST_KERINOU\n**Coordonnées** : 48.408438, -4.478005\n[[https://www.google.com/maps?q=48.408438,-4.478005|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.408438,-4.478005|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=48.4946,-4.48922|Déchèterie de Bourg Blanc (Bourg-Blanc, 9.6 km)]]\n[[https://www.google.com/maps?q=48.462,-4.58026|Déchèterie de Milizac (Milizac*, 9.6 km)]]\n[[https://www.google.com/maps?q=48.5173,-4.43904|Déchèterie de Plabennec (Plabennec, 12.4 km)]] — 0614715657\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@48.408438,-4.478005,12z|Toutes les déchèteries autour du site 🗑️]]\n**Pièces jointes du WO** (3) :\n[[https://drive.google.com/file/d/13CuVL_cSINq_wnR8ZanVpnEPiu-qBlXJ/view|{{https://drive.google.com/thumbnail?id=13CuVL_cSINq_wnR8ZanVpnEPiu-qBlXJ&sz=w200}}]] [[https://drive.google.com/file/d/1RZIg_oSBSGj10cS9CKwiY8qk0ufD3bYH/view|{{https://drive.google.com/thumbnail?id=1RZIg_oSBSGj10cS9CKwiY8qk0ufD3bYH&sz=w200}}]] [[https://drive.google.com/file/d/1AKqx3cxPKKsEiSPTlGF1ety7QaBlMfYQ/view|{{https://drive.google.com/thumbnail?id=1AKqx3cxPKKsEiSPTlGF1ety7QaBlMfYQ&sz=w200}}]]\n[[https://drive.google.com/drive/folders/1NEr0ayxSrRqHO43hABqlYshghq-KYxMc|📁 Toutes les pièces (3)]]\n**Parties liées** :\nVILLE DE BREST — Bailleur, Contact Bailleur (Migration GID part3) — 0298335050 — conforme le 2026-01-26\n\n**Fiche d'accès**\nDigicode: NON Badge: NON Boite à clés: Oui Portail / Portillon: Non Délais de prévenance: 1.0 Accès autonome ? Non Accès équipement(s): Badge: Clés: Cadenas: Accès aérien(s): Digicode: Badge: Clés: Clé électronique ABLOY Cadenas: Commentaire d'accès: 23/07/2026 Cockpit O+M / A DAS obligatoire à faire par téléphone au 0673181781 Délai de prévenance : 24h Présence d'un nouveau grillage, l'ouverture du portail se fait par l'opérateur de Kerzu à contacter sur site au 0673181781",
+    "etat_wo": "Activé",
+    "origine": "airtable",
+    "nom_site": "BREST_KERINOU",
+    "wo": "WO-247893",
+    "travaux": "Lierre partout sur le grillage, branches sur l'antenne (prévoir élagage)",
+    "priorite": "Travaux Programmés",
+    "scope": "EV - Espaces Verts",
+    "departement": "29",
+    "acces_detail": "Digicode: NON Badge: NON Boite à clés: Oui Portail / Portillon: Non Délais de prévenance: 1.0 Accès autonome ? Non Accès équipement(s): Badge: Clés: Cadenas: Accès aérien(s): Digicode: Badge: Clés: Clé électronique ABLOY Cadenas: Commentaire d'accès: 23/07/2026 Cockpit O+M / A DAS obligatoire à faire par téléphone au 0673181781 Délai de prévenance : 24h Présence d'un nouveau grillage, l'ouverture du portail se fait par l'opérateur de Kerzu à contacter sur site au 0673181781",
+    "calque": "mc",
+    "code_fra": "FRA02900077",
+    "das_prevenance": "1 jour",
+    "acces_autonome": "autonome",
+    "acces_motif": "clé électronique ILOQ ou ABLOY",
+    "_umap_options": {
+     "color": "#DC2626",
+     "iconClass": "Drop"
     }
    }
   },
@@ -417,6 +449,41 @@
      "color": "#15803D",
      "iconClass": "Drop",
      "iconUrl": "Ro"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.449296,
+     46.880848
+    ]
+   },
+   "properties": {
+    "name": "FRA03600071 — BUZANCAIS",
+    "description": "**Numéro de Work Order** : WO-247921\n**État du WO** : Activé\n**Travaux à réaliser** : Demande bailleur\n\nPrendre en charge le nettoyage du site , l'espace vert\n**Scope de maintenance** : EVT - Environnement Technique\n**Priorité** : P4\n**Verdict d'autonomie** : autonome\n**Motif du verdict** : clé électronique ILOQ ou ABLOY\n**Numéro de DAS** : DAS-N0226982\n**Statut de la DAS** : Acceptée\n**Délai de prévenance** : non renseigné par TOTEM\n**Origine de la DAS** : ensio\n**Provenance du repère** : airtable\n**Numéro de département** : 36\n**Nom du site** : BUZANCAIS\n**Coordonnées** : 46.880848, 1.449296\n[[https://www.google.com/maps?q=46.880848,1.449296|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=46.880848,1.449296|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=46.9939,1.59487|Déchèterie de Levroux (Levroux, 16.7 km)]] — 0254229028\n[[https://www.google.com/maps?q=47.0341,1.35161|Déchèterie de Heugnes (Heugnes, 18.6 km)]] — 0254390020\n[[https://www.google.com/maps?q=46.8124,1.20248|Déchèterie de Saint Michel en Brenne (Saint-Michel-en-Brenne, 20.3 km)]] — 0254381103\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@46.880848,1.449296,12z|Toutes les déchèteries autour du site 🗑️]]\n**Parties liées** :\nGFA LES BORNAIS — Bailleur, Contact Bailleur (Migration GID part4) — 0254841334\n\n**Fiche d'accès**\nDigicode: Badge: Boite à clés: Non Portail / Portillon: Electronique - ABLOY Délais de prévenance: Accès autonome ? Oui Accès équipement(s): Badge: Clés: Clé mécanique Cadenas: Cadenas à code Accès aérien(s): Digicode: NON Badge: Clés: Cadenas: Commentaire d'accès: 23/04/2026 M cockpit O+M *Après confirmation auprès de l'ancien propriétaire Mr Thierry (06 62 42 13 34), le site a été acheté et appartient à TOTEM en 2025. *Par courtoisie, merci de prévenir M. Thierry (06 62 42 13 34) au moins 3 jours à l’avance pour tout gros travaux nécessitant des engins.",
+    "etat_wo": "Activé",
+    "origine": "airtable",
+    "nom_site": "BUZANCAIS",
+    "wo": "WO-247921",
+    "travaux": "Demande bailleur\n\nPrendre en charge le nettoyage du site , l'espace vert",
+    "priorite": "P4",
+    "scope": "EVT - Environnement Technique",
+    "departement": "36",
+    "acces_detail": "Digicode: Badge: Boite à clés: Non Portail / Portillon: Electronique - ABLOY Délais de prévenance: Accès autonome ? Oui Accès équipement(s): Badge: Clés: Clé mécanique Cadenas: Cadenas à code Accès aérien(s): Digicode: NON Badge: Clés: Cadenas: Commentaire d'accès: 23/04/2026 M cockpit O+M *Après confirmation auprès de l'ancien propriétaire Mr Thierry (06 62 42 13 34), le site a été acheté et appartient à TOTEM en 2025. *Par courtoisie, merci de prévenir M. Thierry (06 62 42 13 34) au moins 3 jours à l’avance pour tout gros travaux nécessitant des engins.",
+    "das_numero": "DAS-N0226982",
+    "das_statut": "Acceptée",
+    "das_provenance": "ensio",
+    "calque": "mc",
+    "code_fra": "FRA03600071",
+    "das_prevenance": "non renseigné par TOTEM",
+    "acces_autonome": "autonome",
+    "acces_motif": "clé électronique ILOQ ou ABLOY",
+    "_umap_options": {
+     "color": "#DC2626",
+     "iconClass": "Drop"
     }
    }
   },
@@ -635,9 +702,9 @@
    },
    "properties": {
     "name": "FRA04100023 — SAINT_OUEN_ZI",
-    "description": "**Numéro de Work Order** : WO-235539\n**État du WO** : Devis Envoyé\n**Travaux à réaliser** : Action\n\n_ Réaliser les travaux\n_ Refaire le DIUO\n\nReprendre le DIUO, mais il est nécessaire que les travaux pour les escaliers soient réalisés\n\nModifications des accès.\n\n• Travaux de maintenance ZT, l’accès se fera rue Jacques Cœur (Portillon installé à ce jour sans escalier) CRI en PJ.\nPour information : DP en cours pour l’installation d’un escalier.\n\n• Accès nacelle par la Rue Bergson\nPour information : MAJ DIUO en cours.\n**Scope de maintenance** : EVT - Environnement Technique\n**Priorité** : Travaux Programmés\n**Date de planification** : 2026-12-22\n**État de consignation du site** : Consigne Particulière\n**Verdict d'autonomie** : autonome\n**Motif du verdict** : clé électronique ILOQ ou ABLOY\n**Délai de prévenance** : 2 jours\n**Auteur de la déclaration** : Michael\n**Date de la déclaration** : 2026-10-19\n**Provenance du repère** : ensio\n**Numéro de département** : 41\n**Nom du site** : SAINT_OUEN_ZI\n**Coordonnées** : 47.805272, 1.082545\n[[https://www.google.com/maps?q=47.805272,1.082545|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.805272,1.082545|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.8224,1.07877|Déchèterie de Saint-ouen (Saint-Ouen, 1.9 km)]] — 0254732566\n[[https://www.google.com/maps?q=47.7756,1.07245|Déchèterie de Vendôme (Vendôme, 3.4 km)]]\n[[https://www.google.com/maps?q=47.781,1.02944|Déchèterie de Naveil (Naveil, 4.8 km)]] — 0254732539\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.805272,1.082545,12z|Toutes les déchèteries autour du site 🗑️]]\n**Contacts d'accès** :\nDelory — Accès, Propriétaire — 254771283 — à prévenir\n**Parties liées** :\nAlain DELORY — Bailleur, Contact Bailleur (Migration GID part2) — 0611155774\n\n**Fiche d'accès**\nDigicode: NON Badge: Boite à clés: Portail / Portillon: Electronique Délais de prévenance: 2.0 Accès autonome ? Oui Accès équipement(s): Badge: Clés: Clé électronique ABLOY Cadenas: Accès aérien(s): Digicode: Badge: Clés: Clé électronique ABLOY Cadenas: Commentaire d'accès: 20/05/26 cockpit O+M Ta mise en place d’une chaîne abus et d’un cadenas à code 4114 sur le portillon ZT -Travaux de maintenance ZT, l’accès se fera rue Jacques Cœur (Portillon installé à ce jour sans escalier) Pas besoin de prévenance -Accès nacelle par la Rue Bergson *Uniquement pour une intervention par nacelle, merci de contacter et demander l’autorisation à - Valentin Vioux : 0698572444 - Alex Common : 0665269266 contact@amtps.fr",
+    "description": "**Numéro de Work Order** : WO-235539\n**État du WO** : Travaux planifiés\n**Travaux à réaliser** : Action\n\n_ Réaliser les travaux\n_ Refaire le DIUO\n\nReprendre le DIUO, mais il est nécessaire que les travaux pour les escaliers soient réalisés\n\nModifications des accès.\n\n• Travaux de maintenance ZT, l’accès se fera rue Jacques Cœur (Portillon installé à ce jour sans escalier) CRI en PJ.\nPour information : DP en cours pour l’installation d’un escalier.\n\n• Accès nacelle par la Rue Bergson\nPour information : MAJ DIUO en cours.\n**Scope de maintenance** : EVT - Environnement Technique\n**Priorité** : Travaux Programmés\n**Date de planification** : 2026-12-22\n**État de consignation du site** : Consigne Particulière\n**Verdict d'autonomie** : autonome\n**Motif du verdict** : clé électronique ILOQ ou ABLOY\n**Délai de prévenance** : 2 jours\n**Auteur de la déclaration** : Michael\n**Date de la déclaration** : 2026-10-19\n**Provenance du repère** : ensio\n**Numéro de département** : 41\n**Nom du site** : SAINT_OUEN_ZI\n**Coordonnées** : 47.805272, 1.082545\n[[https://www.google.com/maps?q=47.805272,1.082545|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.805272,1.082545|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.8224,1.07877|Déchèterie de Saint-ouen (Saint-Ouen, 1.9 km)]] — 0254732566\n[[https://www.google.com/maps?q=47.7756,1.07245|Déchèterie de Vendôme (Vendôme, 3.4 km)]]\n[[https://www.google.com/maps?q=47.781,1.02944|Déchèterie de Naveil (Naveil, 4.8 km)]] — 0254732539\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.805272,1.082545,12z|Toutes les déchèteries autour du site 🗑️]]\n**Contacts d'accès** :\nDelory — Accès, Propriétaire — 254771283 — à prévenir\n**Parties liées** :\nAlain DELORY — Bailleur, Contact Bailleur (Migration GID part2) — 0611155774\n\n**Fiche d'accès**\nDigicode: NON Badge: Boite à clés: Portail / Portillon: Electronique Délais de prévenance: 2.0 Accès autonome ? Oui Accès équipement(s): Badge: Clés: Clé électronique ABLOY Cadenas: Accès aérien(s): Digicode: Badge: Clés: Clé électronique ABLOY Cadenas: Commentaire d'accès: 20/05/26 cockpit O+M Ta mise en place d’une chaîne abus et d’un cadenas à code 4114 sur le portillon ZT -Travaux de maintenance ZT, l’accès se fera rue Jacques Cœur (Portillon installé à ce jour sans escalier) Pas besoin de prévenance -Accès nacelle par la Rue Bergson *Uniquement pour une intervention par nacelle, merci de contacter et demander l’autorisation à - Valentin Vioux : 0698572444 - Alex Common : 0665269266 contact@amtps.fr",
     "origine": "ensio",
-    "etat_wo": "Devis Envoyé",
+    "etat_wo": "Travaux planifiés",
     "nom_site": "SAINT_OUEN_ZI",
     "declare_par": "Michael",
     "declare_le": "2026-10-19",
@@ -655,7 +722,7 @@
     "acces_autonome": "autonome",
     "acces_motif": "clé électronique ILOQ ou ABLOY",
     "_umap_options": {
-     "color": "#2563EB",
+     "color": "#F59E0B",
      "iconClass": "LargeCircle",
      "iconSize": 32
     }
@@ -672,7 +739,7 @@
    },
    "properties": {
     "name": "FRA04100084 — BLOIS_CHT_LABORDE",
-    "description": "**Numéro de Work Order** : WO-247184\n**État du WO** : VT planifiée\n**Travaux à réaliser** : La palissade autour de la ZT bouge, La planche au niveau de la serrure est décollée\nImpossible de verrouiller la BAC les clés sont trop grande\nUne câblette tendu au niveau du chemin de câble est arracher\n\nMerci de remettre en conformité ces remontées MP\n**Scope de maintenance** : EVT - Environnement Technique\n**Priorité** : Travaux Programmés\n**Date de planification** : 2026-12-14\n**État de consignation du site** : Consigne Particulière\n**Verdict d'autonomie** : non_autonome\n**Motif du verdict** : intervention accompagnée\n**Délai de prévenance** : 10 jours\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : Manu\n**Date de la déclaration** : 2026-11-20\n**Provenance du repère** : ensio\n**Adresse du site** : Rue de l Eglise 41260 LA CHAUSSEE SAINT VICTOR\n**Numéro de département** : 41\n**Nom du site** : BLOIS_CHT_LABORDE\n**Coordonnées** : 47.615506, 1.368147\n[[https://www.google.com/maps?q=47.615506,1.368147|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.615506,1.368147|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.6027,1.44497|Déchèterie de Huisseau sur Cosson (Huisseau-sur-Cosson, 5.9 km)]] — 0254746253\n[[https://www.google.com/maps?q=47.6451,1.4539|Déchèterie de Montlivault (Montlivault, 7.2 km)]] — 0254746253\n[[https://www.google.com/maps?q=47.566,1.44983|Déchèterie de Mont Près Chambord (Mont-près-Chambord, 8.2 km)]] — 0254746253\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.615506,1.368147,12z|Toutes les déchèteries autour du site 🗑️]]\n**Pièces jointes du WO** (6) :\n[[https://drive.google.com/file/d/1NJmhOS62zzhJeCol5b1F5zpIotzTvk7o/view|{{https://drive.google.com/thumbnail?id=1NJmhOS62zzhJeCol5b1F5zpIotzTvk7o&sz=w200}}]] [[https://drive.google.com/file/d/1A-ecUkal8FAyaHxISJllqC_DeErFim3T/view|{{https://drive.google.com/thumbnail?id=1A-ecUkal8FAyaHxISJllqC_DeErFim3T&sz=w200}}]] [[https://drive.google.com/file/d/1Evdn7825QFVox_fUPNE2-mvz2ryAv8cv/view|{{https://drive.google.com/thumbnail?id=1Evdn7825QFVox_fUPNE2-mvz2ryAv8cv&sz=w200}}]] [[https://drive.google.com/file/d/1FxzRXVT5XEXMt48-zeaODEZlfeOuue-b/view|{{https://drive.google.com/thumbnail?id=1FxzRXVT5XEXMt48-zeaODEZlfeOuue-b&sz=w200}}]]\n[[https://drive.google.com/drive/folders/12X4287Xkz6lSsXLuxPFscsUZ4RwXT_Ww|📁 Toutes les pièces (6)]]\n**Contacts d'accès** :\nAutre contact — Accès — 673938845\nCOMMUNE LA CHAUSSEE ST VICTOR — Accès, Mairie — 254554036 — à prévenir — conforme le 2025-11-18\nEtienne Regnier — Accès — 254554040\nFrancis M. Richaume — Accès — 02 54 55 40 33 — à prévenir — conforme le 2026-03-11\n**Parties liées** :\nCOMMUNE LA CHAUSSEE ST VICTOR — Bailleur, Contact Bailleur (Migration GID part3) — 02 54 55 4040 — conforme le 2025-12-10\n\n**Fiche d'accès**\nDigicode: Badge: Boite à clés: Oui Portail / Portillon: Mécanique Délais de prévenance: 10.0 Accès autonome ? Non Accès équipement(s): Badge: Clés: Clé mécanique Cadenas: Accès aérien(s): Digicode: Badge: Clés: Clé bailleur Cadenas: Commentaire d'accès: 11/03/26: Cockpit O+M / P Accès avec prévenance et accompagnement. Prévenir 10 jours à l’avance à s.technique.mairie@lcsv.fr , à l’attention de M. Francis Richaume, en précisant les heures d’intervention, afin qu’il puisse ouvrir l’accès au moment indiqué. Contact bailleur : Francis Richaume – 02 54 55 40 33 / 06 37 70 40 70.",
+    "description": "**Numéro de Work Order** : WO-247184\n**État du WO** : VT planifiée\n**Travaux à réaliser** : La palissade autour de la ZT bouge, La planche au niveau de la serrure est décollée\nImpossible de verrouiller la BAC les clés sont trop grande\nUne câblette tendu au niveau du chemin de câble est arracher\n\nMerci de remettre en conformité ces remontées MP\n**Scope de maintenance** : EVT - Environnement Technique\n**Priorité** : Travaux Programmés\n**Date de planification** : 2026-12-14\n**État de consignation du site** : Consigne Particulière\n**Verdict d'autonomie** : non_autonome\n**Motif du verdict** : intervention accompagnée\n**Délai de prévenance** : 10 jours\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : Manu\n**Date de la déclaration** : 2026-11-20\n**Provenance du repère** : ensio\n**Adresse du site** : Rue de l Eglise 41260 LA CHAUSSEE SAINT VICTOR\n**Numéro de département** : 41\n**Nom du site** : BLOIS_CHT_LABORDE\n**Coordonnées** : 47.615506, 1.368147\n[[https://www.google.com/maps?q=47.615506,1.368147|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.615506,1.368147|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.6027,1.44497|Déchèterie de Huisseau sur Cosson (Huisseau-sur-Cosson, 5.9 km)]] — 0254746253\n[[https://www.google.com/maps?q=47.6451,1.4539|Déchèterie de Montlivault (Montlivault, 7.2 km)]] — 0254746253\n[[https://www.google.com/maps?q=47.566,1.44983|Déchèterie de Mont Près Chambord (Mont-près-Chambord, 8.2 km)]] — 0254746253\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.615506,1.368147,12z|Toutes les déchèteries autour du site 🗑️]]\n**Pièces jointes du WO** (6) :\n[[https://drive.google.com/file/d/1NJmhOS62zzhJeCol5b1F5zpIotzTvk7o/view|{{https://drive.google.com/thumbnail?id=1NJmhOS62zzhJeCol5b1F5zpIotzTvk7o&sz=w200}}]] [[https://drive.google.com/file/d/1A-ecUkal8FAyaHxISJllqC_DeErFim3T/view|{{https://drive.google.com/thumbnail?id=1A-ecUkal8FAyaHxISJllqC_DeErFim3T&sz=w200}}]] [[https://drive.google.com/file/d/1Evdn7825QFVox_fUPNE2-mvz2ryAv8cv/view|{{https://drive.google.com/thumbnail?id=1Evdn7825QFVox_fUPNE2-mvz2ryAv8cv&sz=w200}}]] [[https://drive.google.com/file/d/1FxzRXVT5XEXMt48-zeaODEZlfeOuue-b/view|{{https://drive.google.com/thumbnail?id=1FxzRXVT5XEXMt48-zeaODEZlfeOuue-b&sz=w200}}]]\n[[https://drive.google.com/drive/folders/12X4287Xkz6lSsXLuxPFscsUZ4RwXT_Ww|📁 Toutes les pièces (6)]]\n**Contacts d'accès** :\nAutre contact — Accès — 673938845\nCOMMUNE LA CHAUSSEE ST VICTOR — Accès, Mairie — 254554036 — à prévenir — conforme le 2025-11-18\nEtienne Regnier — Accès — 254554040\nFrancis M. Richaume — Accès — 02 54 55 40 33 — à prévenir — conforme le 2026-03-11\n**Parties liées** :\nCOMMUNE LA CHAUSSEE ST VICTOR — Bailleur, Contact Bailleur (Migration GID part3) — conforme le 2026-11-05\n\n**Fiche d'accès**\nDigicode: Badge: Boite à clés: Oui Portail / Portillon: Mécanique Délais de prévenance: 10.0 Accès autonome ? Non Accès équipement(s): Badge: Clés: Clé mécanique Cadenas: Accès aérien(s): Digicode: Badge: Clés: Clé bailleur Cadenas: Commentaire d'accès: 11/03/26: Cockpit O+M / P Accès avec prévenance et accompagnement. Prévenir 10 jours à l’avance à s.technique.mairie@lcsv.fr , à l’attention de M. Francis Richaume, en précisant les heures d’intervention, afin qu’il puisse ouvrir l’accès au moment indiqué. Contact bailleur : Francis Richaume – 02 54 55 40 33 / 06 37 70 40 70.",
     "origine": "ensio",
     "travaux": "La palissade autour de la ZT bouge, La planche au niveau de la serrure est décollée\nImpossible de verrouiller la BAC les clés sont trop grande\nUne câblette tendu au niveau du chemin de câble est arracher\n\nMerci de remettre en conformité ces remontées MP",
     "etat_wo": "VT planifiée",
@@ -898,49 +965,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -0.982677,
-     47.203522
-    ]
-   },
-   "properties": {
-    "name": "FRA04900204 — BEAUPREAU_ST_MARTIN",
-    "description": "**Numéro de Work Order** : WO-246842\n**État du WO** : Travaux planifiés\n**Travaux à réaliser** : Merci de faire le nettoyage du site et regarder si vous pouvez identifier les accès\n**Scope de maintenance** : EVT - Environnement Technique\n**Priorité** : Travaux Programmés\n**Date de planification** : 2026-11-27\n**Verdict d'autonomie** : non_autonome\n**Motif du verdict** : la fiche déclare l'accès non autonome\n**Numéro de DAS** : DAS-N0262385\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-11-23\n**Fin de validité** : 2026-11-23\n**Délai de prévenance** : 7 jours\n**Origine de la DAS** : airtable\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : Manu\n**Date de la déclaration** : 2026-11-25\n**Équipe affectée** : Manu\n**Provenance du repère** : airtable\n**Numéro de département** : 49\n**Nom du site** : BEAUPREAU_ST_MARTIN\n**Coordonnées** : 47.203522, -0.982677\n[[https://www.google.com/maps?q=47.203522,-0.982677|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.203522,-0.982677|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.2136,-0.999708|Déchèterie de Beaupréau (Beaupréau, 1.7 km)]] — 0241717755\n[[https://www.google.com/maps?q=47.2813,-1.02936|Déchèterie de Saint-pierre-montlimart (Saint-Pierre-Montlimart, 9.3 km)]] — 0241717755\n[[https://www.google.com/maps?q=47.1156,-1.01962|Déchèterie de Saint-macaire-en-mauges (Saint-Macaire-en-Mauges*, 10.2 km)]] — 0241717755\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.203522,-0.982677,12z|Toutes les déchèteries autour du site 🗑️]]\n**Pièces jointes du WO** (3) :\n[[https://drive.google.com/file/d/1_I1b_u57YBql1tb74MskxNsPTIYA4aSP/view|{{https://drive.google.com/thumbnail?id=1_I1b_u57YBql1tb74MskxNsPTIYA4aSP&sz=w200}}]] [[https://drive.google.com/file/d/1IR242L2OVYiBcWTiwOSfE4iLHZlukc3C/view|{{https://drive.google.com/thumbnail?id=1IR242L2OVYiBcWTiwOSfE4iLHZlukc3C&sz=w200}}]] [[https://drive.google.com/file/d/192BGNY7QyvTczrydb9E_kHGcigCJWp0Y/view|{{https://drive.google.com/thumbnail?id=192BGNY7QyvTczrydb9E_kHGcigCJWp0Y&sz=w200}}]]\n[[https://drive.google.com/drive/folders/1mYx3UacWWhPZsKLM-qv8GX9ZmuhW6aee|📁 Toutes les pièces (3)]]\n**Contacts d'accès** :\nCOMMUNE DE BEAUPREAU EN MAUGES — Accès — 02 41 71 76 80 — à prévenir — conforme le 2025-12-01\n**Parties liées** :\nCOMMUNE DE BEAUPREAU EN MAUGES — Bailleur, Contact Bailleur (Migration GID part4) — 02 41 71 76 80\nPAROISSE NOTRE DAME D'EVRE — Bailleur, Contact Bailleur (Migration GID part3) — 02 41 85 41 29\n\n**Fiche d'accès**\nDigicode:\nBadge:\nBoite à clés:\nPortail / Portillon: Non\nDélais de prévenance: 7.0\nAccès autonome ? Non\n\nAccès équipement(s):\nBadge:\nClés: Clé mécanique\nCadenas:\n\nAccès aérien(s):\nDigicode:\nBadge:\nClés: Clé mécanique\nCadenas:\n\nCommentaire d'accès: 01/12/25 D cockpit O+M:\nCOMMUNE DE BEAUPREAU EN MAUGES: 02 41 71 76 80\nPrévenance obligatoire par mail: b.vielville@beaupreauenmauges.fr/ 1 semaine à l'avance\nAccès: non autonome; les clés sont à retirer directement au services techniques\n\n23/09/2026 EXPERIS FK\nMerci d'envoyer le mail à l'adresse :\nservices.techniques@beaupreauenmauges.fr",
-    "etat_wo": "Travaux planifiés",
-    "origine": "airtable",
-    "nom_site": "BEAUPREAU_ST_MARTIN",
-    "wo": "WO-246842",
-    "travaux": "Merci de faire le nettoyage du site et regarder si vous pouvez identifier les accès",
-    "priorite": "Travaux Programmés",
-    "scope": "EVT - Environnement Technique",
-    "departement": "49",
-    "acces_detail": "Digicode:\nBadge:\nBoite à clés:\nPortail / Portillon: Non\nDélais de prévenance: 7.0\nAccès autonome ? Non\n\nAccès équipement(s):\nBadge:\nClés: Clé mécanique\nCadenas:\n\nAccès aérien(s):\nDigicode:\nBadge:\nClés: Clé mécanique\nCadenas:\n\nCommentaire d'accès: 01/12/25 D cockpit O+M:\nCOMMUNE DE BEAUPREAU EN MAUGES: 02 41 71 76 80\nPrévenance obligatoire par mail: b.vielville@beaupreauenmauges.fr/ 1 semaine à l'avance\nAccès: non autonome; les clés sont à retirer directement au services techniques\n\n23/09/2026 EXPERIS FK\nMerci d'envoyer le mail à l'adresse :\nservices.techniques@beaupreauenmauges.fr",
-    "date_planification": "2026-11-27",
-    "das_numero": "DAS-N0262385",
-    "das_statut": "Acceptée",
-    "das_debut": "2026-11-23",
-    "das_fin": "2026-11-23",
-    "das_provenance": "airtable",
-    "das_prevenance": "7 jours",
-    "equipe": "Manu",
-    "etat_terrain": "fait",
-    "declare_par": "Manu",
-    "declare_le": "2026-11-25",
-    "calque": "mc",
-    "code_fra": "FRA04900204",
-    "acces_autonome": "non_autonome",
-    "acces_motif": "la fiche déclare l'accès non autonome",
-    "_umap_options": {
-     "color": "#15803D",
-     "iconClass": "Drop",
-     "iconUrl": "M"
-    }
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      5.889801,
      48.675017
     ]
@@ -973,6 +997,38 @@
      "color": "#F59E0B",
      "iconClass": "Drop",
      "iconUrl": "M"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.170931,
+     47.837705
+    ]
+   },
+   "properties": {
+    "name": "FRA05600124 — LANGUIDIC_KERMOEL_NEW",
+    "description": "**Numéro de Work Order** : WO-247897\n**État du WO** : Activé\n**Travaux à réaliser** : Prevoir le nettoyage du site\n**Scope de maintenance** : EV - Espaces Verts\n**Priorité** : Travaux Programmés\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : le bailleur n'a pas encore donné les modalités\n**Délai de prévenance** : 15 jours\n**Provenance du repère** : airtable\n**Numéro de département** : 56\n**Nom du site** : LANGUIDIC_KERMOEL_NEW\n**Coordonnées** : 47.837705, -3.170931\n[[https://www.google.com/maps?q=47.837705,-3.170931|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.837705,-3.170931|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.7385,-3.22275|Déchèterie de Merlevenez (Merlevenez, 11.7 km)]] — 0297656113\n[[https://www.google.com/maps?q=47.9534,-3.1926|Déchèterie de Bubry (Bubry, 13.0 km)]] — 0297517993\n[[https://www.google.com/maps?q=47.9654,-3.16628|Déchèterie de Melrand (Melrand, 14.2 km)]] — 0297288084\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.837705,-3.170931,12z|Toutes les déchèteries autour du site 🗑️]]\n**Pièces jointes du WO** (1) :\n[[https://drive.google.com/file/d/1j8Q3-EXmhF90BvB2vxKj14F6OnnD97U7/view|{{https://drive.google.com/thumbnail?id=1j8Q3-EXmhF90BvB2vxKj14F6OnnD97U7&sz=w200}}]]\n[[https://drive.google.com/drive/folders/1PbnQX6tXlYFF0d9DBWcHUyWFJdyp8utS|📁 Toutes les pièces (1)]]\n**Contacts d'accès** :\nService technique — Accès — 02.97.65.19.10 — à prévenir — conforme le 2026-02-24\n**Parties liées** :\nCOMMUNE DE LANGUIDIC — Bailleur, Contact Bailleur (Migration GID part4) — 0297651919 — conforme le 2026-09-25\n\n**Fiche d'accès**\nDigicode: Badge: Boite à clés: Oui Portail / Portillon: Mécanique Délais de prévenance: 15.0 Accès autonome ? Accès équipement(s): Badge: Clés: Cadenas: Accès aérien(s): Digicode: Badge: Clés: Clé électronique ABLOY Cadenas: Commentaire d'accès: 24/02/2026 Na cockpit O+M : Directeur adjoint des services techniques : 02.97.65.19.10 Pour toute intervention, merci d'envoyer un mail à services.techniques@languidic.fr avec en copie à ateliers.municipaux@languidic.fr Délai de prévenance: 15 jours à l'avance Accès : toutes les informations relatives à l’accès seront indiquées dans leur message. Veillez à les demander dans le courriel de prévenance.",
+    "etat_wo": "Activé",
+    "origine": "airtable",
+    "nom_site": "LANGUIDIC_KERMOEL_NEW",
+    "wo": "WO-247897",
+    "travaux": "Prevoir le nettoyage du site",
+    "priorite": "Travaux Programmés",
+    "scope": "EV - Espaces Verts",
+    "departement": "56",
+    "acces_detail": "Digicode: Badge: Boite à clés: Oui Portail / Portillon: Mécanique Délais de prévenance: 15.0 Accès autonome ? Accès équipement(s): Badge: Clés: Cadenas: Accès aérien(s): Digicode: Badge: Clés: Clé électronique ABLOY Cadenas: Commentaire d'accès: 24/02/2026 Na cockpit O+M : Directeur adjoint des services techniques : 02.97.65.19.10 Pour toute intervention, merci d'envoyer un mail à services.techniques@languidic.fr avec en copie à ateliers.municipaux@languidic.fr Délai de prévenance: 15 jours à l'avance Accès : toutes les informations relatives à l’accès seront indiquées dans leur message. Veillez à les demander dans le courriel de prévenance.",
+    "calque": "mc",
+    "code_fra": "FRA05600124",
+    "das_prevenance": "15 jours",
+    "acces_autonome": "a_confirmer",
+    "acces_motif": "le bailleur n'a pas encore donné les modalités",
+    "_umap_options": {
+     "color": "#DC2626",
+     "iconClass": "Drop"
     }
    }
   },
@@ -1306,43 +1362,6 @@
      "iconClass": "LargeCircle",
      "iconSize": 32,
      "iconUrl": "R/Mz"
-    }
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     1.3089042,
-     49.676671
-    ]
-   },
-   "properties": {
-    "name": "FRA07600278 — SAINT_SAENS",
-    "description": "**Numéro de Work Order** : WO-246825\n**État du WO** : Travaux planifiés\n**Travaux à réaliser** : Nécessité d'un élagage pour acheminer la nacelle sur le site pour maintenir les équipements télécoms ORANGE\n**Scope de maintenance** : EV - Espaces Verts\n**Priorité** : P3\n**Date de planification** : 2026-11-13\n**Verdict d'autonomie** : non_autonome\n**Motif du verdict** : badge Cobalt à retirer au préalable\n**Délai de prévenance** : non renseigné par TOTEM\n**Déclaration du terrain** : fait\n**Commentaire terrain** : CRI déposé (WO-246825)\n**Auteur de la déclaration** : Manu\n**Date de la déclaration** : 2026-11-30\n**Provenance du repère** : airtable\n**Numéro de département** : 76\n**Nom du site** : SAINT_SAENS\n**Coordonnées** : 49.676671, 1.308904\n[[https://www.google.com/maps?q=49.676671,1.308904|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.676671,1.308904|Street View]]\n**Déchèteries déchets verts** (vérifiées le 28/10/2026, ≤ 15 km) :\nAucune déchèterie publique confirmée pour un pro extérieur.\n**À vérifier par téléphone** :\n❓ [[https://www.google.com/maps?q=49.6861,1.35221|Decheterie de Maucomble (Maucomble, 3.3 km)]] — 02 35 93 43 72 / CC 02 32 97 45 65 (Pros et DV acceptes, mais regle territoriale des pros non ecrite (carte 'delivree par la mairie du domicile', liste de communes autorisees) ; Saint-Saens est dans Bray-Eawy)\n❓ [[https://www.google.com/maps?q=49.7356,1.43285|Decheterie de Neufchatel-en-Bray (Neufchatel-en-Bray, 11.1 km)]] — 02 32 97 45 65 (Pros et DV acceptes, mais regle territoriale des pros non ecrite (carte 'delivree par la mairie du domicile', liste de communes autorisees) ; Saint-Saens est dans Bray-Eawy)\n❓ [[https://www.google.com/maps?q=49.79,1.22431|Decheterie des Grandes-Ventes (Zone d'Orival) (Les Grandes-Ventes, 14.0 km)]] — 02 35 85 98 27 / CC 02 32 97 45 65 (Pros et DV acceptes, mais regle territoriale des pros non ecrite (carte 'delivree par la mairie du domicile', liste de communes autorisees) ; Saint-Saens est dans Bray-Eawy)\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@49.676671,1.308904,12z|Toutes les déchèteries autour du site 🗑️]]\n**Pièces jointes du WO** (3) :\n[[https://drive.google.com/file/d/1it6RbShZfe5NaHML0EU4Gbt_l-HOqrZI/view|{{https://drive.google.com/thumbnail?id=1it6RbShZfe5NaHML0EU4Gbt_l-HOqrZI&sz=w200}}]] [[https://drive.google.com/file/d/1DPSppDAKxIQQLdDQczQMB3vaWBVhv6aY/view|{{https://drive.google.com/thumbnail?id=1DPSppDAKxIQQLdDQczQMB3vaWBVhv6aY&sz=w200}}]] [[https://drive.google.com/file/d/1bU71zeqqqVQcdCL1CiOqatKuKibmhQC5/view|{{https://drive.google.com/thumbnail?id=1bU71zeqqqVQcdCL1CiOqatKuKibmhQC5&sz=w200}}]]\n[[https://drive.google.com/drive/folders/1eDPKHI0UnIMCBcDHdnR8mMyTH9jEj4A6|📁 Toutes les pièces (3)]]\n**Contacts d'accès** :\nPatrice Lamy — Accès — 235356268\n\n**Fiche d'accès**\nDigicode: Badge: COBALT Boite à clés: Non Portail / Portillon: - socotel Délais de prévenance: Accès autonome ? Oui Accès équipement(s): Badge: Badge Clés: Cadenas: Accès aérien(s): Digicode: Badge: Clés: Clé électronique ABLOY Cadenas: Commentaire d'accès: Contrôle du pylône effectué en 07/2026.",
-    "etat_wo": "Travaux planifiés",
-    "origine": "airtable",
-    "nom_site": "SAINT_SAENS",
-    "wo": "WO-246825",
-    "travaux": "Nécessité d'un élagage pour acheminer la nacelle sur le site pour maintenir les équipements télécoms ORANGE",
-    "priorite": "P3",
-    "scope": "EV - Espaces Verts",
-    "departement": "76",
-    "acces_detail": "Digicode: Badge: COBALT Boite à clés: Non Portail / Portillon: - socotel Délais de prévenance: Accès autonome ? Oui Accès équipement(s): Badge: Badge Clés: Cadenas: Accès aérien(s): Digicode: Badge: Clés: Clé électronique ABLOY Cadenas: Commentaire d'accès: Contrôle du pylône effectué en 07/2026.",
-    "date_planification": "2026-11-13",
-    "etat_terrain": "fait",
-    "declare_par": "Manu",
-    "declare_le": "2026-11-30",
-    "commentaire_terrain": "CRI déposé (WO-246825)",
-    "calque": "mc",
-    "code_fra": "FRA07600278",
-    "das_prevenance": "non renseigné par TOTEM",
-    "acces_autonome": "non_autonome",
-    "acces_motif": "badge Cobalt à retirer au préalable",
-    "_umap_options": {
-     "color": "#15803D",
-     "iconClass": "Drop"
     }
    }
   },
