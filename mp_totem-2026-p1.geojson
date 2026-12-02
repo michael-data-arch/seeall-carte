@@ -887,7 +887,7 @@
    },
    "properties": {
     "name": "FRA06100071 — LA_FERTE_MACE_CENTRE",
-    "description": "**Numéro de Work Order** : WO-205842\n**État du WO** : Travaux planifiés\n**Scope de maintenance** : EVT - Environnement Technique + SH - Structure Haute\n**Date de planification** : 2026-11-30\n**Verdict d'autonomie** : non_autonome\n**Motif du verdict** : badge Cobalt à retirer au préalable\n**Numéro de DAS** : DAS-N0268091\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-02\n**Fin de validité** : 2026-12-02\n**Origine de la DAS** : airtable\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Numéro de département** : 61\n**Nom du site** : LA_FERTE_MACE_CENTRE\n**Coordonnées** : 48.588000, -0.362354\n[[https://www.google.com/maps?q=48.588000,-0.362354|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.588000,-0.362354|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=48.5503,-0.52238|Déchèterie de Juvigny-sous-andaine (Juvigny-sous-Andaine*, 12.5 km)]] — 0233388716\n[[https://www.google.com/maps?q=48.637,-0.20687|Déchèterie de Rânes (Rânes, 12.7 km)]] — 0233673062\n[[https://www.google.com/maps?q=48.4441,-0.483106|Déchèterie de Lassay-les-chateaux (Lassay-les-Châteaux, 18.3 km)]] — 0645721591\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@48.588000,-0.362354,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode:\nBadge: Oui badge cobalt FT N°162834\nBoite à clés: Non\nPortail / Portillon:\nDélais de prévenance:\nAccès autonome ?\n\nAccès équipement(s):\nBadge:\nClés:\nCadenas:\n\nAccès aérien(s):\nDigicode:\nBadge:\nClés: Clé électronique ABLOY\nCadenas:\n\nCommentaire d'accès: 15/09/2026 M cockpit O+M :\nSite DIG 11, responsable à contacter en cas de soucis d'accès: olivier.belleguic@orange.com",
+    "description": "**Numéro de Work Order** : WO-205842\n**État du WO** : Travaux planifiés\n**Scope de maintenance** : EVT - Environnement Technique + SH - Structure Haute\n**Date de planification** : 2026-11-30\n**Verdict d'autonomie** : non_autonome\n**Motif du verdict** : badge Cobalt à retirer au préalable\n**Numéro de DAS** : DAS-N0268091\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-02\n**Fin de validité** : 2026-12-02\n**Origine de la DAS** : airtable\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : Said + Adil (via Michael)\n**Date de la déclaration** : 2026-12-02\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Numéro de département** : 61\n**Nom du site** : LA_FERTE_MACE_CENTRE\n**Coordonnées** : 48.588000, -0.362354\n[[https://www.google.com/maps?q=48.588000,-0.362354|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.588000,-0.362354|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=48.5503,-0.52238|Déchèterie de Juvigny-sous-andaine (Juvigny-sous-Andaine*, 12.5 km)]] — 0233388716\n[[https://www.google.com/maps?q=48.637,-0.20687|Déchèterie de Rânes (Rânes, 12.7 km)]] — 0233673062\n[[https://www.google.com/maps?q=48.4441,-0.483106|Déchèterie de Lassay-les-chateaux (Lassay-les-Châteaux, 18.3 km)]] — 0645721591\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@48.588000,-0.362354,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode:\nBadge: Oui badge cobalt FT N°162834\nBoite à clés: Non\nPortail / Portillon:\nDélais de prévenance:\nAccès autonome ?\n\nAccès équipement(s):\nBadge:\nClés:\nCadenas:\n\nAccès aérien(s):\nDigicode:\nBadge:\nClés: Clé électronique ABLOY\nCadenas:\n\nCommentaire d'accès: 15/09/2026 M cockpit O+M :\nSite DIG 11, responsable à contacter en cas de soucis d'accès: olivier.belleguic@orange.com",
     "origine": "airtable",
     "campagne": "TOTEM 2026 passage 1",
     "towerco": "TOTEM",
@@ -904,12 +904,15 @@
     "das_debut": "2026-12-02",
     "das_fin": "2026-12-02",
     "das_provenance": "airtable",
+    "etat_terrain": "fait",
+    "declare_par": "Said + Adil (via Michael)",
+    "declare_le": "2026-12-02",
     "calque": "mp-totem-2026-p1",
     "code_fra": "FRA06100071",
     "acces_autonome": "non_autonome",
     "acces_motif": "badge Cobalt à retirer au préalable",
     "_umap_options": {
-     "color": "#F59E0B",
+     "color": "#15803D",
      "iconClass": "Circle"
     }
    }
