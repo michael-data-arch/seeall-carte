@@ -807,7 +807,7 @@
    },
    "properties": {
     "name": "FRA05000034 — PONTORSON",
-    "description": "**Numéro de Work Order** : WO-205016\n**État du WO** : Travaux planifiés\n**Scope de maintenance** : EVT - Environnement Technique + EV - Espaces Verts + SH - Structure Haute\n**Date de planification** : 2026-10-26\n**Nécessité d'une nacelle** : oui\n**Verdict d'autonomie** : non_autonome\n**Motif du verdict** : badge Cobalt à retirer au préalable\n**Numéro de DAS** : DAS-N0268387\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-02\n**Fin de validité** : 2026-12-03\n**Délai de prévenance** : 4 jours\n**Origine de la DAS** : airtable\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Numéro de département** : 50\n**Nom du site** : PONTORSON\n**Coordonnées** : 48.547659, -1.499669\n[[https://www.google.com/maps?q=48.547659,-1.499669|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.547659,-1.499669|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=48.5589,-1.50347|Déchèterie de Pontorson (Pontorson*, 1.3 km)]]\n[[https://www.google.com/maps?q=48.5317,-1.57316|Déchèterie de Pleine Fougeres (Pleine-Fougères, 5.7 km)]] — 0299485911\n[[https://www.google.com/maps?q=48.444,-1.5642|Déchèterie de Bazouges-la-Pérouse (Bazouges-la-Pérouse, 12.5 km)]] — 0680014820\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@48.547659,-1.499669,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode:\nBadge:\nBoite à clés: Non\nPortail / Portillon:\nDélais de prévenance: 4.0\nAccès autonome ? Non\n\nAccès équipement(s):\nBadge: Badge cobalt\nClés: clef abloy\nCadenas:\n\nAccès aérien(s):\nDigicode:\nBadge:\nClés:\nCadenas:\n\nCommentaire d'accès: 31/07/26 N cockpit O+M:\nPrévenance à faire à l'adresse : regie@sdeau50.fr ; 3 à 4 jours en détaillant l'intervention à faire et l'identité du technicien (si montée au réservoir, habilitations à fournir)\nObligatoire pour le réservoir, informatif pour le local.\nOuverture sur site par un agent du sdeau50",
+    "description": "**Numéro de Work Order** : WO-205016\n**État du WO** : Travaux planifiés\n**Scope de maintenance** : EVT - Environnement Technique + EV - Espaces Verts + SH - Structure Haute\n**Date de planification** : 2026-10-26\n**Nécessité d'une nacelle** : oui\n**Verdict d'autonomie** : non_autonome\n**Motif du verdict** : badge Cobalt à retirer au préalable\n**Numéro de DAS** : DAS-N0268387\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-02\n**Fin de validité** : 2026-12-03\n**Délai de prévenance** : 4 jours\n**Origine de la DAS** : airtable\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : Said\n**Date de la déclaration** : 2026-12-04\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Numéro de département** : 50\n**Nom du site** : PONTORSON\n**Coordonnées** : 48.547659, -1.499669\n[[https://www.google.com/maps?q=48.547659,-1.499669|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.547659,-1.499669|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=48.5589,-1.50347|Déchèterie de Pontorson (Pontorson*, 1.3 km)]]\n[[https://www.google.com/maps?q=48.5317,-1.57316|Déchèterie de Pleine Fougeres (Pleine-Fougères, 5.7 km)]] — 0299485911\n[[https://www.google.com/maps?q=48.444,-1.5642|Déchèterie de Bazouges-la-Pérouse (Bazouges-la-Pérouse, 12.5 km)]] — 0680014820\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@48.547659,-1.499669,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode:\nBadge:\nBoite à clés: Non\nPortail / Portillon:\nDélais de prévenance: 4.0\nAccès autonome ? Non\n\nAccès équipement(s):\nBadge: Badge cobalt\nClés: clef abloy\nCadenas:\n\nAccès aérien(s):\nDigicode:\nBadge:\nClés:\nCadenas:\n\nCommentaire d'accès: 31/07/26 N cockpit O+M:\nPrévenance à faire à l'adresse : regie@sdeau50.fr ; 3 à 4 jours en détaillant l'intervention à faire et l'identité du technicien (si montée au réservoir, habilitations à fournir)\nObligatoire pour le réservoir, informatif pour le local.\nOuverture sur site par un agent du sdeau50",
     "origine": "airtable",
     "campagne": "TOTEM 2026 passage 1",
     "towerco": "TOTEM",
@@ -826,12 +826,15 @@
     "das_fin": "2026-12-03",
     "das_provenance": "airtable",
     "das_prevenance": "4 jours",
+    "etat_terrain": "fait",
+    "declare_par": "Said",
+    "declare_le": "2026-12-04",
     "calque": "mp-totem-2026-p1",
     "code_fra": "FRA05000034",
     "acces_autonome": "non_autonome",
     "acces_motif": "badge Cobalt à retirer au préalable",
     "_umap_options": {
-     "color": "#F59E0B",
+     "color": "#15803D",
      "iconClass": "Circle"
     }
    }
