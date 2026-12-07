@@ -158,50 +158,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     2.066097,
-     45.933607
-    ]
-   },
-   "properties": {
-    "name": "FRA02300009 — LE_PLAT_FT",
-    "description": "**Numéro de Work Order** : WO-247925\n**État du WO** : Travaux planifiés\n**Travaux à réaliser** : Prévoir un débroussaillage sur le pied du pylône\n**Scope de maintenance** : EVT - Environnement Technique\n**Priorité** : Travaux Programmés\n**Date de planification** : 2026-12-09\n**Verdict d'autonomie** : non_autonome\n**Motif du verdict** : site DIG Orange, non autonome par prudence\n**Numéro de DAS** : DAS-N0270191\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-02\n**Fin de validité** : 2026-12-02\n**Délai de prévenance** : non renseigné par TOTEM\n**Origine de la DAS** : airtable\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : L K\n**Date de la déclaration** : 2026-12-02\n**Équipe affectée** : Lassana Konate\n**Seconde personne de l'équipe** : Haikel\n**Provenance du repère** : airtable\n**Numéro de département** : 23\n**Nom du site** : LE_PLAT_FT\n**Coordonnées** : 45.933607, 2.066097\n[[https://www.google.com/maps?q=45.933607,2.066097|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=45.933607,2.066097|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=45.9321,2.17043|Déchèterie de Moutier-Rozeille (Moutier-Rozeille, 8.1 km)]] — 0555668273\n[[https://www.google.com/maps?q=46.0513,1.86523|Déchèterie de Sardent (Sardent, 20.3 km)]] — 0555898600\n[[https://www.google.com/maps?q=45.7453,1.97432|Déchèterie de Faux-la-Montagne (les Alluchats) (Faux-la-Montagne, 22.1 km)]] — 0555679648\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@45.933607,2.066097,12z|Toutes les déchèteries autour du site 🗑️]]\n**Pièces jointes du WO** (1) :\n[[https://drive.google.com/file/d/1A_ogWz8EM5AjHQrr-_704VLGIIOMfVL5/view|{{https://drive.google.com/thumbnail?id=1A_ogWz8EM5AjHQrr-_704VLGIIOMfVL5&sz=w200}}]]\n[[https://drive.google.com/drive/folders/104jbGgMRb_TkVDY31n11OZbMdp7Q7xlo|📁 Toutes les pièces (1)]]\n**Contacts d'accès** :\nJean-Pierre Lantigner — Accès — 682595334\n\n**Fiche d'accès**\nDigicode: NON\nBadge:\nBoite à clés:\nPortail / Portillon: Non - SANS OBJET\nDélais de prévenance:\nAccès autonome ?\n\nAccès équipement(s):\nBadge:\nClés: Clé mécanique\nCadenas:\n\nAccès aérien(s):\nDigicode: NON\nBadge:\nClés:\nCadenas:\n\nCommentaire d'accès: 11/03/26 D cockpit O+M:\nSite DIG 3, responsable à contacter en cas de soucis d'accès: steve.carvalho@orange.com",
-    "etat_wo": "Travaux planifiés",
-    "origine": "airtable",
-    "nom_site": "LE_PLAT_FT",
-    "wo": "WO-247925",
-    "travaux": "Prévoir un débroussaillage sur le pied du pylône",
-    "priorite": "Travaux Programmés",
-    "scope": "EVT - Environnement Technique",
-    "departement": "23",
-    "acces_detail": "Digicode: NON\nBadge:\nBoite à clés:\nPortail / Portillon: Non - SANS OBJET\nDélais de prévenance:\nAccès autonome ?\n\nAccès équipement(s):\nBadge:\nClés: Clé mécanique\nCadenas:\n\nAccès aérien(s):\nDigicode: NON\nBadge:\nClés:\nCadenas:\n\nCommentaire d'accès: 11/03/26 D cockpit O+M:\nSite DIG 3, responsable à contacter en cas de soucis d'accès: steve.carvalho@orange.com",
-    "date_planification": "2026-12-09",
-    "das_numero": "DAS-N0270191",
-    "das_statut": "Acceptée",
-    "das_debut": "2026-12-02",
-    "das_fin": "2026-12-02",
-    "das_provenance": "airtable",
-    "equipe": "Lassana Konate",
-    "equipier": "Haikel",
-    "etat_terrain": "fait",
-    "declare_par": "L K",
-    "declare_le": "2026-12-02",
-    "calque": "mc",
-    "code_fra": "FRA02300009",
-    "das_prevenance": "non renseigné par TOTEM",
-    "acces_autonome": "non_autonome",
-    "acces_motif": "site DIG Orange, non autonome par prudence",
-    "_umap_options": {
-     "color": "#15803D",
-     "iconClass": "Drop",
-     "iconUrl": "LK/H"
-    }
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      1.156174,
      49.0114
     ]
@@ -353,77 +309,6 @@
     "acces_motif": "accès libre",
     "_umap_options": {
      "color": "#DC2626",
-     "iconClass": "Drop"
-    }
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     2.908169,
-     43.498598
-    ]
-   },
-   "properties": {
-    "name": "FRA03400389 — FERRIERES_POUSSAROU",
-    "description": "**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : fiche d'accès vide\n**Délai de prévenance** : non renseigné par TOTEM\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : Romain (via Michael)\n**Date de la déclaration** : 2026-11-30\n**Équipe affectée** : Romain\n**Provenance du repère** : manuel\n**Nom du site** : FERRIERES_POUSSAROU\n**Coordonnées** : 43.498598, 2.908169\n[[https://www.google.com/maps?q=43.498598,2.908169|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=43.498598,2.908169|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=43.5487,2.89165|Déchèterie d'Olargues (Olargues, 5.7 km)]] — 0467239440\n[[https://www.google.com/maps?q=43.4966,2.78984|Déchèterie de Saint Pons de Thomieres (SAINT-PONS-DE-THOMIERES, 9.5 km)]] — 0467953644\n[[https://www.google.com/maps?q=43.4248,2.96875|Déchèterie de Pierrerue (Pierrerue, 9.6 km)]] — 0676490701\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@43.498598,2.908169,12z|Toutes les déchèteries autour du site 🗑️]]",
-    "origine": "manuel",
-    "declare_par": "Romain (via Michael)",
-    "declare_le": "2026-11-30",
-    "nom_site": "FERRIERES_POUSSAROU",
-    "equipe": "Romain",
-    "etat_terrain": "fait",
-    "calque": "mc",
-    "code_fra": "FRA03400389",
-    "das_prevenance": "non renseigné par TOTEM",
-    "acces_autonome": "a_confirmer",
-    "acces_motif": "fiche d'accès vide",
-    "_umap_options": {
-     "color": "#15803D",
-     "iconClass": "Drop",
-     "iconUrl": "Ro"
-    }
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     1.449296,
-     46.880848
-    ]
-   },
-   "properties": {
-    "name": "FRA03600071 — BUZANCAIS",
-    "description": "**Numéro de Work Order** : WO-247921\n**État du WO** : Travaux planifiés\n**Travaux à réaliser** : Demande bailleur\n\nPrendre en charge le nettoyage du site , l'espace vert\n**Scope de maintenance** : EVT - Environnement Technique\n**Priorité** : P4\n**Date de planification** : 2026-12-05\n**Verdict d'autonomie** : autonome\n**Motif du verdict** : clé électronique ILOQ ou ABLOY\n**Numéro de DAS** : DAS-N0269371\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-01\n**Fin de validité** : 2026-12-02\n**Délai de prévenance** : non renseigné par TOTEM\n**Origine de la DAS** : airtable\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : L K\n**Date de la déclaration** : 2026-12-02\n**Provenance du repère** : airtable\n**Numéro de département** : 36\n**Nom du site** : BUZANCAIS\n**Coordonnées** : 46.880848, 1.449296\n[[https://www.google.com/maps?q=46.880848,1.449296|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=46.880848,1.449296|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=46.9939,1.59487|Déchèterie de Levroux (Levroux, 16.7 km)]] — 0254229028\n[[https://www.google.com/maps?q=47.0341,1.35161|Déchèterie de Heugnes (Heugnes, 18.6 km)]] — 0254390020\n[[https://www.google.com/maps?q=46.8124,1.20248|Déchèterie de Saint Michel en Brenne (Saint-Michel-en-Brenne, 20.3 km)]] — 0254381103\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@46.880848,1.449296,12z|Toutes les déchèteries autour du site 🗑️]]\n**Parties liées** :\nGFA LES BORNAIS — Bailleur, Contact Bailleur (Migration GID part4) — 0254841334\n\n**Fiche d'accès**\nDigicode:\nBadge:\nBoite à clés: Non\nPortail / Portillon: Electronique - ABLOY\nDélais de prévenance:\nAccès autonome ? Oui\n\nAccès équipement(s):\nBadge:\nClés: Clé mécanique\nCadenas: Cadenas à code\n\nAccès aérien(s):\nDigicode: NON\nBadge:\nClés:\nCadenas:\n\nCommentaire d'accès: 23/04/2026 M cockpit O+M\n*Après confirmation auprès de l'ancien propriétaire Mr Thierry (06 62 42 13 34), le site a été acheté et appartient à TOTEM en 2025.\n\n*Par courtoisie, merci de prévenir M. Thierry (06 62 42 13 34) au moins 3 jours à l’avance pour tout gros travaux nécessitant des engins.",
-    "etat_wo": "Travaux planifiés",
-    "origine": "airtable",
-    "nom_site": "BUZANCAIS",
-    "wo": "WO-247921",
-    "travaux": "Demande bailleur\n\nPrendre en charge le nettoyage du site , l'espace vert",
-    "priorite": "P4",
-    "scope": "EVT - Environnement Technique",
-    "departement": "36",
-    "acces_detail": "Digicode:\nBadge:\nBoite à clés: Non\nPortail / Portillon: Electronique - ABLOY\nDélais de prévenance:\nAccès autonome ? Oui\n\nAccès équipement(s):\nBadge:\nClés: Clé mécanique\nCadenas: Cadenas à code\n\nAccès aérien(s):\nDigicode: NON\nBadge:\nClés:\nCadenas:\n\nCommentaire d'accès: 23/04/2026 M cockpit O+M\n*Après confirmation auprès de l'ancien propriétaire Mr Thierry (06 62 42 13 34), le site a été acheté et appartient à TOTEM en 2025.\n\n*Par courtoisie, merci de prévenir M. Thierry (06 62 42 13 34) au moins 3 jours à l’avance pour tout gros travaux nécessitant des engins.",
-    "date_planification": "2026-12-05",
-    "das_numero": "DAS-N0269371",
-    "das_statut": "Acceptée",
-    "das_provenance": "airtable",
-    "das_debut": "2026-12-01",
-    "das_fin": "2026-12-02",
-    "etat_terrain": "fait",
-    "declare_par": "L K",
-    "declare_le": "2026-12-02",
-    "calque": "mc",
-    "code_fra": "FRA03600071",
-    "das_prevenance": "non renseigné par TOTEM",
-    "acces_autonome": "autonome",
-    "acces_motif": "clé électronique ILOQ ou ABLOY",
-    "_umap_options": {
-     "color": "#15803D",
      "iconClass": "Drop"
     }
    }
@@ -702,86 +587,6 @@
     "_umap_options": {
      "color": "#15803D",
      "iconClass": "Drop"
-    }
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.239729,
-     45.493601
-    ]
-   },
-   "properties": {
-    "name": "FRA04200074 — ST_JUST_ST_RAMBERT",
-    "description": "**Numéro de Work Order** : WO-247497\n**État du WO** : Travaux planifiés\n**Travaux à réaliser** : PEM198707\n\nBonjour Michael,\n\nmerci d'intervenir sur ce site pour faire un nettoyage complet du local car ce dernier est resté longtemps porte ouverte et des animaux (rongeurs et autres) y ont trouvé refuge\n\nMerci pour vos actions\n\nCdlt\nOlivier\n**Scope de maintenance** : EVT - Environnement Technique\n**Priorité** : P4\n**Date de planification** : 2026-11-24\n**Verdict d'autonomie** : non_autonome\n**Motif du verdict** : moyens d'accès à récupérer sur place\n**Numéro de DAS** : DAS-N0268439\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-03\n**Fin de validité** : 2026-12-03\n**Délai de prévenance** : 2 jours\n**Origine de la DAS** : airtable\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : L K\n**Date de la déclaration** : 2026-12-03\n**Provenance du repère** : airtable\n**Numéro de département** : 42\n**Nom du site** : ST_JUST_ST_RAMBERT\n**Coordonnées** : 45.493601, 4.239729\n[[https://www.google.com/maps?q=45.493601,4.239729|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=45.493601,4.239729|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=45.5099,4.27434|Déchèterie Saint-just-saint-rambert (Saint-Just-Saint-Rambert, 3.2 km)]] — 0477369148\n[[https://www.google.com/maps?q=45.6012,4.10492|Déchèterie Savigneux (Savigneux, 15.9 km)]] — 0477587869\n[[https://www.google.com/maps?q=45.4307,4.03994|Déchèterie Estivareilles (Estivareilles, 17.1 km)]] — 0477507483\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@45.493601,4.239729,12z|Toutes les déchèteries autour du site 🗑️]]\n**Pièces jointes du WO** (3) :\n[[https://drive.google.com/file/d/1ZxK2n5qKNUNClDR9-WCSa_Z6Ky1erAzW/view|{{https://drive.google.com/thumbnail?id=1ZxK2n5qKNUNClDR9-WCSa_Z6Ky1erAzW&sz=w200}}]] [[https://drive.google.com/file/d/1ybTk0IFSP96xqMAGTllQLfH1xyNwDPL5/view|{{https://drive.google.com/thumbnail?id=1ybTk0IFSP96xqMAGTllQLfH1xyNwDPL5&sz=w200}}]] [[https://drive.google.com/file/d/13xC9w8LVfE_IQ5w6ZGEVBmfuwjPgC5-c/view|{{https://drive.google.com/thumbnail?id=13xC9w8LVfE_IQ5w6ZGEVBmfuwjPgC5-c&sz=w200}}]]\n[[https://drive.google.com/drive/folders/1hmm6KjLdXG1ErIG2Ky8012CbfisJWGB_|📁 Toutes les pièces (3)]]\n**Contacts d'accès** :\nThierry Mr ANGENIEUX — Accès — 0617443199 — à prévenir — conforme le 2025-12-22\nAccès, Services Techniques\n**Parties liées** :\nCOMMUNE DE ST JUST ST RAMBERT — Bailleur, Contact Bailleur (Migration GID part3) — 04 77 52 70 38 — conforme le 2026-10-07\n\n**Fiche d'accès**\nDigicode: NON\nBadge: NON\nBoite à clés:\nPortail / Portillon: Mécanique\nDélais de prévenance: 2.0\nAccès autonome ? Non\n\nAccès équipement(s):\nBadge:\nClés: Clé électronique ABLOY\nCadenas:\n\nAccès aérien(s):\nDigicode: NON\nBadge:\nClés: Clé mécanique\nCadenas:\n\nCommentaire d'accès: 05/03/25 M cockpit O+M:\nLe responsable des accès est Mr ANGENIEUX Thierry 0617443199 / le prévenir 48H à l'avance par ce numéro pour récupérer les clés / heures de disponibilité pour l'appel de 8h-17h",
-    "etat_wo": "Travaux planifiés",
-    "origine": "airtable",
-    "nom_site": "ST_JUST_ST_RAMBERT",
-    "wo": "WO-247497",
-    "travaux": "PEM198707\n\nBonjour Michael,\n\nmerci d'intervenir sur ce site pour faire un nettoyage complet du local car ce dernier est resté longtemps porte ouverte et des animaux (rongeurs et autres) y ont trouvé refuge\n\nMerci pour vos actions\n\nCdlt\nOlivier",
-    "priorite": "P4",
-    "scope": "EVT - Environnement Technique",
-    "departement": "42",
-    "acces_detail": "Digicode: NON\nBadge: NON\nBoite à clés:\nPortail / Portillon: Mécanique\nDélais de prévenance: 2.0\nAccès autonome ? Non\n\nAccès équipement(s):\nBadge:\nClés: Clé électronique ABLOY\nCadenas:\n\nAccès aérien(s):\nDigicode: NON\nBadge:\nClés: Clé mécanique\nCadenas:\n\nCommentaire d'accès: 05/03/25 M cockpit O+M:\nLe responsable des accès est Mr ANGENIEUX Thierry 0617443199 / le prévenir 48H à l'avance par ce numéro pour récupérer les clés / heures de disponibilité pour l'appel de 8h-17h",
-    "date_planification": "2026-11-24",
-    "das_numero": "DAS-N0268439",
-    "das_statut": "Acceptée",
-    "das_debut": "2026-12-03",
-    "das_fin": "2026-12-03",
-    "das_provenance": "airtable",
-    "das_prevenance": "2 jours",
-    "etat_terrain": "fait",
-    "declare_par": "L K",
-    "declare_le": "2026-12-03",
-    "calque": "mc",
-    "code_fra": "FRA04200074",
-    "acces_autonome": "non_autonome",
-    "acces_motif": "moyens d'accès à récupérer sur place",
-    "_umap_options": {
-     "color": "#15803D",
-     "iconClass": "Drop"
-    }
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.188439,
-     45.817809
-    ]
-   },
-   "properties": {
-    "name": "FRA04200149 — BALBIGNY",
-    "description": "**Numéro de Work Order** : WO-247952\n**État du WO** : Travaux planifiés\n**Travaux à réaliser** : Bonjour Michael,\n\nun REAM Orange va etre lancé le 14/12/2026\n=> est il possible de nettoyer et enlever les ronces à l'intérieur de la ZT sur ce site (voir photos)\n\nMerci pour vos actions rapides\n\nOlivier\n**Scope de maintenance** : EVT - Environnement Technique\n**Priorité** : P3\n**Date de planification** : 2026-12-08\n**Verdict d'autonomie** : autonome\n**Motif du verdict** : clé électronique ILOQ ou ABLOY\n**Délai de prévenance** : non renseigné par TOTEM\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : L K\n**Date de la déclaration** : 2026-12-03\n**Équipe affectée** : Lassana Konate\n**Seconde personne de l'équipe** : Haikel\n**Provenance du repère** : airtable\n**Numéro de département** : 42\n**Nom du site** : BALBIGNY\n**Coordonnées** : 45.817809, 4.188439\n[[https://www.google.com/maps?q=45.817809,4.188439|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=45.817809,4.188439|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=45.8096,4.19675|Déchèterie Epercieux-saint-paul (Épercieux-Saint-Paul, 1.1 km)]] — 0971004986\n[[https://www.google.com/maps?q=45.7701,4.31643|Déchèterie Panissieres (Panissières, 11.3 km)]] — 0971004987\n[[https://www.google.com/maps?q=45.7168,4.22966|Déchèterie Feurs (Feurs, 11.7 km)]] — 0477265192\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@45.817809,4.188439,12z|Toutes les déchèteries autour du site 🗑️]]\n**Pièces jointes du WO** (2) :\n[[https://drive.google.com/file/d/1PoR3mwj_pkNGpIIBs2u1_xkj0i0-IaDV/view|{{https://drive.google.com/thumbnail?id=1PoR3mwj_pkNGpIIBs2u1_xkj0i0-IaDV&sz=w200}}]] [[https://drive.google.com/file/d/1gosKOamMDq3YRDb3xIB6glFNZSciZXpi/view|{{https://drive.google.com/thumbnail?id=1gosKOamMDq3YRDb3xIB6glFNZSciZXpi&sz=w200}}]]\n[[https://drive.google.com/drive/folders/1qR5RpWzoUDVrY7gvuldhDCdJMcLmrUkE|📁 Toutes les pièces (2)]]\n**Contacts d'accès** :\nAccès — conforme le 2026-09-30\n**Parties liées** :\nCOMMUNE DE BALBIGNY — Bailleur, Contact Bailleur (Migration GID part3) — conforme le 2026-10-21\n\n**Fiche d'accès**\nDigicode: NON Badge: Boite à clés: Non Portail / Portillon: Electronique Délais de prévenance: Accès autonome ? Oui Accès équipement(s): Badge: Clés: Clé électronique ABLOY Cadenas: Accès aérien(s): Digicode: NON Badge: Clés: Clé mécanique Cadenas: Commentaire d'accès: 30/09/2026 D cockpit O+M : Accès en autonomie sans prévenance",
-    "etat_wo": "Travaux planifiés",
-    "origine": "airtable",
-    "nom_site": "BALBIGNY",
-    "wo": "WO-247952",
-    "travaux": "Bonjour Michael,\n\nun REAM Orange va etre lancé le 14/12/2026\n=> est il possible de nettoyer et enlever les ronces à l'intérieur de la ZT sur ce site (voir photos)\n\nMerci pour vos actions rapides\n\nOlivier",
-    "priorite": "P3",
-    "scope": "EVT - Environnement Technique",
-    "departement": "42",
-    "acces_detail": "Digicode: NON Badge: Boite à clés: Non Portail / Portillon: Electronique Délais de prévenance: Accès autonome ? Oui Accès équipement(s): Badge: Clés: Clé électronique ABLOY Cadenas: Accès aérien(s): Digicode: NON Badge: Clés: Clé mécanique Cadenas: Commentaire d'accès: 30/09/2026 D cockpit O+M : Accès en autonomie sans prévenance",
-    "date_planification": "2026-12-08",
-    "equipe": "Lassana Konate",
-    "equipier": "Haikel",
-    "etat_terrain": "fait",
-    "declare_par": "L K",
-    "declare_le": "2026-12-03",
-    "calque": "mc",
-    "code_fra": "FRA04200149",
-    "das_prevenance": "non renseigné par TOTEM",
-    "acces_autonome": "autonome",
-    "acces_motif": "clé électronique ILOQ ou ABLOY",
-    "_umap_options": {
-     "color": "#15803D",
-     "iconClass": "Drop",
-     "iconUrl": "LK/H"
     }
    }
   },
@@ -1102,6 +907,38 @@
     "code_fra": "FRA05900010",
     "acces_autonome": "non_autonome",
     "acces_motif": "la fiche déclare l'accès non autonome",
+    "_umap_options": {
+     "color": "#DC2626",
+     "iconClass": "Drop"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.19752,
+     47.704321
+    ]
+   },
+   "properties": {
+    "name": "FRA07200156 — COULONGE",
+    "description": "**Numéro de Work Order** : WO-248038\n**État du WO** : Activé\n**Travaux à réaliser** : Réaliser l'EV du site et remettre en état la clôture suite a la plainte du Bailleur\n**Scope de maintenance** : EVT - Environnement Technique\n**Priorité** : Travaux Programmés\n**Verdict d'autonomie** : non_autonome\n**Motif du verdict** : badge Cobalt à retirer au préalable\n**Délai de prévenance** : aucune\n**Provenance du repère** : airtable\n**Numéro de département** : 72\n**Nom du site** : COULONGE\n**Coordonnées** : 47.704321, 0.197520\n[[https://www.google.com/maps?q=47.704321,0.197520|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.704321,0.197520|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.7215,0.29511|Décheterie de Verneil le Chetif (Verneil-le-Chétif, 7.5 km)]] — 0243467330\n[[https://www.google.com/maps?q=47.6351,0.164581|Décheterie du Lude (Le Lude*, 8.1 km)]] — 0243941373\n[[https://www.google.com/maps?q=47.7873,0.111357|Déchèterie Oize (Oizé, 11.3 km)]] — 0243770322\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.704321,0.197520,12z|Toutes les déchèteries autour du site 🗑️]]\n**Pièces jointes du WO** (3) :\n[[https://drive.google.com/file/d/1iDpbyaln-tas4qHHkfzOvHHMIzmzVOKD/view|{{https://drive.google.com/thumbnail?id=1iDpbyaln-tas4qHHkfzOvHHMIzmzVOKD&sz=w200}}]] [[https://drive.google.com/file/d/1MEsOMvySUOWFNNpCxpOlvtkgK97gzfhA/view|{{https://drive.google.com/thumbnail?id=1MEsOMvySUOWFNNpCxpOlvtkgK97gzfhA&sz=w200}}]] [[https://drive.google.com/file/d/1Z2YMa61HYnaVZBYY7uQJjgsf-cLfd2tU/view|{{https://drive.google.com/thumbnail?id=1Z2YMa61HYnaVZBYY7uQJjgsf-cLfd2tU&sz=w200}}]]\n[[https://drive.google.com/drive/folders/1eDErMHH4UV5WiAzlHaK0c-hgknEdzxcR|📁 Toutes les pièces (3)]]\n\n**Fiche d'accès**\nDigicode: Badge: COBALT Boite à clés: Portail / Portillon: - Abloy serrure OR/ABZSF installée le 11/03/2021 Délais de prévenance: 0.0 Accès autonome ? Accès équipement(s): Badge: Clés: Clé électronique ABLOY Cadenas: Accès aérien(s): Digicode: Badge: Clés: Clé électronique ABLOY Cadenas: Commentaire d'accès: 15/04/26 D cockpit O+M: Site DIG 3, responsable à contacter en cas de soucis d'accès: gwenaelle.ogercouturier@orange.com",
+    "etat_wo": "Activé",
+    "origine": "airtable",
+    "nom_site": "COULONGE",
+    "wo": "WO-248038",
+    "travaux": "Réaliser l'EV du site et remettre en état la clôture suite a la plainte du Bailleur",
+    "priorite": "Travaux Programmés",
+    "scope": "EVT - Environnement Technique",
+    "departement": "72",
+    "acces_detail": "Digicode: Badge: COBALT Boite à clés: Portail / Portillon: - Abloy serrure OR/ABZSF installée le 11/03/2021 Délais de prévenance: 0.0 Accès autonome ? Accès équipement(s): Badge: Clés: Clé électronique ABLOY Cadenas: Accès aérien(s): Digicode: Badge: Clés: Clé électronique ABLOY Cadenas: Commentaire d'accès: 15/04/26 D cockpit O+M: Site DIG 3, responsable à contacter en cas de soucis d'accès: gwenaelle.ogercouturier@orange.com",
+    "calque": "mc",
+    "code_fra": "FRA07200156",
+    "das_prevenance": "aucune",
+    "acces_autonome": "non_autonome",
+    "acces_motif": "badge Cobalt à retirer au préalable",
     "_umap_options": {
      "color": "#DC2626",
      "iconClass": "Drop"
