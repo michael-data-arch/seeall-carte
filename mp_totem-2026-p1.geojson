@@ -315,7 +315,7 @@
    },
    "properties": {
     "name": "FRA03700020 — TOURS_MARCEAU_FT",
-    "description": "**Numéro de Work Order** : WO-204253\n**État du WO** : Travaux planifiés\n**Scope de maintenance** : EVT - Environnement Technique + SH - Structure Haute\n**Date de planification** : 2026-11-30\n**Nécessité d'une nacelle** : oui\n**Verdict d'autonomie** : non_autonome\n**Motif du verdict** : site DIG Orange, non autonome par prudence\n**Numéro de DAS** : DAS-N0268934\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-14\n**Fin de validité** : 2026-12-14\n**Origine de la DAS** : airtable\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Numéro de département** : 37\n**Nom du site** : TOURS_MARCEAU_FT\n**Coordonnées** : 47.389942, 0.676545\n[[https://www.google.com/maps?q=47.389942,0.676545|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.389942,0.676545|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.3917,0.799823|Déchèterie de Montlouis sur Loire (Montlouis-sur-Loire, 9.3 km)]] — 0247255550\n[[https://www.google.com/maps?q=47.4369,0.518596|Déchèterie de Pernay (Pernay, 13.0 km)]] — 0247298100\n[[https://www.google.com/maps?q=47.5041,0.622974|Déchèterie de Saint Antoine du Rocher (Saint-Antoine-du-Rocher, 13.3 km)]] — 0247298100\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.389942,0.676545,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode:\nBadge: badge FT\nBoite à clés:\nPortail / Portillon:\nDélais de prévenance:\nAccès autonome ?\n\nAccès équipement(s):\nBadge: BADGE FT\nClés:\nCadenas:\n\nAccès aérien(s):\nDigicode:\nBadge:\nClés:\nCadenas:\n\nCommentaire d'accès: 07/05/26 D cockpit O+M:\nSite DIG 14, responsable à contacter en cas de soucis d'accès: yannick.lemorvan@orange.com en copie sylvain.berrueco@orange.com",
+    "description": "**Numéro de Work Order** : WO-204253\n**État du WO** : Travaux planifiés\n**Scope de maintenance** : EVT - Environnement Technique + SH - Structure Haute\n**Date de planification** : 2026-11-30\n**Nécessité d'une nacelle** : oui\n**Verdict d'autonomie** : non_autonome\n**Motif du verdict** : site DIG Orange, non autonome par prudence\n**Numéro de DAS** : DAS-N0268934\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-14\n**Fin de validité** : 2026-12-14\n**Origine de la DAS** : airtable\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Numéro de département** : 37\n**Nom du site** : TOURS_MARCEAU_FT\n**Coordonnées** : 47.389942, 0.676545\n[[https://www.google.com/maps?q=47.389942,0.676545|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.389942,0.676545|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.3917,0.799823|Déchèterie de Montlouis sur Loire (Montlouis-sur-Loire, 9.3 km)]] — 0247255550\n[[https://www.google.com/maps?q=47.4369,0.518596|Déchèterie de Pernay (Pernay, 13.0 km)]] — 0247298100\n[[https://www.google.com/maps?q=47.5041,0.622974|Déchèterie de Saint Antoine du Rocher (Saint-Antoine-du-Rocher, 13.3 km)]] — 0247298100\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.389942,0.676545,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode: /\nBadge: /\nBoite à clés: /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance:\nAccès autonome ?\n\nCommentaire d'accès: 07/05/26 D cockpit O+M:\nSite DIG 14, responsable à contacter en cas de soucis d'accès: yannick.lemorvan@orange.com en copie sylvain.berrueco@orange.com",
     "origine": "airtable",
     "campagne": "TOTEM 2026 passage 1",
     "towerco": "TOTEM",
@@ -325,7 +325,7 @@
     "scope": "EVT - Environnement Technique + SH - Structure Haute",
     "etat_wo": "Travaux planifiés",
     "wo": "WO-204253",
-    "acces_detail": "Digicode:\nBadge: badge FT\nBoite à clés:\nPortail / Portillon:\nDélais de prévenance:\nAccès autonome ?\n\nAccès équipement(s):\nBadge: BADGE FT\nClés:\nCadenas:\n\nAccès aérien(s):\nDigicode:\nBadge:\nClés:\nCadenas:\n\nCommentaire d'accès: 07/05/26 D cockpit O+M:\nSite DIG 14, responsable à contacter en cas de soucis d'accès: yannick.lemorvan@orange.com en copie sylvain.berrueco@orange.com",
+    "acces_detail": "Digicode: /\nBadge: /\nBoite à clés: /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance:\nAccès autonome ?\n\nCommentaire d'accès: 07/05/26 D cockpit O+M:\nSite DIG 14, responsable à contacter en cas de soucis d'accès: yannick.lemorvan@orange.com en copie sylvain.berrueco@orange.com",
     "date_planification": "2026-11-30",
     "nacelle": true,
     "das_numero": "DAS-N0268934",
@@ -354,7 +354,7 @@
    },
    "properties": {
     "name": "FRA03700024 — TOURS_ECOLE",
-    "description": "**Numéro de Work Order** : WO-205956\n**État du WO** : Travaux planifiés\n**Scope de maintenance** : EVT - Environnement Technique + SH - Structure Haute\n**Date de planification** : 2026-11-30\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : la fiche ne tranche pas\n**Numéro de DAS** : DAS-N0268930\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-14\n**Fin de validité** : 2026-12-14\n**Délai de prévenance** : 10 jours\n**Origine de la DAS** : airtable\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Numéro de département** : 37\n**Nom du site** : TOURS_ECOLE\n**Coordonnées** : 47.389219, 0.694626\n[[https://www.google.com/maps?q=47.389219,0.694626|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.389219,0.694626|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.3917,0.799823|Déchèterie de Montlouis sur Loire (Montlouis-sur-Loire, 7.9 km)]] — 0247255550\n[[https://www.google.com/maps?q=47.4327,0.84376|Déchèterie de Vernou sur Brenne (Vernou-sur-Brenne, 12.2 km)]] — 0247255550\n[[https://www.google.com/maps?q=47.2984,0.794477|Déchèterie la Pommeraye Esvres sur Indre (Esvres, 12.6 km)]] — 0247267373\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.389219,0.694626,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode:\nBadge:\nBoite à clés: Oui\nPortail / Portillon:\nDélais de prévenance: 10.0\nAccès autonome ? Non\n\nAccès équipement(s):\nBadge:\nClés: Clé bailleur\nCadenas:\n\nAccès aérien(s):\nDigicode:\nBadge:\nClés:\nCadenas:\n\nCommentaire d'accès: «JPG 31082025 ATTENTION PAR CDS => SITE SNCF, mais SNCF MOBILITES, process différent de SNCF Réseaux.\nPrévenance à faire vers l’adresse mail suivante , il faut demander l’autorisation à guichet.operateurs.mobile.immobilier.OUEST@sncf.fr»",
+    "description": "**Numéro de Work Order** : WO-205956\n**État du WO** : Travaux planifiés\n**Scope de maintenance** : EVT - Environnement Technique + SH - Structure Haute\n**Date de planification** : 2026-11-30\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : la fiche ne tranche pas\n**Numéro de DAS** : DAS-N0268930\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-14\n**Fin de validité** : 2026-12-14\n**Délai de prévenance** : 10 jours\n**Origine de la DAS** : airtable\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Numéro de département** : 37\n**Nom du site** : TOURS_ECOLE\n**Coordonnées** : 47.389219, 0.694626\n[[https://www.google.com/maps?q=47.389219,0.694626|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.389219,0.694626|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.3917,0.799823|Déchèterie de Montlouis sur Loire (Montlouis-sur-Loire, 7.9 km)]] — 0247255550\n[[https://www.google.com/maps?q=47.4327,0.84376|Déchèterie de Vernou sur Brenne (Vernou-sur-Brenne, 12.2 km)]] — 0247255550\n[[https://www.google.com/maps?q=47.2984,0.794477|Déchèterie la Pommeraye Esvres sur Indre (Esvres, 12.6 km)]] — 0247267373\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.389219,0.694626,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode: /\nBadge: /\nBoite à clés: Oui / 163:3\nTOTEM BOX: /\nNécessité trousseau: Oui / A COTE DE LA PORTE ACCES TERRASSE AU 7 E, DEMANDER LA CLES DE LA BOITE A CLES AU BUREAU 101 1ER ETAGE OU A L’ACCEUIL\nCadenas: /\nDélais de prévenance: 10.0\nAccès autonome ? Non\n\nCommentaire d'accès: «JPG 31082025 ATTENTION PAR CDS => SITE SNCF, mais SNCF MOBILITES, process différent de SNCF Réseaux.\nPrévenance à faire vers l’adresse mail suivante , il faut demander l’autorisation à guichet.operateurs.mobile.immobilier.OUEST@sncf.fr»",
     "origine": "airtable",
     "campagne": "TOTEM 2026 passage 1",
     "towerco": "TOTEM",
@@ -364,7 +364,7 @@
     "scope": "EVT - Environnement Technique + SH - Structure Haute",
     "etat_wo": "Travaux planifiés",
     "wo": "WO-205956",
-    "acces_detail": "Digicode:\nBadge:\nBoite à clés: Oui\nPortail / Portillon:\nDélais de prévenance: 10.0\nAccès autonome ? Non\n\nAccès équipement(s):\nBadge:\nClés: Clé bailleur\nCadenas:\n\nAccès aérien(s):\nDigicode:\nBadge:\nClés:\nCadenas:\n\nCommentaire d'accès: «JPG 31082025 ATTENTION PAR CDS => SITE SNCF, mais SNCF MOBILITES, process différent de SNCF Réseaux.\nPrévenance à faire vers l’adresse mail suivante , il faut demander l’autorisation à guichet.operateurs.mobile.immobilier.OUEST@sncf.fr»",
+    "acces_detail": "Digicode: /\nBadge: /\nBoite à clés: Oui / 163:3\nTOTEM BOX: /\nNécessité trousseau: Oui / A COTE DE LA PORTE ACCES TERRASSE AU 7 E, DEMANDER LA CLES DE LA BOITE A CLES AU BUREAU 101 1ER ETAGE OU A L’ACCEUIL\nCadenas: /\nDélais de prévenance: 10.0\nAccès autonome ? Non\n\nCommentaire d'accès: «JPG 31082025 ATTENTION PAR CDS => SITE SNCF, mais SNCF MOBILITES, process différent de SNCF Réseaux.\nPrévenance à faire vers l’adresse mail suivante , il faut demander l’autorisation à guichet.operateurs.mobile.immobilier.OUEST@sncf.fr»",
     "date_planification": "2026-11-30",
     "das_numero": "DAS-N0268930",
     "das_statut": "Acceptée",
@@ -616,7 +616,7 @@
    },
    "properties": {
     "name": "FRA04500087 — MONTARGIS_AMILLY",
-    "description": "**Numéro de Work Order** : WO-205970\n**État du WO** : Travaux planifiés\n**Scope de maintenance** : EVT - Environnement Technique + SH - Structure Haute\n**Date de planification** : 2026-09-30\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : le bailleur n'a pas encore donné les modalités\n**Numéro de DAS** : DAS-N0272589\n**Statut de la DAS** : Suspendue\n**Début de validité** : 2026-12-21\n**Fin de validité** : 2026-12-21\n**Délai de prévenance** : 10 jours\n**Origine de la DAS** : airtable\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Adresse du site** : 552, Rue du Maréchal Juin\n**Numéro de département** : 45\n**Nom du site** : MONTARGIS_AMILLY\n**Coordonnées** : 47.971944, 2.779167\n[[https://www.google.com/maps?q=47.971944,2.779167|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.971944,2.779167|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=48.0038,2.7704|Déchèterie d'Amilly (Amilly, 3.6 km)]] — 0238891604\n[[https://www.google.com/maps?q=48.0352,2.66458|Déchèterie de Corquilleroy (CORQUILLEROY, 11.1 km)]] — 0238873742\n[[https://www.google.com/maps?q=47.9277,2.92389|Déchèterie de Châteaurenard (Château-Renard, 11.8 km)]] — 0679208983\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.971944,2.779167,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode: / NON\nBadge: /\nBoite à clés: /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance: 10.0\nAccès autonome ? Non\n\nCommentaire d'accès: 08/01/2026 M cockpit O+M :\n📝 Formulaire à remplir par TOTEM :\n👉 www.antennistegdo.toutsurmesservices.fr\n⏳ Délai de prévenance : 10 jours à l’avance\n🔑 Accès : Les modalités seront précisées par le bailleur dans sa réponse",
+    "description": "**Numéro de Work Order** : WO-205970\n**État du WO** : Travaux planifiés\n**Scope de maintenance** : EVT - Environnement Technique + SH - Structure Haute\n**Date de planification** : 2026-09-30\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : le bailleur n'a pas encore donné les modalités\n**Numéro de DAS** : DAS-N0272589\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-21\n**Fin de validité** : 2026-12-21\n**Délai de prévenance** : 10 jours\n**Origine de la DAS** : airtable\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Adresse du site** : 552, Rue du Maréchal Juin\n**Numéro de département** : 45\n**Nom du site** : MONTARGIS_AMILLY\n**Coordonnées** : 47.971944, 2.779167\n[[https://www.google.com/maps?q=47.971944,2.779167|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.971944,2.779167|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=48.0038,2.7704|Déchèterie d'Amilly (Amilly, 3.6 km)]] — 0238891604\n[[https://www.google.com/maps?q=48.0352,2.66458|Déchèterie de Corquilleroy (CORQUILLEROY, 11.1 km)]] — 0238873742\n[[https://www.google.com/maps?q=47.9277,2.92389|Déchèterie de Châteaurenard (Château-Renard, 11.8 km)]] — 0679208983\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.971944,2.779167,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode: / NON\nBadge: /\nBoite à clés: /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance: 10.0\nAccès autonome ? Non\n\nCommentaire d'accès: 08/01/2026 M cockpit O+M :\n📝 Formulaire à remplir par TOTEM :\n👉 www.antennistegdo.toutsurmesservices.fr\n⏳ Délai de prévenance : 10 jours à l’avance\n🔑 Accès : Les modalités seront précisées par le bailleur dans sa réponse",
     "origine": "airtable",
     "campagne": "TOTEM 2026 passage 1",
     "towerco": "TOTEM",
@@ -630,7 +630,7 @@
     "acces_detail": "Digicode: / NON\nBadge: /\nBoite à clés: /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance: 10.0\nAccès autonome ? Non\n\nCommentaire d'accès: 08/01/2026 M cockpit O+M :\n📝 Formulaire à remplir par TOTEM :\n👉 www.antennistegdo.toutsurmesservices.fr\n⏳ Délai de prévenance : 10 jours à l’avance\n🔑 Accès : Les modalités seront précisées par le bailleur dans sa réponse",
     "date_planification": "2026-09-30",
     "das_numero": "DAS-N0272589",
-    "das_statut": "Suspendue",
+    "das_statut": "Acceptée",
     "das_debut": "2026-12-21",
     "das_fin": "2026-12-21",
     "das_provenance": "airtable",
@@ -1127,49 +1127,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     0.1171951,
-     49.5052316
-    ]
-   },
-   "properties": {
-    "name": "FRA07600262 — LE_HAVRE_PARC_OR",
-    "description": "**Numéro de Work Order** : WO-205930\n**État du WO** : CR Refusé\n**Scope de maintenance** : EVT - Environnement Technique + SH - Structure Haute\n**Date de planification** : 2026-10-19\n**Verdict d'autonomie** : autonome\n**Motif du verdict** : clé électronique ILOQ ou ABLOY\n**Numéro de DAS** : DAS-N0241580\n**Statut de la DAS** : Refusée\n**Début de validité** : 2026-10-19\n**Fin de validité** : 2026-10-19\n**Délai de prévenance** : 2 jours\n**Origine de la DAS** : airtable\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : Manu\n**Date de la déclaration** : 2026-10-19\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Adresse du site** : Immeuble ALCEANE - 14 Rue Charles Yvray\n**Numéro de département** : 76\n**Nom du site** : LE_HAVRE_PARC_OR\n**Coordonnées** : 49.505232, 0.117195\n[[https://www.google.com/maps?q=49.505232,0.117195|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.505232,0.117195|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=49.4125,0.262325|Déchèterie de Honfleur (Honfleur, 14.7 km)]]\n[[https://www.google.com/maps?q=49.3696,0.130053|Déchèterie la Croix Sonnet-touques (Touques, 15.1 km)]]\n[[https://www.google.com/maps?q=49.6321,0.259922|Déchèterie Criquetot l'Esneval (Criquetot-l'Esneval, 17.5 km)]] — 0235289868\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@49.505232,0.117195,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode:\nBadge: BADGE ABSENT\nBoite à clés: Oui\nPortail / Portillon:\nDélais de prévenance: 2.0\nAccès autonome ? Oui\n\nAccès équipement(s):\nBadge:\nClés: Clé électronique ILOQ\nCadenas:\n\nAccès aérien(s):\nDigicode:\nBadge:\nClés: Clé mécanique\nCadenas:\n\nCommentaire d'accès: 20/07/2026 M cockpit O+M :\n*Pour toute intervention sans nacelle, merci d'envoyer un mail de prévenance informative a\nM.Letellier@alceane.fr\nC.Desaintnicolas@alceane.fr\nA.Maze@alceane.fr\nA.Joly@alceane.fr\n\n*Pour les petits travaux de maintenances:\n- Accès en autonomie\n\n*Pour les gros travaux avec des engins: 15 jours ouvrés à l'avance\n\n*Pour les commandes de badges (150€ HT) ou de clefs d’accès (50€ HT) en cas de pertes ou de détériorations des accès initialement remis par le bailleur: operateur.commandeacces@alceane.fr",
-    "origine": "airtable",
-    "campagne": "TOTEM 2026 passage 1",
-    "towerco": "TOTEM",
-    "ressources": "SEE ALL",
-    "nom_site": "LE_HAVRE_PARC_OR",
-    "adresse": "Immeuble ALCEANE - 14 Rue Charles Yvray",
-    "departement": "76",
-    "scope": "EVT - Environnement Technique + SH - Structure Haute",
-    "etat_wo": "CR Refusé",
-    "wo": "WO-205930",
-    "acces_detail": "Digicode:\nBadge: BADGE ABSENT\nBoite à clés: Oui\nPortail / Portillon:\nDélais de prévenance: 2.0\nAccès autonome ? Oui\n\nAccès équipement(s):\nBadge:\nClés: Clé électronique ILOQ\nCadenas:\n\nAccès aérien(s):\nDigicode:\nBadge:\nClés: Clé mécanique\nCadenas:\n\nCommentaire d'accès: 20/07/2026 M cockpit O+M :\n*Pour toute intervention sans nacelle, merci d'envoyer un mail de prévenance informative a\nM.Letellier@alceane.fr\nC.Desaintnicolas@alceane.fr\nA.Maze@alceane.fr\nA.Joly@alceane.fr\n\n*Pour les petits travaux de maintenances:\n- Accès en autonomie\n\n*Pour les gros travaux avec des engins: 15 jours ouvrés à l'avance\n\n*Pour les commandes de badges (150€ HT) ou de clefs d’accès (50€ HT) en cas de pertes ou de détériorations des accès initialement remis par le bailleur: operateur.commandeacces@alceane.fr",
-    "date_planification": "2026-10-19",
-    "das_numero": "DAS-N0241580",
-    "das_statut": "Refusée",
-    "das_debut": "2026-10-19",
-    "das_fin": "2026-10-19",
-    "das_provenance": "airtable",
-    "das_prevenance": "2 jours",
-    "etat_terrain": "fait",
-    "declare_par": "Manu",
-    "declare_le": "2026-10-19",
-    "calque": "mp-totem-2026-p1",
-    "code_fra": "FRA07600262",
-    "acces_autonome": "autonome",
-    "acces_motif": "clé électronique ILOQ ou ABLOY",
-    "_umap_options": {
-     "color": "#15803D",
-     "iconClass": "Circle"
-    }
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      0.1259448,
      49.5233904
     ]
@@ -1315,50 +1272,6 @@
     "acces_motif": "la fiche déclare l'accès non autonome",
     "_umap_options": {
      "color": "#F59E0B",
-     "iconClass": "Circle"
-    }
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     0.9175921,
-     49.6688878
-    ]
-   },
-   "properties": {
-    "name": "FRA07600299 — YERVILLE",
-    "description": "**Numéro de Work Order** : WO-205620\n**État du WO** : CR Refusé\n**Scope de maintenance** : EVT - Environnement Technique + SH - Structure Haute\n**Date de planification** : 2026-11-03\n**Nécessité d'une nacelle** : oui\n**Verdict d'autonomie** : autonome\n**Motif du verdict** : boîte à clés sur site\n**Numéro de DAS** : DAS-N0247241\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-11-03\n**Fin de validité** : 2026-11-03\n**Délai de prévenance** : 15 jours\n**Origine de la DAS** : airtable\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : Manu\n**Date de la déclaration** : 2026-11-03\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Adresse du site** : Château d'eau\n**Numéro de département** : 76\n**Nom du site** : YERVILLE\n**Coordonnées** : 49.668888, 0.917592\n[[https://www.google.com/maps?q=49.668888,0.917592|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.668888,0.917592|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=49.6659,0.879327|Déchèterie Yerville (Yerville, 2.8 km)]] — 0235962263\n[[https://www.google.com/maps?q=49.6032,0.843458|Déchèterie de Croix-mare (Croix-Mare, 9.0 km)]] — 0607907785\n[[https://www.google.com/maps?q=49.6999,1.07605|Déchèterie Vassonville (Vassonville, 11.9 km)]] — 0235793070\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@49.668888,0.917592,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode: NON\nBadge: NON\nBoite à clés:\nPortail / Portillon:\nDélais de prévenance: 15.0\nAccès autonome ? Non\n\nAccès équipement(s):\nBadge:\nClés:\nCadenas:\n\nAccès aérien(s):\nDigicode:\nBadge:\nClés: Clé bailleur\nCadenas:\n\nCommentaire d'accès: RA 3/6/25\nConditions d'accès :\n- Pour toute intervention, remplir le formulaire et l’envoyer au fermier.\n\nContact bailleur :\n- Nom : M. GENDRIN\n- Téléphone : 02 32 70 14 46\n- Email : samuel.gendrin@siaepa-yerville.fr\nBoite Cle :La boite à clé se situe dans un plot béton sur la gauche du portail d’entrée /Vide / Attention, le site longe la N29 où circulent beaucoup de véhicules. Se garer sur la place de parking devant le château d’eau, ou à l’intérieur de la parcelle. Pour accéder au site, prévenir kevin.parent@veolia.com / antenniste76.eau-no@veolia.com\n\nAttention, le site longe la N29 où circulent beaucoup de véhicules. Se garer sur la place de parking devant le château d’eau, ou à l’intérieur de la parcelle. Pour accéder au site, prévenir Monsieur Nicolas LERIBLE (06 20 82 50 84) et demander les clefs à Monsieur Christophe SENECAL (06 20 30 68 85) - Effectuer la demande auprès de Samuel.Gendrin@siaepa-yerville.fr en priorité 1 semaine avant l’intervention",
-    "origine": "airtable",
-    "campagne": "TOTEM 2026 passage 1",
-    "towerco": "TOTEM",
-    "ressources": "SEE ALL",
-    "nom_site": "YERVILLE",
-    "adresse": "Château d'eau",
-    "departement": "76",
-    "scope": "EVT - Environnement Technique + SH - Structure Haute",
-    "etat_wo": "CR Refusé",
-    "wo": "WO-205620",
-    "acces_detail": "Digicode: NON\nBadge: NON\nBoite à clés:\nPortail / Portillon:\nDélais de prévenance: 15.0\nAccès autonome ? Non\n\nAccès équipement(s):\nBadge:\nClés:\nCadenas:\n\nAccès aérien(s):\nDigicode:\nBadge:\nClés: Clé bailleur\nCadenas:\n\nCommentaire d'accès: RA 3/6/25\nConditions d'accès :\n- Pour toute intervention, remplir le formulaire et l’envoyer au fermier.\n\nContact bailleur :\n- Nom : M. GENDRIN\n- Téléphone : 02 32 70 14 46\n- Email : samuel.gendrin@siaepa-yerville.fr\nBoite Cle :La boite à clé se situe dans un plot béton sur la gauche du portail d’entrée /Vide / Attention, le site longe la N29 où circulent beaucoup de véhicules. Se garer sur la place de parking devant le château d’eau, ou à l’intérieur de la parcelle. Pour accéder au site, prévenir kevin.parent@veolia.com / antenniste76.eau-no@veolia.com\n\nAttention, le site longe la N29 où circulent beaucoup de véhicules. Se garer sur la place de parking devant le château d’eau, ou à l’intérieur de la parcelle. Pour accéder au site, prévenir Monsieur Nicolas LERIBLE (06 20 82 50 84) et demander les clefs à Monsieur Christophe SENECAL (06 20 30 68 85) - Effectuer la demande auprès de Samuel.Gendrin@siaepa-yerville.fr en priorité 1 semaine avant l’intervention",
-    "date_planification": "2026-11-03",
-    "nacelle": true,
-    "das_numero": "DAS-N0247241",
-    "das_statut": "Acceptée",
-    "das_debut": "2026-11-03",
-    "das_fin": "2026-11-03",
-    "das_provenance": "airtable",
-    "das_prevenance": "15 jours",
-    "etat_terrain": "fait",
-    "declare_par": "Manu",
-    "declare_le": "2026-11-03",
-    "calque": "mp-totem-2026-p1",
-    "code_fra": "FRA07600299",
-    "acces_autonome": "autonome",
-    "acces_motif": "boîte à clés sur site",
-    "_umap_options": {
-     "color": "#15803D",
      "iconClass": "Circle"
     }
    }
