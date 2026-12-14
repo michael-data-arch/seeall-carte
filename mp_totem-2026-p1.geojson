@@ -273,7 +273,7 @@
    },
    "properties": {
     "name": "FRA03700020 — TOURS_MARCEAU_FT",
-    "description": "**Numéro de Work Order** : WO-204253\n**État du WO** : Travaux planifiés\n**Scope de maintenance** : EVT - Environnement Technique + SH - Structure Haute\n**Date de planification** : 2026-11-30\n**Nécessité d'une nacelle** : oui\n**Verdict d'autonomie** : non_autonome\n**Motif du verdict** : site DIG Orange, non autonome par prudence\n**Numéro de DAS** : DAS-N0268934\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-14\n**Fin de validité** : 2026-12-14\n**Origine de la DAS** : airtable\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Numéro de département** : 37\n**Nom du site** : TOURS_MARCEAU_FT\n**Coordonnées** : 47.389942, 0.676545\n[[https://www.google.com/maps?q=47.389942,0.676545|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.389942,0.676545|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.3917,0.799823|Déchèterie de Montlouis sur Loire (Montlouis-sur-Loire, 9.3 km)]] — 0247255550\n[[https://www.google.com/maps?q=47.4369,0.518596|Déchèterie de Pernay (Pernay, 13.0 km)]] — 0247298100\n[[https://www.google.com/maps?q=47.5041,0.622974|Déchèterie de Saint Antoine du Rocher (Saint-Antoine-du-Rocher, 13.3 km)]] — 0247298100\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.389942,0.676545,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode: /\nBadge: /\nBoite à clés: /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance:\nAccès autonome ?\n\nCommentaire d'accès: 07/05/26 D cockpit O+M:\nSite DIG 14, responsable à contacter en cas de soucis d'accès: yannick.lemorvan@orange.com en copie sylvain.berrueco@orange.com",
+    "description": "**Numéro de Work Order** : WO-204253\n**État du WO** : Travaux planifiés\n**Scope de maintenance** : EVT - Environnement Technique + SH - Structure Haute\n**Date de planification** : 2026-11-30\n**Nécessité d'une nacelle** : oui\n**Verdict d'autonomie** : non_autonome\n**Motif du verdict** : site DIG Orange, non autonome par prudence\n**Numéro de DAS** : DAS-N0268934\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-14\n**Fin de validité** : 2026-12-14\n**Origine de la DAS** : airtable\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : Manu\n**Date de la déclaration** : 2026-12-14\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Numéro de département** : 37\n**Nom du site** : TOURS_MARCEAU_FT\n**Coordonnées** : 47.389942, 0.676545\n[[https://www.google.com/maps?q=47.389942,0.676545|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.389942,0.676545|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.3917,0.799823|Déchèterie de Montlouis sur Loire (Montlouis-sur-Loire, 9.3 km)]] — 0247255550\n[[https://www.google.com/maps?q=47.4369,0.518596|Déchèterie de Pernay (Pernay, 13.0 km)]] — 0247298100\n[[https://www.google.com/maps?q=47.5041,0.622974|Déchèterie de Saint Antoine du Rocher (Saint-Antoine-du-Rocher, 13.3 km)]] — 0247298100\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.389942,0.676545,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode: /\nBadge: /\nBoite à clés: /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance:\nAccès autonome ?\n\nCommentaire d'accès: 07/05/26 D cockpit O+M:\nSite DIG 14, responsable à contacter en cas de soucis d'accès: yannick.lemorvan@orange.com en copie sylvain.berrueco@orange.com",
     "origine": "airtable",
     "campagne": "TOTEM 2026 passage 1",
     "towerco": "TOTEM",
@@ -291,12 +291,15 @@
     "das_debut": "2026-12-14",
     "das_fin": "2026-12-14",
     "das_provenance": "airtable",
+    "etat_terrain": "fait",
+    "declare_par": "Manu",
+    "declare_le": "2026-12-14",
     "calque": "mp-totem-2026-p1",
     "code_fra": "FRA03700020",
     "acces_autonome": "non_autonome",
     "acces_motif": "site DIG Orange, non autonome par prudence",
     "_umap_options": {
-     "color": "#F59E0B",
+     "color": "#15803D",
      "iconClass": "Circle"
     }
    }
