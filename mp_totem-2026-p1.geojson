@@ -315,7 +315,7 @@
    },
    "properties": {
     "name": "FRA03700024 — TOURS_ECOLE",
-    "description": "**Numéro de Work Order** : WO-205956\n**État du WO** : Travaux planifiés\n**Scope de maintenance** : EVT - Environnement Technique + SH - Structure Haute\n**Date de planification** : 2026-11-30\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : la fiche ne tranche pas\n**Numéro de DAS** : DAS-N0268930\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-14\n**Fin de validité** : 2026-12-14\n**Délai de prévenance** : 10 jours\n**Origine de la DAS** : airtable\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Numéro de département** : 37\n**Nom du site** : TOURS_ECOLE\n**Coordonnées** : 47.389219, 0.694626\n[[https://www.google.com/maps?q=47.389219,0.694626|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.389219,0.694626|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.3917,0.799823|Déchèterie de Montlouis sur Loire (Montlouis-sur-Loire, 7.9 km)]] — 0247255550\n[[https://www.google.com/maps?q=47.4327,0.84376|Déchèterie de Vernou sur Brenne (Vernou-sur-Brenne, 12.2 km)]] — 0247255550\n[[https://www.google.com/maps?q=47.2984,0.794477|Déchèterie la Pommeraye Esvres sur Indre (Esvres, 12.6 km)]] — 0247267373\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.389219,0.694626,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode: /\nBadge: /\nBoite à clés: Oui / 163:3\nTOTEM BOX: /\nNécessité trousseau: Oui / A COTE DE LA PORTE ACCES TERRASSE AU 7 E, DEMANDER LA CLES DE LA BOITE A CLES AU BUREAU 101 1ER ETAGE OU A L’ACCEUIL\nCadenas: /\nDélais de prévenance: 10.0\nAccès autonome ? Non\n\nCommentaire d'accès: «JPG 31082025 ATTENTION PAR CDS => SITE SNCF, mais SNCF MOBILITES, process différent de SNCF Réseaux.\nPrévenance à faire vers l’adresse mail suivante , il faut demander l’autorisation à guichet.operateurs.mobile.immobilier.OUEST@sncf.fr»",
+    "description": "**Numéro de Work Order** : WO-205956\n**État du WO** : Travaux planifiés\n**Scope de maintenance** : EVT - Environnement Technique + SH - Structure Haute\n**Date de planification** : 2026-11-30\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : la fiche ne tranche pas\n**Numéro de DAS** : DAS-N0268930\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-14\n**Fin de validité** : 2026-12-14\n**Délai de prévenance** : 10 jours\n**Origine de la DAS** : airtable\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : Manu\n**Date de la déclaration** : 2026-12-14\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Numéro de département** : 37\n**Nom du site** : TOURS_ECOLE\n**Coordonnées** : 47.389219, 0.694626\n[[https://www.google.com/maps?q=47.389219,0.694626|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.389219,0.694626|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.3917,0.799823|Déchèterie de Montlouis sur Loire (Montlouis-sur-Loire, 7.9 km)]] — 0247255550\n[[https://www.google.com/maps?q=47.4327,0.84376|Déchèterie de Vernou sur Brenne (Vernou-sur-Brenne, 12.2 km)]] — 0247255550\n[[https://www.google.com/maps?q=47.2984,0.794477|Déchèterie la Pommeraye Esvres sur Indre (Esvres, 12.6 km)]] — 0247267373\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.389219,0.694626,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode: /\nBadge: /\nBoite à clés: Oui / 163:3\nTOTEM BOX: /\nNécessité trousseau: Oui / A COTE DE LA PORTE ACCES TERRASSE AU 7 E, DEMANDER LA CLES DE LA BOITE A CLES AU BUREAU 101 1ER ETAGE OU A L’ACCEUIL\nCadenas: /\nDélais de prévenance: 10.0\nAccès autonome ? Non\n\nCommentaire d'accès: «JPG 31082025 ATTENTION PAR CDS => SITE SNCF, mais SNCF MOBILITES, process différent de SNCF Réseaux.\nPrévenance à faire vers l’adresse mail suivante , il faut demander l’autorisation à guichet.operateurs.mobile.immobilier.OUEST@sncf.fr»",
     "origine": "airtable",
     "campagne": "TOTEM 2026 passage 1",
     "towerco": "TOTEM",
@@ -333,12 +333,15 @@
     "das_fin": "2026-12-14",
     "das_provenance": "airtable",
     "das_prevenance": "10 jours",
+    "etat_terrain": "fait",
+    "declare_par": "Manu",
+    "declare_le": "2026-12-14",
     "calque": "mp-totem-2026-p1",
     "code_fra": "FRA03700024",
     "acces_autonome": "a_confirmer",
     "acces_motif": "la fiche ne tranche pas",
     "_umap_options": {
-     "color": "#F59E0B",
+     "color": "#15803D",
      "iconClass": "Circle"
     }
    }
