@@ -195,33 +195,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     3.034739,
-     50.619642
-    ]
-   },
-   "properties": {
-    "name": "⛔ CONSIGNÉ — FRA05900010 — PLACE_ANTOINE_TACQ",
-    "description": "**⛔ SITE CONSIGNÉ — accès interdit**\nCatégorie : Organes De Securite-Securite Collective Localisation de la consignation : Infrastructures aériennes Date consignation : 2025-10-08 Motif: ACCES AUX AERIENS INTERDIT, ABSENCE DE PROTECTION COLLECTIVE, LIGNE DE VIE ET POINTS D'ANCRAGES MACONNES SANS ETIQUETTES DE CONTROLE, 30/2 ET CABLE DE TERRE DEBRANCHE, TOITURE EN MAUVAIS ETAT\nMC à faire — WO-247529 — Devis Envoyé",
-    "code_fra": "FRA05900010",
-    "nom_site": "PLACE_ANTOINE_TACQ",
-    "consignation": "Consignation",
-    "consignation_detail": "Catégorie : Organes De Securite-Securite Collective Localisation de la consignation : Infrastructures aériennes Date consignation : 2025-10-08 Motif: ACCES AUX AERIENS INTERDIT, ABSENCE DE PROTECTION COLLECTIVE, LIGNE DE VIE ET POINTS D'ANCRAGES MACONNES SANS ETIQUETTES DE CONTROLE, 30/2 ET CABLE DE TERRE DEBRANCHE, TOITURE EN MAUVAIS ETAT",
-    "calques": [
-     "MC à faire"
-    ],
-    "_umap_options": {
-     "color": "#C0392B",
-     "iconClass": "Drop",
-     "iconUrl": "⛔",
-     "iconSize": 32
-    }
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      1.1170083,
      49.4422262
     ]
@@ -397,6 +370,33 @@
     "consignation_detail": "Catégorie : Structure-Corrosion A3 Localisation de la consignation : Infrastructures aériennes Date consignation : 2021-04-12 Motif: INTERDICTION D'ASCENSIONNER : ASCENSION ECHELLE TROU D'HOMME INTERDITE - SUPPORT ÉCHELLE AVEC ROUILLE PERFORANTE. RISQUE DE CHUTE.",
     "calques": [
      "TOTEM 2026 passage 1"
+    ],
+    "_umap_options": {
+     "color": "#C0392B",
+     "iconClass": "Drop",
+     "iconUrl": "⛔",
+     "iconSize": 32
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.095037,
+     49.058166
+    ]
+   },
+   "properties": {
+    "name": "⛔ CONSIGNÉ — FRA09500076 — PONTOISE_DESCARTES",
+    "description": "**⛔ SITE CONSIGNÉ — accès interdit**\nCatégorie : Acces Site-Site ou Accès Deteriore Localisation de la consignation : Infrastructures aériennes Date consignation : 2026-12-14 Motif: ACCES AERIENS ET COMBLES INTERDITS : INFILTRATIONS D'EAU AVEREES EN TOITURE, STRUCTURE FRAGILISEE - RISQUE DE CHUTE D'OBJETS\nMC à faire — WO-247872 — Travaux planifiés",
+    "code_fra": "FRA09500076",
+    "nom_site": "PONTOISE_DESCARTES",
+    "consignation": "Consignation",
+    "consignation_detail": "Catégorie : Acces Site-Site ou Accès Deteriore Localisation de la consignation : Infrastructures aériennes Date consignation : 2026-12-14 Motif: ACCES AERIENS ET COMBLES INTERDITS : INFILTRATIONS D'EAU AVEREES EN TOITURE, STRUCTURE FRAGILISEE - RISQUE DE CHUTE D'OBJETS",
+    "calques": [
+     "MC à faire"
     ],
     "_umap_options": {
      "color": "#C0392B",

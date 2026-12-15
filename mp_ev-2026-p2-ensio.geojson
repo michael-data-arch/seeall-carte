@@ -6,6 +6,276 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     2.158563,
+     47.173553
+    ]
+   },
+   "properties": {
+    "name": "FRA01800078 — FOECY",
+    "description": "**Scope de maintenance** : EV\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : fiche d'accès vide\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : Manu\n**Date de la déclaration** : 2026-09-12\n**Campagne d'appartenance** : Espaces Verts 2026 P2-ENSIO\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL (ST ENSIO)\n**Provenance du repère** : import\n**Adresse du site** : Château d'eau de FOECY\n**Numéro de département** : 18\n**Nom du site** : FOECY\n**Coordonnées** : 47.173553, 2.158563\n[[https://www.google.com/maps?q=47.173553,2.158563|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.173553,2.158563|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.1943,2.1827|Déchèterie de Vignoux sur Barangeon (Vignoux-sur-Barangeon, 2.9 km)]] — 0248515419\n[[https://www.google.com/maps?q=47.1388,2.24156|Déchèterie de Mehun sur Yèvre (Mehun-sur-Yèvre, 7.4 km)]] — 0800897730\n[[https://www.google.com/maps?q=47.1292,2.07192|Déchèterie de Lury sur Arnon (Lury-sur-Arnon, 8.2 km)]] — 0248517382\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.173553,2.158563,12z|Toutes les déchèteries autour du site 🗑️]]",
+    "origine": "import",
+    "campagne": "Espaces Verts 2026 P2-ENSIO",
+    "towerco": "TOTEM",
+    "ressources": "SEE ALL (ST ENSIO)",
+    "nom_site": "FOECY",
+    "adresse": "Château d'eau de FOECY",
+    "departement": "18",
+    "scope": "EV",
+    "etat_terrain": "fait",
+    "declare_par": "Manu",
+    "declare_le": "2026-09-12",
+    "calque": "mp-ev-2026-p2-ensio",
+    "code_fra": "FRA01800078",
+    "acces_autonome": "a_confirmer",
+    "acces_motif": "fiche d'accès vide",
+    "_umap_options": {
+     "color": "#15803D",
+     "iconClass": "Ball"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.235771,
+     47.141388
+    ]
+   },
+   "properties": {
+    "name": "FRA01800081 — MEHUN_SUR_YEVRE_EST",
+    "description": "**Scope de maintenance** : EV\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : fiche d'accès vide\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : Manu\n**Date de la déclaration** : 2026-09-12\n**Campagne d'appartenance** : Espaces Verts 2026 P2-ENSIO\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL (ST ENSIO)\n**Provenance du repère** : import\n**Adresse du site** : avenue Raoul Aladenize\n**Numéro de département** : 18\n**Nom du site** : MEHUN_SUR_YEVRE_EST\n**Coordonnées** : 47.141388, 2.235771\n[[https://www.google.com/maps?q=47.141388,2.235771|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.141388,2.235771|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.1388,2.24156|Déchèterie de Mehun sur Yèvre (Mehun-sur-Yèvre, 0.5 km)]] — 0800897730\n[[https://www.google.com/maps?q=47.1943,2.1827|Déchèterie de Vignoux sur Barangeon (Vignoux-sur-Barangeon, 7.1 km)]] — 0248515419\n[[https://www.google.com/maps?q=47.1292,2.07192|Déchèterie de Lury sur Arnon (Lury-sur-Arnon, 12.5 km)]] — 0248517382\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.141388,2.235771,12z|Toutes les déchèteries autour du site 🗑️]]",
+    "origine": "import",
+    "campagne": "Espaces Verts 2026 P2-ENSIO",
+    "towerco": "TOTEM",
+    "ressources": "SEE ALL (ST ENSIO)",
+    "nom_site": "MEHUN_SUR_YEVRE_EST",
+    "adresse": "avenue Raoul Aladenize",
+    "departement": "18",
+    "scope": "EV",
+    "etat_terrain": "fait",
+    "declare_par": "Manu",
+    "declare_le": "2026-09-12",
+    "calque": "mp-ev-2026-p2-ensio",
+    "code_fra": "FRA01800081",
+    "acces_autonome": "a_confirmer",
+    "acces_motif": "fiche d'accès vide",
+    "_umap_options": {
+     "color": "#15803D",
+     "iconClass": "Ball"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.157914,
+     47.205946
+    ]
+   },
+   "properties": {
+    "name": "FRA01800082 — VIGNOUX_SUR_BARANGEON",
+    "description": "**Scope de maintenance** : EV\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : fiche d'accès vide\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : Manu\n**Date de la déclaration** : 2026-09-12\n**Campagne d'appartenance** : Espaces Verts 2026 P2-ENSIO\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL (ST ENSIO)\n**Provenance du repère** : import\n**Adresse du site** : RN76\n**Numéro de département** : 18\n**Nom du site** : VIGNOUX_SUR_BARANGEON\n**Coordonnées** : 47.205946, 2.157914\n[[https://www.google.com/maps?q=47.205946,2.157914|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.205946,2.157914|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.1943,2.1827|Déchèterie de Vignoux sur Barangeon (Vignoux-sur-Barangeon, 2.3 km)]] — 0248515419\n[[https://www.google.com/maps?q=47.1388,2.24156|Déchèterie de Mehun sur Yèvre (Mehun-sur-Yèvre, 9.8 km)]] — 0800897730\n[[https://www.google.com/maps?q=47.1292,2.07192|Déchèterie de Lury sur Arnon (Lury-sur-Arnon, 10.7 km)]] — 0248517382\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.205946,2.157914,12z|Toutes les déchèteries autour du site 🗑️]]",
+    "origine": "import",
+    "campagne": "Espaces Verts 2026 P2-ENSIO",
+    "towerco": "TOTEM",
+    "ressources": "SEE ALL (ST ENSIO)",
+    "nom_site": "VIGNOUX_SUR_BARANGEON",
+    "adresse": "RN76",
+    "departement": "18",
+    "scope": "EV",
+    "etat_terrain": "fait",
+    "declare_par": "Manu",
+    "declare_le": "2026-09-12",
+    "calque": "mp-ev-2026-p2-ensio",
+    "code_fra": "FRA01800082",
+    "acces_autonome": "a_confirmer",
+    "acces_motif": "fiche d'accès vide",
+    "_umap_options": {
+     "color": "#15803D",
+     "iconClass": "Ball"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.64686,
+     47.036985
+    ]
+   },
+   "properties": {
+    "name": "FRA01800084 — AVORD",
+    "description": "**Scope de maintenance** : EV\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : fiche d'accès vide\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : L K\n**Date de la déclaration** : 2026-10-22\n**Campagne d'appartenance** : Espaces Verts 2026 P2-ENSIO\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL (ST ENSIO)\n**Provenance du repère** : import\n**Adresse du site** : Château d'eau d AVORD\n**Numéro de département** : 18\n**Nom du site** : AVORD\n**Coordonnées** : 47.036985, 2.646860\n[[https://www.google.com/maps?q=47.036985,2.646860|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.036985,2.646860|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.0364,2.65862|Déchèterie d'Avord (Avord, 0.9 km)]]\n[[https://www.google.com/maps?q=47.0839,2.71416|Déchèterie de Baugy (Baugy*, 7.3 km)]]\n[[https://www.google.com/maps?q=46.9958,2.80865|Déchèterie de Nérondes (Nérondes, 13.1 km)]] — 0248606689\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.036985,2.646860,12z|Toutes les déchèteries autour du site 🗑️]]",
+    "origine": "import",
+    "campagne": "Espaces Verts 2026 P2-ENSIO",
+    "towerco": "TOTEM",
+    "ressources": "SEE ALL (ST ENSIO)",
+    "nom_site": "AVORD",
+    "adresse": "Château d'eau d AVORD",
+    "departement": "18",
+    "scope": "EV",
+    "etat_terrain": "fait",
+    "declare_par": "L K",
+    "declare_le": "2026-10-22",
+    "calque": "mp-ev-2026-p2-ensio",
+    "code_fra": "FRA01800084",
+    "acces_autonome": "a_confirmer",
+    "acces_motif": "fiche d'accès vide",
+    "_umap_options": {
+     "color": "#15803D",
+     "iconClass": "Ball"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.308619,
+     47.056607
+    ]
+   },
+   "properties": {
+    "name": "FRA01800085 — LA_CHAPELLE_ST_URSIN",
+    "description": "**Scope de maintenance** : EV\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : fiche d'accès vide\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : Manu\n**Date de la déclaration** : 2026-09-10\n**Campagne d'appartenance** : Espaces Verts 2026 P2-ENSIO\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL (ST ENSIO)\n**Provenance du repère** : import\n**Adresse du site** : Zone Industrielle Ochidees. Lieu-dit des Chaumes\n**Numéro de département** : 18\n**Nom du site** : LA_CHAPELLE_ST_URSIN\n**Coordonnées** : 47.056607, 2.308619\n[[https://www.google.com/maps?q=47.056607,2.308619|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.056607,2.308619|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.0042,2.25801|Déchèterie de Saint Florent sur Cher (Saint-Florent-sur-Cher, 7.0 km)]] — 0248551601\n[[https://www.google.com/maps?q=47.1388,2.24156|Déchèterie de Mehun sur Yèvre (Mehun-sur-Yèvre, 10.5 km)]] — 0800897730\n[[https://www.google.com/maps?q=46.9356,2.39866|Déchèterie de Levet (Levet, 15.1 km)]] — 0248606689\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.056607,2.308619,12z|Toutes les déchèteries autour du site 🗑️]]",
+    "origine": "import",
+    "campagne": "Espaces Verts 2026 P2-ENSIO",
+    "towerco": "TOTEM",
+    "ressources": "SEE ALL (ST ENSIO)",
+    "nom_site": "LA_CHAPELLE_ST_URSIN",
+    "adresse": "Zone Industrielle Ochidees. Lieu-dit des Chaumes",
+    "departement": "18",
+    "scope": "EV",
+    "etat_terrain": "fait",
+    "declare_par": "Manu",
+    "declare_le": "2026-09-10",
+    "calque": "mp-ev-2026-p2-ensio",
+    "code_fra": "FRA01800085",
+    "acces_autonome": "a_confirmer",
+    "acces_motif": "fiche d'accès vide",
+    "_umap_options": {
+     "color": "#15803D",
+     "iconClass": "Ball"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.379244,
+     47.06065
+    ]
+   },
+   "properties": {
+    "name": "FRA01800086 — BOURGES_STE_HELENE",
+    "description": "**Scope de maintenance** : EV\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : fiche d'accès vide\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : Manu\n**Date de la déclaration** : 2026-09-10\n**Équipe affectée** : Manu\n**Semaine ISO d'intervention** : 37\n**Campagne d'appartenance** : Espaces Verts 2026 P2-ENSIO\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL (ST ENSIO)\n**Provenance du repère** : import\n**Adresse du site** : Funérarium de Cueilles\n**Numéro de département** : 18\n**Nom du site** : BOURGES_STE_HELENE\n**Coordonnées** : 47.060650, 2.379244\n[[https://www.google.com/maps?q=47.060650,2.379244|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.060650,2.379244|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.0042,2.25801|Déchèterie de Saint Florent sur Cher (Saint-Florent-sur-Cher, 11.1 km)]] — 0248551601\n[[https://www.google.com/maps?q=47.1388,2.24156|Déchèterie de Mehun sur Yèvre (Mehun-sur-Yèvre, 13.6 km)]] — 0800897730\n[[https://www.google.com/maps?q=46.9356,2.39866|Déchèterie de Levet (Levet, 14.0 km)]] — 0248606689\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.060650,2.379244,12z|Toutes les déchèteries autour du site 🗑️]]",
+    "origine": "import",
+    "campagne": "Espaces Verts 2026 P2-ENSIO",
+    "towerco": "TOTEM",
+    "ressources": "SEE ALL (ST ENSIO)",
+    "nom_site": "BOURGES_STE_HELENE",
+    "adresse": "Funérarium de Cueilles",
+    "departement": "18",
+    "scope": "EV",
+    "equipe": "Manu",
+    "semaine": 37,
+    "etat_terrain": "fait",
+    "declare_par": "Manu",
+    "declare_le": "2026-09-10",
+    "calque": "mp-ev-2026-p2-ensio",
+    "code_fra": "FRA01800086",
+    "acces_autonome": "a_confirmer",
+    "acces_motif": "fiche d'accès vide",
+    "_umap_options": {
+     "color": "#15803D",
+     "iconClass": "Ball",
+     "iconUrl": "M"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.34414,
+     47.00974
+    ]
+   },
+   "properties": {
+    "name": "FRA01800087 — TROUY",
+    "description": "**Scope de maintenance** : EV\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : fiche d'accès vide\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : Manu\n**Date de la déclaration** : 2026-09-10\n**Équipe affectée** : Manu\n**Semaine ISO d'intervention** : 37\n**Campagne d'appartenance** : Espaces Verts 2026 P2-ENSIO\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL (ST ENSIO)\n**Provenance du repère** : import\n**Adresse du site** : Route de Sudbray\n**Numéro de département** : 18\n**Nom du site** : TROUY\n**Coordonnées** : 47.009740, 2.344140\n[[https://www.google.com/maps?q=47.009740,2.344140|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.009740,2.344140|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.0042,2.25801|Déchèterie de Saint Florent sur Cher (Saint-Florent-sur-Cher, 6.6 km)]] — 0248551601\n[[https://www.google.com/maps?q=46.9356,2.39866|Déchèterie de Levet (Levet, 9.2 km)]] — 0248606689\n[[https://www.google.com/maps?q=46.8679,2.30169|Déchèterie de Venesmes (Venesmes, 16.1 km)]] — 0248606690\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.009740,2.344140,12z|Toutes les déchèteries autour du site 🗑️]]",
+    "origine": "import",
+    "campagne": "Espaces Verts 2026 P2-ENSIO",
+    "towerco": "TOTEM",
+    "ressources": "SEE ALL (ST ENSIO)",
+    "nom_site": "TROUY",
+    "adresse": "Route de Sudbray",
+    "departement": "18",
+    "scope": "EV",
+    "equipe": "Manu",
+    "semaine": 37,
+    "etat_terrain": "fait",
+    "declare_par": "Manu",
+    "declare_le": "2026-09-10",
+    "calque": "mp-ev-2026-p2-ensio",
+    "code_fra": "FRA01800087",
+    "acces_autonome": "a_confirmer",
+    "acces_motif": "fiche d'accès vide",
+    "_umap_options": {
+     "color": "#15803D",
+     "iconClass": "Ball",
+     "iconUrl": "M"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.293139,
+     47.022723
+    ]
+   },
+   "properties": {
+    "name": "FRA01800088 — LE_SUBDRAY",
+    "description": "**Scope de maintenance** : EV\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : fiche d'accès vide\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : Manu\n**Date de la déclaration** : 2026-09-10\n**Campagne d'appartenance** : Espaces Verts 2026 P2-ENSIO\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL (ST ENSIO)\n**Provenance du repère** : import\n**Adresse du site** : Le Bois de la Messe\n**Numéro de département** : 18\n**Nom du site** : LE_SUBDRAY\n**Coordonnées** : 47.022723, 2.293139\n[[https://www.google.com/maps?q=47.022723,2.293139|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.022723,2.293139|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.0042,2.25801|Déchèterie de Saint Florent sur Cher (Saint-Florent-sur-Cher, 3.4 km)]] — 0248551601\n[[https://www.google.com/maps?q=46.9356,2.39866|Déchèterie de Levet (Levet, 12.6 km)]] — 0248606689\n[[https://www.google.com/maps?q=47.1388,2.24156|Déchèterie de Mehun sur Yèvre (Mehun-sur-Yèvre, 13.5 km)]] — 0800897730\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.022723,2.293139,12z|Toutes les déchèteries autour du site 🗑️]]",
+    "origine": "import",
+    "campagne": "Espaces Verts 2026 P2-ENSIO",
+    "towerco": "TOTEM",
+    "ressources": "SEE ALL (ST ENSIO)",
+    "nom_site": "LE_SUBDRAY",
+    "adresse": "Le Bois de la Messe",
+    "departement": "18",
+    "scope": "EV",
+    "etat_terrain": "fait",
+    "declare_par": "Manu",
+    "declare_le": "2026-09-10",
+    "calque": "mp-ev-2026-p2-ensio",
+    "code_fra": "FRA01800088",
+    "acces_autonome": "a_confirmer",
+    "acces_motif": "fiche d'accès vide",
+    "_umap_options": {
+     "color": "#15803D",
+     "iconClass": "Ball"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      0.683194,
      47.404568
     ]
