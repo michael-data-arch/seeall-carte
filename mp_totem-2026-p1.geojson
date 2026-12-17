@@ -224,48 +224,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     0.676545,
-     47.389942
-    ]
-   },
-   "properties": {
-    "name": "FRA03700020 — TOURS_MARCEAU_FT",
-    "description": "**Numéro de Work Order** : WO-204253\n**État du WO** : Travaux planifiés\n**Scope de maintenance** : EVT - Environnement Technique + SH - Structure Haute\n**Date de planification** : 2026-12-14\n**Nécessité d'une nacelle** : oui\n**Verdict d'autonomie** : non_autonome\n**Motif du verdict** : site DIG Orange, non autonome par prudence\n**Numéro de DAS** : DAS-N0268934\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-14\n**Fin de validité** : 2026-12-14\n**Origine de la DAS** : airtable\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : Manu\n**Date de la déclaration** : 2026-12-14\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Numéro de département** : 37\n**Nom du site** : TOURS_MARCEAU_FT\n**Coordonnées** : 47.389942, 0.676545\n[[https://www.google.com/maps?q=47.389942,0.676545|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.389942,0.676545|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.3917,0.799823|Déchèterie de Montlouis sur Loire (Montlouis-sur-Loire, 9.3 km)]] — 0247255550\n[[https://www.google.com/maps?q=47.4369,0.518596|Déchèterie de Pernay (Pernay, 13.0 km)]] — 0247298100\n[[https://www.google.com/maps?q=47.5041,0.622974|Déchèterie de Saint Antoine du Rocher (Saint-Antoine-du-Rocher, 13.3 km)]] — 0247298100\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.389942,0.676545,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode: /\nBadge: /\nBoite à clés: /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance:\nAccès autonome ?\n\nCommentaire d'accès: 07/05/26 D cockpit O+M:\nSite DIG 14, responsable à contacter en cas de soucis d'accès: yannick.lemorvan@orange.com en copie sylvain.berrueco@orange.com",
-    "origine": "airtable",
-    "campagne": "TOTEM 2026 passage 1",
-    "towerco": "TOTEM",
-    "ressources": "SEE ALL",
-    "nom_site": "TOURS_MARCEAU_FT",
-    "departement": "37",
-    "scope": "EVT - Environnement Technique + SH - Structure Haute",
-    "etat_wo": "Travaux planifiés",
-    "wo": "WO-204253",
-    "acces_detail": "Digicode: /\nBadge: /\nBoite à clés: /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance:\nAccès autonome ?\n\nCommentaire d'accès: 07/05/26 D cockpit O+M:\nSite DIG 14, responsable à contacter en cas de soucis d'accès: yannick.lemorvan@orange.com en copie sylvain.berrueco@orange.com",
-    "date_planification": "2026-12-14",
-    "nacelle": true,
-    "das_numero": "DAS-N0268934",
-    "das_statut": "Acceptée",
-    "das_debut": "2026-12-14",
-    "das_fin": "2026-12-14",
-    "das_provenance": "airtable",
-    "etat_terrain": "fait",
-    "declare_par": "Manu",
-    "declare_le": "2026-12-14",
-    "calque": "mp-totem-2026-p1",
-    "code_fra": "FRA03700020",
-    "acces_autonome": "non_autonome",
-    "acces_motif": "site DIG Orange, non autonome par prudence",
-    "_umap_options": {
-     "color": "#15803D",
-     "iconClass": "Circle"
-    }
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      0.694626,
      47.389219
     ]
@@ -314,7 +272,7 @@
    },
    "properties": {
     "name": "FRA03700082 — VOUVRAY",
-    "description": "**Numéro de Work Order** : WO-204570\n**État du WO** : Travaux planifiés\n**Scope de maintenance** : EVT - Environnement Technique + EV - Espaces Verts + SH - Structure Haute\n**Date de planification** : 2026-10-28\n**Nécessité d'une nacelle** : oui\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : le bailleur n'a pas encore donné les modalités\n**Numéro de DAS** : DAS-N0272593\n**Statut de la DAS** : En attente\n**Début de validité** : 2026-12-24\n**Fin de validité** : 2026-12-24\n**Délai de prévenance** : 15 jours\n**Origine de la DAS** : airtable\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Numéro de département** : 37\n**Nom du site** : VOUVRAY\n**Coordonnées** : 47.428027, 0.793607\n[[https://www.google.com/maps?q=47.428027,0.793607|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.428027,0.793607|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.4327,0.84376|Déchèterie de Vernou sur Brenne (Vernou-sur-Brenne, 3.8 km)]] — 0247255550\n[[https://www.google.com/maps?q=47.3917,0.799823|Déchèterie de Montlouis sur Loire (Montlouis-sur-Loire, 4.1 km)]] — 0247255550\n[[https://www.google.com/maps?q=47.519,0.91555|Déchèterie de Neuillé le Lierre (Neuillé-le-Lierre, 13.7 km)]] — 0247296669\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.428027,0.793607,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode: /\nBadge: /\nBoite à clés: Non /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance: 15.0\nAccès autonome ? Non\n\nCommentaire d'accès: 08/06/2026 M cockpit O+M\n*Pour toute intervention, merci d'envoyer le formulaire ci-dessous par mail à veolia.anc-cctvi@veolia.com\n\n*Délai de prévenance: 15 jours à l'avance\n\n*Les accès sont à solliciter dans le mail.",
+    "description": "**Numéro de Work Order** : WO-204570\n**État du WO** : Travaux planifiés\n**Scope de maintenance** : EVT - Environnement Technique + EV - Espaces Verts + SH - Structure Haute\n**Date de planification** : 2026-10-28\n**Nécessité d'une nacelle** : oui\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : le bailleur n'a pas encore donné les modalités\n**Numéro de DAS** : DAS-N0272593\n**Statut de la DAS** : Suspendue\n**Début de validité** : 2026-12-24\n**Fin de validité** : 2026-12-24\n**Délai de prévenance** : 15 jours\n**Origine de la DAS** : airtable\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Numéro de département** : 37\n**Nom du site** : VOUVRAY\n**Coordonnées** : 47.428027, 0.793607\n[[https://www.google.com/maps?q=47.428027,0.793607|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.428027,0.793607|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.4327,0.84376|Déchèterie de Vernou sur Brenne (Vernou-sur-Brenne, 3.8 km)]] — 0247255550\n[[https://www.google.com/maps?q=47.3917,0.799823|Déchèterie de Montlouis sur Loire (Montlouis-sur-Loire, 4.1 km)]] — 0247255550\n[[https://www.google.com/maps?q=47.519,0.91555|Déchèterie de Neuillé le Lierre (Neuillé-le-Lierre, 13.7 km)]] — 0247296669\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.428027,0.793607,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode: /\nBadge: /\nBoite à clés: Non /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance: 15.0\nAccès autonome ? Non\n\nCommentaire d'accès: 08/06/2026 M cockpit O+M\n*Pour toute intervention, merci d'envoyer le formulaire ci-dessous par mail à veolia.anc-cctvi@veolia.com\n\n*Délai de prévenance: 15 jours à l'avance\n\n*Les accès sont à solliciter dans le mail.",
     "origine": "airtable",
     "campagne": "TOTEM 2026 passage 1",
     "towerco": "TOTEM",
@@ -328,7 +286,7 @@
     "date_planification": "2026-10-28",
     "nacelle": true,
     "das_numero": "DAS-N0272593",
-    "das_statut": "En attente",
+    "das_statut": "Suspendue",
     "das_debut": "2026-12-24",
     "das_fin": "2026-12-24",
     "das_provenance": "airtable",
@@ -394,7 +352,7 @@
    },
    "properties": {
     "name": "FRA03700144 — CHINON_EDF",
-    "description": "**Numéro de Work Order** : WO-205957\n**État du WO** : Travaux planifiés\n**Scope de maintenance** : EVT - Environnement Technique + SH - Structure Haute\n**Date de planification** : 2026-11-30\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : la fiche ne tranche pas\n**Numéro de DAS** : DAS-N0275117\n**Statut de la DAS** : Suspendue\n**Début de validité** : 2026-12-30\n**Fin de validité** : 2026-12-30\n**Délai de prévenance** : 15 jours\n**Origine de la DAS** : airtable\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Numéro de département** : 37\n**Nom du site** : CHINON_EDF\n**Coordonnées** : 47.233838, 0.166594\n[[https://www.google.com/maps?q=47.233838,0.166594|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.233838,0.166594|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.2114,0.162276|Déchèterie de Savigny en Véron (Savigny-en-Véron, 2.5 km)]] — 0247589419\n[[https://www.google.com/maps?q=47.2736,0.160955|Déchèterie de Bourgueuil (BOURGUEIL, 4.4 km)]] — 0247978975\n[[https://www.google.com/maps?q=47.1788,0.250095|Déchèterie de Chinon (Chinon, 8.8 km)]] — 0247980656\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.233838,0.166594,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode: /\nBadge: /\nBoite à clés: Non /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance: 15.0\nAccès autonome ? Non\n\nCommentaire d'accès: 15/12/25 P cockpit O+M\n\nSite nucléaire à accès strictement réglementé : les consignes doivent être impérativement respectées.\n\nDemande a faire par la MOE, mettre le modop en piece jointe dans TOTEM DAS\n\nUne demande de création de login doit être effectuée au moins 15 jours avant l’intervention afin d’accéder à l’outil PASS via ce lien : https://www.edf.fr/groupe-edf/visiter-edf/752/events.\nUne fois les identifiants obtenus, la demande d’accès au site doit être réalisée via l’outil PASS via ce lien: https://prod-dpnt-preenregistrement.edf.fr/home.\n\nUne page d’aide pour la création du compte et la demande PASS est jointe pour aide sur les procédure a suivre\n\nEn cas de besoin, contacter : acces-chinon@edf.fr ou le 02 34 68 80 00.",
+    "description": "**Numéro de Work Order** : WO-205957\n**État du WO** : Travaux planifiés\n**Scope de maintenance** : EVT - Environnement Technique + SH - Structure Haute\n**Date de planification** : 2026-11-30\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : la fiche ne tranche pas\n**Numéro de DAS** : DAS-N0275117\n**Statut de la DAS** : En attente\n**Début de validité** : 2026-12-30\n**Fin de validité** : 2026-12-30\n**Délai de prévenance** : 15 jours\n**Origine de la DAS** : airtable\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Numéro de département** : 37\n**Nom du site** : CHINON_EDF\n**Coordonnées** : 47.233838, 0.166594\n[[https://www.google.com/maps?q=47.233838,0.166594|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.233838,0.166594|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.2114,0.162276|Déchèterie de Savigny en Véron (Savigny-en-Véron, 2.5 km)]] — 0247589419\n[[https://www.google.com/maps?q=47.2736,0.160955|Déchèterie de Bourgueuil (BOURGUEIL, 4.4 km)]] — 0247978975\n[[https://www.google.com/maps?q=47.1788,0.250095|Déchèterie de Chinon (Chinon, 8.8 km)]] — 0247980656\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.233838,0.166594,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode: /\nBadge: /\nBoite à clés: Non /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance: 15.0\nAccès autonome ? Non\n\nCommentaire d'accès: 15/12/25 P cockpit O+M\n\nSite nucléaire à accès strictement réglementé : les consignes doivent être impérativement respectées.\n\nDemande a faire par la MOE, mettre le modop en piece jointe dans TOTEM DAS\n\nUne demande de création de login doit être effectuée au moins 15 jours avant l’intervention afin d’accéder à l’outil PASS via ce lien : https://www.edf.fr/groupe-edf/visiter-edf/752/events.\nUne fois les identifiants obtenus, la demande d’accès au site doit être réalisée via l’outil PASS via ce lien: https://prod-dpnt-preenregistrement.edf.fr/home.\n\nUne page d’aide pour la création du compte et la demande PASS est jointe pour aide sur les procédure a suivre\n\nEn cas de besoin, contacter : acces-chinon@edf.fr ou le 02 34 68 80 00.",
     "origine": "airtable",
     "campagne": "TOTEM 2026 passage 1",
     "towerco": "TOTEM",
@@ -407,7 +365,7 @@
     "acces_detail": "Digicode: /\nBadge: /\nBoite à clés: Non /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance: 15.0\nAccès autonome ? Non\n\nCommentaire d'accès: 15/12/25 P cockpit O+M\n\nSite nucléaire à accès strictement réglementé : les consignes doivent être impérativement respectées.\n\nDemande a faire par la MOE, mettre le modop en piece jointe dans TOTEM DAS\n\nUne demande de création de login doit être effectuée au moins 15 jours avant l’intervention afin d’accéder à l’outil PASS via ce lien : https://www.edf.fr/groupe-edf/visiter-edf/752/events.\nUne fois les identifiants obtenus, la demande d’accès au site doit être réalisée via l’outil PASS via ce lien: https://prod-dpnt-preenregistrement.edf.fr/home.\n\nUne page d’aide pour la création du compte et la demande PASS est jointe pour aide sur les procédure a suivre\n\nEn cas de besoin, contacter : acces-chinon@edf.fr ou le 02 34 68 80 00.",
     "date_planification": "2026-11-30",
     "das_numero": "DAS-N0275117",
-    "das_statut": "Suspendue",
+    "das_statut": "En attente",
     "das_debut": "2026-12-30",
     "das_fin": "2026-12-30",
     "das_provenance": "airtable",
@@ -701,56 +659,13 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -1.499669,
-     48.547659
-    ]
-   },
-   "properties": {
-    "name": "FRA05000034 — PONTORSON",
-    "description": "**Numéro de Work Order** : WO-205016\n**État du WO** : Travaux planifiés\n**Scope de maintenance** : EVT - Environnement Technique + EV - Espaces Verts + SH - Structure Haute\n**Date de planification** : 2026-10-26\n**Nécessité d'une nacelle** : oui\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : la fiche ne tranche pas\n**Numéro de DAS** : DAS-N0268387\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-02\n**Fin de validité** : 2026-12-03\n**Délai de prévenance** : 4 jours\n**Origine de la DAS** : airtable\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : Said\n**Date de la déclaration** : 2026-12-04\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Numéro de département** : 50\n**Nom du site** : PONTORSON\n**Coordonnées** : 48.547659, -1.499669\n[[https://www.google.com/maps?q=48.547659,-1.499669|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.547659,-1.499669|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=48.5589,-1.50347|Déchèterie de Pontorson (Pontorson*, 1.3 km)]]\n[[https://www.google.com/maps?q=48.5317,-1.57316|Déchèterie de Pleine Fougeres (Pleine-Fougères, 5.7 km)]] — 0299485911\n[[https://www.google.com/maps?q=48.444,-1.5642|Déchèterie de Bazouges-la-Pérouse (Bazouges-la-Pérouse, 12.5 km)]] — 0680014820\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@48.547659,-1.499669,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode: /\nBadge: /\nBoite à clés: Non /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance: 4.0\nAccès autonome ? Non\n\nCommentaire d'accès: 31/07/26 N cockpit O+M:\nPrévenance à faire à l'adresse : regie@sdeau50.fr ; 3 à 4 jours en détaillant l'intervention à faire et l'identité du technicien (si montée au réservoir, habilitations à fournir)\nObligatoire pour le réservoir, informatif pour le local.\nOuverture sur site par un agent du sdeau50",
-    "origine": "airtable",
-    "campagne": "TOTEM 2026 passage 1",
-    "towerco": "TOTEM",
-    "ressources": "SEE ALL",
-    "nom_site": "PONTORSON",
-    "departement": "50",
-    "scope": "EVT - Environnement Technique + EV - Espaces Verts + SH - Structure Haute",
-    "etat_wo": "Travaux planifiés",
-    "wo": "WO-205016",
-    "acces_detail": "Digicode: /\nBadge: /\nBoite à clés: Non /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance: 4.0\nAccès autonome ? Non\n\nCommentaire d'accès: 31/07/26 N cockpit O+M:\nPrévenance à faire à l'adresse : regie@sdeau50.fr ; 3 à 4 jours en détaillant l'intervention à faire et l'identité du technicien (si montée au réservoir, habilitations à fournir)\nObligatoire pour le réservoir, informatif pour le local.\nOuverture sur site par un agent du sdeau50",
-    "date_planification": "2026-10-26",
-    "nacelle": true,
-    "das_numero": "DAS-N0268387",
-    "das_statut": "Acceptée",
-    "das_debut": "2026-12-02",
-    "das_fin": "2026-12-03",
-    "das_provenance": "airtable",
-    "das_prevenance": "4 jours",
-    "etat_terrain": "fait",
-    "declare_par": "Said",
-    "declare_le": "2026-12-04",
-    "calque": "mp-totem-2026-p1",
-    "code_fra": "FRA05000034",
-    "acces_autonome": "a_confirmer",
-    "acces_motif": "la fiche ne tranche pas",
-    "_umap_options": {
-     "color": "#15803D",
-     "iconClass": "Circle"
-    }
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      1.0348375,
      49.4075853
     ]
    },
    "properties": {
     "name": "FRA07600023 — GRAND_AULNAY_ZI",
-    "description": "**Numéro de Work Order** : WO-205891\n**État du WO** : Travaux planifiés\n**Scope de maintenance** : EVT - Environnement Technique + SH - Structure Haute\n**Date de planification** : 2026-10-06\n**Verdict d'autonomie** : non_autonome\n**Motif du verdict** : site DIG Orange, non autonome par prudence\n**Numéro de DAS** : DAS-N0272585\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-09\n**Fin de validité** : 2026-12-10\n**Délai de prévenance** : aucune\n**Origine de la DAS** : airtable\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Adresse du site** : 4 Chemin de la Voute\n**Numéro de département** : 76\n**Nom du site** : GRAND_AULNAY_ZI\n**Coordonnées** : 49.407585, 1.034838\n[[https://www.google.com/maps?q=49.407585,1.034838|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.407585,1.034838|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=49.4348,1.10409|Déchèterie Rouen (Rouen, 5.9 km)]] — 0235889258\n[[https://www.google.com/maps?q=49.296,1.1539|Déchèterie Pont de l'Arche (Pont-de-l'Arche, 15.1 km)]]\n[[https://www.google.com/maps?q=49.3182,1.19194|Déchèterie d'Alizay (Alizay, 15.1 km)]] — 0235231926\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@49.407585,1.034838,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode: /\nBadge: Oui / CMS\nBoite à clés: Non /\nTOTEM BOX: Non /\nNécessité trousseau: Non /\nCadenas: /\nDélais de prévenance: 0.0\nAccès autonome ?\n\nCommentaire d'accès: 14/04/2026 Na cockpit O+M :\nSite DIG 11, responsable à contacter en cas de soucis d'accès: henrik.hiblot@orange.com",
+    "description": "**Numéro de Work Order** : WO-205891\n**État du WO** : Travaux planifiés\n**Scope de maintenance** : EVT - Environnement Technique + SH - Structure Haute\n**Date de planification** : 2026-10-06\n**Verdict d'autonomie** : non_autonome\n**Motif du verdict** : site DIG Orange, non autonome par prudence\n**Numéro de DAS** : DAS-N0276054\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-21\n**Fin de validité** : 2026-12-22\n**Délai de prévenance** : aucune\n**Origine de la DAS** : airtable\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Adresse du site** : 4 Chemin de la Voute\n**Numéro de département** : 76\n**Nom du site** : GRAND_AULNAY_ZI\n**Coordonnées** : 49.407585, 1.034838\n[[https://www.google.com/maps?q=49.407585,1.034838|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.407585,1.034838|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=49.4348,1.10409|Déchèterie Rouen (Rouen, 5.9 km)]] — 0235889258\n[[https://www.google.com/maps?q=49.296,1.1539|Déchèterie Pont de l'Arche (Pont-de-l'Arche, 15.1 km)]]\n[[https://www.google.com/maps?q=49.3182,1.19194|Déchèterie d'Alizay (Alizay, 15.1 km)]] — 0235231926\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@49.407585,1.034838,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode: /\nBadge: Oui / CMS\nBoite à clés: Non /\nTOTEM BOX: Non /\nNécessité trousseau: Non /\nCadenas: /\nDélais de prévenance: 0.0\nAccès autonome ?\n\nCommentaire d'accès: 14/04/2026 Na cockpit O+M :\nSite DIG 11, responsable à contacter en cas de soucis d'accès: henrik.hiblot@orange.com",
     "origine": "airtable",
     "campagne": "TOTEM 2026 passage 1",
     "towerco": "TOTEM",
@@ -763,10 +678,10 @@
     "wo": "WO-205891",
     "acces_detail": "Digicode: /\nBadge: Oui / CMS\nBoite à clés: Non /\nTOTEM BOX: Non /\nNécessité trousseau: Non /\nCadenas: /\nDélais de prévenance: 0.0\nAccès autonome ?\n\nCommentaire d'accès: 14/04/2026 Na cockpit O+M :\nSite DIG 11, responsable à contacter en cas de soucis d'accès: henrik.hiblot@orange.com",
     "date_planification": "2026-10-06",
-    "das_numero": "DAS-N0272585",
+    "das_numero": "DAS-N0276054",
     "das_statut": "Acceptée",
-    "das_debut": "2026-12-09",
-    "das_fin": "2026-12-10",
+    "das_debut": "2026-12-21",
+    "das_fin": "2026-12-22",
     "das_provenance": "airtable",
     "das_prevenance": "aucune",
     "calque": "mp-totem-2026-p1",
@@ -1002,48 +917,6 @@
     "declare_le": "2026-10-19",
     "calque": "mp-totem-2026-p1",
     "code_fra": "FRA07600258",
-    "acces_autonome": "autonome",
-    "acces_motif": "clé électronique ILOQ ou ABLOY",
-    "_umap_options": {
-     "color": "#15803D",
-     "iconClass": "Circle"
-    }
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     0.1259448,
-     49.5233904
-    ]
-   },
-   "properties": {
-    "name": "FRA07600264 — LE_HAVRE_LUMIERE",
-    "description": "**Numéro de Work Order** : WO-205932\n**État du WO** : CR Refusé\n**Scope de maintenance** : EVT - Environnement Technique + SH - Structure Haute\n**Date de planification** : 2026-09-03\n**Verdict d'autonomie** : autonome\n**Motif du verdict** : clé électronique ILOQ ou ABLOY\n**Numéro de DAS** : DAS-N0215591\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-09-02\n**Fin de validité** : 2026-09-04\n**Origine de la DAS** : airtable\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : Manu\n**Date de la déclaration** : 2026-09-04\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Adresse du site** : Immeuble ALCEANE - 58 Rue Cherubini\n**Numéro de département** : 76\n**Nom du site** : LE_HAVRE_LUMIERE\n**Coordonnées** : 49.523390, 0.125945\n[[https://www.google.com/maps?q=49.523390,0.125945|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.523390,0.125945|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=49.6321,0.259922|Déchèterie Criquetot l'Esneval (Criquetot-l'Esneval, 15.5 km)]] — 0235289868\n[[https://www.google.com/maps?q=49.4125,0.262325|Déchèterie de Honfleur (Honfleur, 15.8 km)]]\n[[https://www.google.com/maps?q=49.3696,0.130053|Déchèterie la Croix Sonnet-touques (Touques, 17.1 km)]]\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@49.523390,0.125945,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode:\nBadge:\nBoite à clés: Oui\nPortail / Portillon:\nDélais de prévenance:\n\nAccès équipement(s):\nBadge:\nClés: Clé mécanique\nCadenas:\n\nAccès aérien(s):\nDigicode:\nBadge:\nClés: Clé électronique ILOQ\nCadenas:\n\nCommentaire d'accès: COCKPIT O+M Ta : 26/05/2026\nBAC ILOQ ID 19074150 contenant les accès.\nCode cadenas shelter : 7627\n\n15/07/26 D cockpit O+M:\nMaintenance courante: aucune prévenance nécessaire\n\nUn délai de prévenance de 15 jours est requis pour toute intervention nécessitant une grue ou une nacelle.\nUn affichage parking et hall doit également être réalisé 15 jours avant l’intervention par TOTEM.\n\nLa demande doit impérativement inclure une vue satellite avec l’emplacement exact de l’engin, afin de permettre la validation par les services d’ALCEANE.\n\nLa prévenance doit être envoyée par mail aux contacts suivants\nm.letellier@alceane.fr\nc.desaintnicolas@alceane.fr\na.maze@alceane.fr\na.joly@alceane.fr\n\nAccès en autonomie",
-    "origine": "airtable",
-    "campagne": "TOTEM 2026 passage 1",
-    "towerco": "TOTEM",
-    "ressources": "SEE ALL",
-    "nom_site": "LE_HAVRE_LUMIERE",
-    "adresse": "Immeuble ALCEANE - 58 Rue Cherubini",
-    "departement": "76",
-    "scope": "EVT - Environnement Technique + SH - Structure Haute",
-    "etat_wo": "CR Refusé",
-    "wo": "WO-205932",
-    "acces_detail": "Digicode:\nBadge:\nBoite à clés: Oui\nPortail / Portillon:\nDélais de prévenance:\n\nAccès équipement(s):\nBadge:\nClés: Clé mécanique\nCadenas:\n\nAccès aérien(s):\nDigicode:\nBadge:\nClés: Clé électronique ILOQ\nCadenas:\n\nCommentaire d'accès: COCKPIT O+M Ta : 26/05/2026\nBAC ILOQ ID 19074150 contenant les accès.\nCode cadenas shelter : 7627\n\n15/07/26 D cockpit O+M:\nMaintenance courante: aucune prévenance nécessaire\n\nUn délai de prévenance de 15 jours est requis pour toute intervention nécessitant une grue ou une nacelle.\nUn affichage parking et hall doit également être réalisé 15 jours avant l’intervention par TOTEM.\n\nLa demande doit impérativement inclure une vue satellite avec l’emplacement exact de l’engin, afin de permettre la validation par les services d’ALCEANE.\n\nLa prévenance doit être envoyée par mail aux contacts suivants\nm.letellier@alceane.fr\nc.desaintnicolas@alceane.fr\na.maze@alceane.fr\na.joly@alceane.fr\n\nAccès en autonomie",
-    "date_planification": "2026-09-03",
-    "das_numero": "DAS-N0215591",
-    "das_statut": "Acceptée",
-    "das_debut": "2026-09-02",
-    "das_fin": "2026-09-04",
-    "das_provenance": "airtable",
-    "etat_terrain": "fait",
-    "declare_par": "Manu",
-    "declare_le": "2026-09-04",
-    "calque": "mp-totem-2026-p1",
-    "code_fra": "FRA07600264",
     "acces_autonome": "autonome",
     "acces_motif": "clé électronique ILOQ ou ABLOY",
     "_umap_options": {
