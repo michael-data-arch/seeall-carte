@@ -12,8 +12,8 @@
    },
    "properties": {
     "name": "FRA00700090 — PEAUGRES",
-    "description": "**Numéro de Work Order** : WO-248082\n**État du WO** : Devis Envoyé\n**Travaux à réaliser** : Bonjour Michael,\n\nmerci de realiser l'elegage demandé par le service production B2B pour laisser le passage au bras de la nacelle (voir photo)\n\nCdlt\nOlivier\n**Scope de maintenance** : EV - Espaces Verts\n**Priorité** : P3\n**Date de planification** : 2026-12-17\n**État de consignation du site** : Consigne Particulière\n**Verdict d'autonomie** : autonome\n**Motif du verdict** : accès libre\n**Délai de prévenance** : non renseigné par TOTEM\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : Manu\n**Date de la déclaration** : 2026-12-16\n**Provenance du repère** : airtable\n**Numéro de département** : 7\n**Nom du site** : PEAUGRES\n**Coordonnées** : 45.315551, 4.746120\n[[https://www.google.com/maps?q=45.315551,4.746120|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=45.315551,4.746120|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=45.246,4.81216|Déchèterie Andancette (Andancette, 9.3 km)]] — 0475030585\n[[https://www.google.com/maps?q=45.2405,4.69205|Déchèterie Annonay (Annonay, 9.4 km)]]\n[[https://www.google.com/maps?q=45.4193,4.69917|Déchèterie Pelussin (Pélussin, 12.1 km)]] — 0474873013\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@45.315551,4.746120,12z|Toutes les déchèteries autour du site 🗑️]]\n**Pièces jointes du WO** (1) :\n[[https://drive.google.com/file/d/1BPe8QdJSv5c4vuUhFAbqiGdKBHFB0yZZ/view|{{https://drive.google.com/thumbnail?id=1BPe8QdJSv5c4vuUhFAbqiGdKBHFB0yZZ&sz=w200}}]]\n[[https://drive.google.com/drive/folders/18B0FNKaSxqJvOr32q8yNTeNCwgluym34|📁 Toutes les pièces (1)]]\n**Contacts d'accès** :\nAutre contact — Accès — 810358300\n**Parties liées** :\nMonique GRANGE — Bailleur, BAILLEUR — 0629720580 — conforme le 2026-04-20\n\n**Fiche d'accès**\nDigicode: / NON Badge: / Boite à clés: Non / TOTEM BOX: / Nécessité trousseau: / Cadenas: / Délais de prévenance: Accès autonome ? Oui Commentaire d'accès: 02/09/26 D cockpit O+M: Site en accès libre",
-    "etat_wo": "Devis Envoyé",
+    "description": "**Numéro de Work Order** : WO-248082\n**État du WO** : Travaux planifiés\n**Travaux à réaliser** : Bonjour Michael,\n\nmerci de realiser l'elegage demandé par le service production B2B pour laisser le passage au bras de la nacelle (voir photo)\n\nCdlt\nOlivier\n**Scope de maintenance** : EV - Espaces Verts\n**Priorité** : P3\n**Date de planification** : 2026-12-17\n**État de consignation du site** : Consigne Particulière\n**Verdict d'autonomie** : autonome\n**Motif du verdict** : accès libre\n**Délai de prévenance** : non renseigné par TOTEM\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : Manu\n**Date de la déclaration** : 2026-12-16\n**Provenance du repère** : airtable\n**Numéro de département** : 7\n**Nom du site** : PEAUGRES\n**Coordonnées** : 45.315551, 4.746120\n[[https://www.google.com/maps?q=45.315551,4.746120|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=45.315551,4.746120|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=45.246,4.81216|Déchèterie Andancette (Andancette, 9.3 km)]] — 0475030585\n[[https://www.google.com/maps?q=45.2405,4.69205|Déchèterie Annonay (Annonay, 9.4 km)]]\n[[https://www.google.com/maps?q=45.4193,4.69917|Déchèterie Pelussin (Pélussin, 12.1 km)]] — 0474873013\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@45.315551,4.746120,12z|Toutes les déchèteries autour du site 🗑️]]\n**Pièces jointes du WO** (1) :\n[[https://drive.google.com/file/d/1BPe8QdJSv5c4vuUhFAbqiGdKBHFB0yZZ/view|{{https://drive.google.com/thumbnail?id=1BPe8QdJSv5c4vuUhFAbqiGdKBHFB0yZZ&sz=w200}}]]\n[[https://drive.google.com/drive/folders/18B0FNKaSxqJvOr32q8yNTeNCwgluym34|📁 Toutes les pièces (1)]]\n**Contacts d'accès** :\nAutre contact — Accès — 810358300\n**Parties liées** :\nMonique GRANGE — Bailleur, BAILLEUR — 0629720580 — conforme le 2026-04-20\n\n**Fiche d'accès**\nDigicode: / NON Badge: / Boite à clés: Non / TOTEM BOX: / Nécessité trousseau: / Cadenas: / Délais de prévenance: Accès autonome ? Oui Commentaire d'accès: 02/09/26 D cockpit O+M: Site en accès libre",
+    "etat_wo": "Travaux planifiés",
     "origine": "airtable",
     "nom_site": "PEAUGRES",
     "wo": "WO-248082",
@@ -233,12 +233,12 @@
    },
    "properties": {
     "name": "FRA03700103 — LARCAY",
-    "description": "**Numéro de Work Order** : WO-233370\n**État du WO** : Devis Envoyé\n**Travaux à réaliser** : Merci de nous proposer un devis chiffrer pour le prolongement du carport jusqu'à l'entrée du château d'eau\n**Scope de maintenance** : SH - Structure Haute\n**Priorité** : Travaux Programmés\n**Date de planification** : 2026-12-21\n**État de consignation du site** : Consignation\n**Détail de la consignation** : Catégorie : Acces Site-Site ou Accès Deteriore Localisation de la consignation : Infrastructures aériennes Date consignation : 2024-10-30 Motif: ACCES SITE INTERDIT, CHUTE DE BETON AU NIVEAU DE LA PORTE D'ACCES DU CHATEAU D'EAU + AU NIVEAU DU CHEMIN DE CABLES HORIZONTAL ENTRE LE LOCAL ET LE CHATEAU D'EAU. RISQUE DE CHUTE D'OBJET, RISQUE DE HEURT.\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : la fiche ne tranche pas\n**Délai de prévenance** : 1 jour\n**Commentaire terrain** : PP le 01/12 à 12h (Michael, 2026-11-26)\n**Auteur de la déclaration** : Michael\n**Date de la déclaration** : 2026-11-26\n**Provenance du repère** : ensio\n**Numéro de département** : 37\n**Nom du site** : LARCAY\n**Coordonnées** : 47.355791, 0.770221\n[[https://www.google.com/maps?q=47.355791,0.770221|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.355791,0.770221|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.3917,0.799823|Déchèterie de Montlouis sur Loire (Montlouis-sur-Loire, 4.6 km)]] — 0247255550\n[[https://www.google.com/maps?q=47.2984,0.794477|Déchèterie la Pommeraye Esvres sur Indre (Esvres, 6.6 km)]] — 0247267373\n[[https://www.google.com/maps?q=47.4327,0.84376|Déchèterie de Vernou sur Brenne (Vernou-sur-Brenne, 10.2 km)]] — 0247255550\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.355791,0.770221,12z|Toutes les déchèteries autour du site 🗑️]]\n**Pièces jointes du WO** (1) :\n[[https://drive.google.com/file/d/1DPPPaRLKl0BjWkL5a-23nj5bI3b_kmyY/view|{{https://drive.google.com/thumbnail?id=1DPPPaRLKl0BjWkL5a-23nj5bI3b_kmyY&sz=w200}}]]\n[[https://drive.google.com/drive/folders/1CKHzwrUmM_ObMq8RAnoWRairCNH3FFnC|📁 Toutes les pièces (1)]]\n**Contacts d'accès** :\nMAMOUR — Mirgation REFSITE Delta-0404-0618\n**Parties liées** :\nSIAEPA — Bailleur, PROPRIETAIRE — 0247456245\nCOMMUNE DE LARCAY — Bailleur, Contact Bailleur (Migration GID part4) — 0247458604\n\n**Fiche d'accès**\nDigicode: / NON Badge: / Boite à clés: Non / TOTEM BOX: / Nécessité trousseau: / Cadenas: / Délais de prévenance: 1.0 Accès autonome ? Commentaire d'accès: 27/11/2026 EXPERIS suite à notre échange téléphonique avec la mairie da Larçay Il nous a confirmé que le site est géré par Veolia Prévenance à faire à : maxime.guihery@veolia.com Accès au local technique : 24h/24 et 7j/7 Accès aux aériens : uniquement après ouverture du château par les services techniques de la commune CONVENTION OK Commentaire moyen d'accès:' - Digicode :Mécanique DENY TOURS/Ouvrir le portail d’accès (clef DENY TOURS DON 8 137P ), posséder la clé DENY TOURS DON 8 137 A- Le shelter est sur la gauche du château d’eau Portail toujours ouvert OK LE 10/11/2021/SO / Exploitabilité du site17,8 Portail ouvert libre Shelter/ demande accès pour les aériens",
+    "description": "**Numéro de Work Order** : WO-233370\n**État du WO** : Travaux planifiés\n**Travaux à réaliser** : Merci de nous proposer un devis chiffrer pour le prolongement du carport jusqu'à l'entrée du château d'eau\n**Scope de maintenance** : SH - Structure Haute\n**Priorité** : Travaux Programmés\n**Date de planification** : 2026-12-21\n**État de consignation du site** : Consignation\n**Détail de la consignation** : Catégorie : Acces Site-Site ou Accès Deteriore Localisation de la consignation : Infrastructures aériennes Date consignation : 2024-10-30 Motif: ACCES SITE INTERDIT, CHUTE DE BETON AU NIVEAU DE LA PORTE D'ACCES DU CHATEAU D'EAU + AU NIVEAU DU CHEMIN DE CABLES HORIZONTAL ENTRE LE LOCAL ET LE CHATEAU D'EAU. RISQUE DE CHUTE D'OBJET, RISQUE DE HEURT.\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : la fiche ne tranche pas\n**Délai de prévenance** : 1 jour\n**Commentaire terrain** : PP le 01/12 à 12h (Michael, 2026-11-26)\n**Auteur de la déclaration** : Michael\n**Date de la déclaration** : 2026-11-26\n**Provenance du repère** : ensio\n**Numéro de département** : 37\n**Nom du site** : LARCAY\n**Coordonnées** : 47.355791, 0.770221\n[[https://www.google.com/maps?q=47.355791,0.770221|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.355791,0.770221|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.3917,0.799823|Déchèterie de Montlouis sur Loire (Montlouis-sur-Loire, 4.6 km)]] — 0247255550\n[[https://www.google.com/maps?q=47.2984,0.794477|Déchèterie la Pommeraye Esvres sur Indre (Esvres, 6.6 km)]] — 0247267373\n[[https://www.google.com/maps?q=47.4327,0.84376|Déchèterie de Vernou sur Brenne (Vernou-sur-Brenne, 10.2 km)]] — 0247255550\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.355791,0.770221,12z|Toutes les déchèteries autour du site 🗑️]]\n**Pièces jointes du WO** (1) :\n[[https://drive.google.com/file/d/1DPPPaRLKl0BjWkL5a-23nj5bI3b_kmyY/view|{{https://drive.google.com/thumbnail?id=1DPPPaRLKl0BjWkL5a-23nj5bI3b_kmyY&sz=w200}}]]\n[[https://drive.google.com/drive/folders/1CKHzwrUmM_ObMq8RAnoWRairCNH3FFnC|📁 Toutes les pièces (1)]]\n**Contacts d'accès** :\nMAMOUR — Mirgation REFSITE Delta-0404-0618\n**Parties liées** :\nSIAEPA — Bailleur, PROPRIETAIRE — 0247456245\nCOMMUNE DE LARCAY — Bailleur, Contact Bailleur (Migration GID part4) — 0247458604\n\n**Fiche d'accès**\nDigicode: / NON Badge: / Boite à clés: Non / TOTEM BOX: / Nécessité trousseau: / Cadenas: / Délais de prévenance: 1.0 Accès autonome ? Commentaire d'accès: 27/11/2026 EXPERIS suite à notre échange téléphonique avec la mairie da Larçay Il nous a confirmé que le site est géré par Veolia Prévenance à faire à : maxime.guihery@veolia.com Accès au local technique : 24h/24 et 7j/7 Accès aux aériens : uniquement après ouverture du château par les services techniques de la commune CONVENTION OK Commentaire moyen d'accès:' - Digicode :Mécanique DENY TOURS/Ouvrir le portail d’accès (clef DENY TOURS DON 8 137P ), posséder la clé DENY TOURS DON 8 137 A- Le shelter est sur la gauche du château d’eau Portail toujours ouvert OK LE 10/11/2021/SO / Exploitabilité du site17,8 Portail ouvert libre Shelter/ demande accès pour les aériens",
     "origine": "ensio",
     "declare_par": "Michael",
     "declare_le": "2026-11-26",
     "nom_site": "LARCAY",
-    "etat_wo": "Devis Envoyé",
+    "etat_wo": "Travaux planifiés",
     "wo": "WO-233370",
     "travaux": "Merci de nous proposer un devis chiffrer pour le prolongement du carport jusqu'à l'entrée du château d'eau",
     "priorite": "Travaux Programmés",
@@ -255,7 +255,7 @@
     "acces_autonome": "a_confirmer",
     "acces_motif": "la fiche ne tranche pas",
     "_umap_options": {
-     "color": "#2563EB",
+     "color": "#F59E0B",
      "iconClass": "LargeCircle",
      "iconSize": 32
     }
@@ -315,7 +315,7 @@
    },
    "properties": {
     "name": "FRA03700125 — SOUVIGNE",
-    "description": "**Numéro de Work Order** : WO-247801\n**État du WO** : Travaux planifiés\n**Travaux à réaliser** : Programmer l'espace vert durant la semaine du 28/12/2026 au 01/01/2027\n**Scope de maintenance** : EV - Espaces Verts\n**Priorité** : Travaux Programmés\n**Date de planification** : 2026-12-28\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : la fiche ne tranche pas\n**Numéro de DAS** : DAS-N0274941\n**Statut de la DAS** : Suspendue\n**Début de validité** : 2027-01-04\n**Fin de validité** : 2027-01-04\n**Délai de prévenance** : 15 jours\n**Origine de la DAS** : airtable\n**Provenance du repère** : airtable\n**Numéro de département** : 37\n**Nom du site** : SOUVIGNE\n**Coordonnées** : 47.526408, 0.385812\n[[https://www.google.com/maps?q=47.526408,0.385812|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.526408,0.385812|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.5114,0.284467|Déchèterie de Saint Laurent de Lin (Saint-Laurent-de-Lin, 7.8 km)]] — 0247246543\n[[https://www.google.com/maps?q=47.4571,0.307844|Déchèterie de Savigné sur Lathan (Savigné sur lathan, 9.7 km)]]\n[[https://www.google.com/maps?q=47.5977,0.519769|Déchèterie de Saint Paterne Racan (Saint-Paterne-Racan, 12.8 km)]] — 0247293950\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.526408,0.385812,12z|Toutes les déchèteries autour du site 🗑️]]\n**Pièces jointes du WO** (1) :\n[[https://drive.google.com/file/d/10YhwnfIrCcup4qmFt6sqrEq1zwqXrp0s/view|{{https://drive.google.com/thumbnail?id=10YhwnfIrCcup4qmFt6sqrEq1zwqXrp0s&sz=w200}}]]\n[[https://drive.google.com/drive/folders/1vxWjMyhNdVcHUzqqSQBv70NBC3sc7jtl|📁 Toutes les pièces (1)]]\n**Contacts d'accès** :\nBerenger Bouvet — Accès, Service Technique\nEric Helfrich — Accès\nElise Nkou-Mendomo — Accès\nAccès — conforme le 2026-06-12\nBérenger Bouvet — Accès — 969326933\nDenis Fouineau — Accès — 233794679\n**Parties liées** :\nCC TOURAINE OUEST VAL DE LOIRE — Bailleur, Contact Bailleur (Migration GID part4) — conforme le 2026-09-22\nSTGS — Bailleur, Contact Bailleur (Migration GID part4) — 02 33 79 46 79\n\n**Fiche d'accès**\nDigicode: / NON\nBadge: /\nBoite à clés: /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance: 15.0\nAccès autonome ? Non\n\nCommentaire d'accès: FK EXPERIS / 28/09/2026\n\nConditions d'accès :\nPrévenir 48h à l'avance par mail.\nAdresse mail à contacter :\nlea.godillon@veolia.com\n\nContact bailleur :\nEmails :\nVEOLIA\nNom : M. LEMIERE\nEmail : lea.godillon@veolia.com",
+    "description": "**Numéro de Work Order** : WO-247801\n**État du WO** : Travaux planifiés\n**Travaux à réaliser** : Programmer l'espace vert durant la semaine du 28/12/2026 au 01/01/2027\n**Scope de maintenance** : EV - Espaces Verts\n**Priorité** : Travaux Programmés\n**Date de planification** : 2027-01-04\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : la fiche ne tranche pas\n**Numéro de DAS** : DAS-N0274941\n**Statut de la DAS** : Suspendue\n**Début de validité** : 2027-01-04\n**Fin de validité** : 2027-01-04\n**Délai de prévenance** : 15 jours\n**Origine de la DAS** : airtable\n**Provenance du repère** : airtable\n**Numéro de département** : 37\n**Nom du site** : SOUVIGNE\n**Coordonnées** : 47.526408, 0.385812\n[[https://www.google.com/maps?q=47.526408,0.385812|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.526408,0.385812|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.5114,0.284467|Déchèterie de Saint Laurent de Lin (Saint-Laurent-de-Lin, 7.8 km)]] — 0247246543\n[[https://www.google.com/maps?q=47.4571,0.307844|Déchèterie de Savigné sur Lathan (Savigné sur lathan, 9.7 km)]]\n[[https://www.google.com/maps?q=47.5977,0.519769|Déchèterie de Saint Paterne Racan (Saint-Paterne-Racan, 12.8 km)]] — 0247293950\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.526408,0.385812,12z|Toutes les déchèteries autour du site 🗑️]]\n**Pièces jointes du WO** (1) :\n[[https://drive.google.com/file/d/10YhwnfIrCcup4qmFt6sqrEq1zwqXrp0s/view|{{https://drive.google.com/thumbnail?id=10YhwnfIrCcup4qmFt6sqrEq1zwqXrp0s&sz=w200}}]]\n[[https://drive.google.com/drive/folders/1vxWjMyhNdVcHUzqqSQBv70NBC3sc7jtl|📁 Toutes les pièces (1)]]\n**Contacts d'accès** :\nBerenger Bouvet — Accès, Service Technique\nEric Helfrich — Accès\nElise Nkou-Mendomo — Accès\nAccès — conforme le 2026-06-12\nBérenger Bouvet — Accès — 969326933\nDenis Fouineau — Accès — 233794679\n**Parties liées** :\nCC TOURAINE OUEST VAL DE LOIRE — Bailleur, Contact Bailleur (Migration GID part4) — conforme le 2026-09-22\nSTGS — Bailleur, Contact Bailleur (Migration GID part4) — 02 33 79 46 79\n\n**Fiche d'accès**\nDigicode: / NON\nBadge: /\nBoite à clés: /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance: 15.0\nAccès autonome ? Non\n\nCommentaire d'accès: FK EXPERIS / 28/09/2026\n\nConditions d'accès :\nPrévenir 48h à l'avance par mail.\nAdresse mail à contacter :\nlea.godillon@veolia.com\n\nContact bailleur :\nEmails :\nVEOLIA\nNom : M. LEMIERE\nEmail : lea.godillon@veolia.com",
     "etat_wo": "Travaux planifiés",
     "origine": "airtable",
     "nom_site": "SOUVIGNE",
@@ -325,7 +325,7 @@
     "scope": "EV - Espaces Verts",
     "departement": "37",
     "acces_detail": "Digicode: / NON\nBadge: /\nBoite à clés: /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance: 15.0\nAccès autonome ? Non\n\nCommentaire d'accès: FK EXPERIS / 28/09/2026\n\nConditions d'accès :\nPrévenir 48h à l'avance par mail.\nAdresse mail à contacter :\nlea.godillon@veolia.com\n\nContact bailleur :\nEmails :\nVEOLIA\nNom : M. LEMIERE\nEmail : lea.godillon@veolia.com",
-    "date_planification": "2026-12-28",
+    "date_planification": "2027-01-04",
     "das_numero": "DAS-N0274941",
     "das_statut": "Suspendue",
     "das_debut": "2027-01-04",
@@ -388,6 +388,44 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     5.267541,
+     45.393351
+    ]
+   },
+   "properties": {
+    "name": "FRA03800122 — LA_COTE_ST_ANDRE_CENTRE",
+    "description": "**Numéro de Work Order** : WO-248143\n**État du WO** : Activé\n**Travaux à réaliser** : Bonjour Michael,\n\npouvez vous intervenir sur ce site pour faire un nettoyage des equipements Orange et du sol sur ce site\n=> merci de vérifier et de réparer si besoin les trous au niveau du filet de protection anti volatiles\n\nCdlt\nOlivier\n**Scope de maintenance** : EVT - Environnement Technique\n**Priorité** : P4\n**État de consignation du site** : Consigne Particulière\n**Verdict d'autonomie** : autonome\n**Motif du verdict** : boîte à clés sur site\n**Numéro de DAS** : DAS-N0258498\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-11-06\n**Fin de validité** : 2026-11-06\n**Délai de prévenance** : 2 jours\n**Origine de la DAS** : airtable\n**Provenance du repère** : airtable\n**Numéro de département** : 38\n**Nom du site** : LA_COTE_ST_ANDRE_CENTRE\n**Coordonnées** : 45.393351, 5.267541\n[[https://www.google.com/maps?q=45.393351,5.267541|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=45.393351,5.267541|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=45.3783,5.26513|Déchèterie Cote-Saint-Andre (la ) (Cote-Saint-Andre (La ), 1.7 km)]] — 0474208673\n[[https://www.google.com/maps?q=45.4288,5.27128|Déchèterie Nantoin (Nantoin, 4.0 km)]] — 0474203477\n[[https://www.google.com/maps?q=45.3522,5.35438|Déchèterie Saint-Etienne-de-Saint-Geoirs (Saint-Etienne-de-Saint-Geoirs, 8.2 km)]] — 0476935146\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@45.393351,5.267541,12z|Toutes les déchèteries autour du site 🗑️]]\n**Contacts d'accès** :\nAllegre — Accès, Propriétaire — 616331524 — à prévenir\nMr SACRE — Accès, Propriétaire — 661290957 — à prévenir — conforme le 2026-01-26\n**Parties liées** :\nSCI CHUZEAU — Bailleur, Contact Bailleur (Migration GID part3) — 0476479468\n\n**Fiche d'accès**\nDigicode: NON\nBadge: NON\nBoite à clés: Oui\nPortail / Portillon: Mécanique\nDélais de prévenance: 2.0\nAccès autonome ? Oui\n\nAccès équipement(s):\nBadge:\nClés: Clé bailleur\nCadenas:\n\nAccès aérien(s):\nDigicode: NON\nBadge:\nClés: Clé mécanique\nCadenas:\n\nCommentaire d'accès: 26/01/2026 M cockpit O+M :\n*Pour toute intervention, merci d'envoyer un mail à sacreyoye@gmail.com\n*Délai de prévenance: 2 jours à l'avance\n*Accès en autonomie\nPrésence d’une BAC sur site. La clé de la porte d’entrée doit impérativement rester sur la porte ; elle ne doit pas être retirée ni placée dans la BAC.\n*Si besoin le contact de Mr Lionel SACREZ: 661290957",
+    "etat_wo": "Activé",
+    "origine": "airtable",
+    "nom_site": "LA_COTE_ST_ANDRE_CENTRE",
+    "wo": "WO-248143",
+    "travaux": "Bonjour Michael,\n\npouvez vous intervenir sur ce site pour faire un nettoyage des equipements Orange et du sol sur ce site\n=> merci de vérifier et de réparer si besoin les trous au niveau du filet de protection anti volatiles\n\nCdlt\nOlivier",
+    "priorite": "P4",
+    "scope": "EVT - Environnement Technique",
+    "departement": "38",
+    "consignation": "Consigne Particulière",
+    "acces_detail": "Digicode: NON\nBadge: NON\nBoite à clés: Oui\nPortail / Portillon: Mécanique\nDélais de prévenance: 2.0\nAccès autonome ? Oui\n\nAccès équipement(s):\nBadge:\nClés: Clé bailleur\nCadenas:\n\nAccès aérien(s):\nDigicode: NON\nBadge:\nClés: Clé mécanique\nCadenas:\n\nCommentaire d'accès: 26/01/2026 M cockpit O+M :\n*Pour toute intervention, merci d'envoyer un mail à sacreyoye@gmail.com\n*Délai de prévenance: 2 jours à l'avance\n*Accès en autonomie\nPrésence d’une BAC sur site. La clé de la porte d’entrée doit impérativement rester sur la porte ; elle ne doit pas être retirée ni placée dans la BAC.\n*Si besoin le contact de Mr Lionel SACREZ: 661290957",
+    "das_numero": "DAS-N0258498",
+    "das_statut": "Acceptée",
+    "das_debut": "2026-11-06",
+    "das_fin": "2026-11-06",
+    "das_provenance": "airtable",
+    "das_prevenance": "2 jours",
+    "calque": "mc",
+    "code_fra": "FRA03800122",
+    "acces_autonome": "autonome",
+    "acces_motif": "boîte à clés sur site",
+    "_umap_options": {
+     "color": "#DC2626",
+     "iconClass": "Drop"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      1.082545,
      47.805272
     ]
@@ -431,8 +469,8 @@
    },
    "properties": {
     "name": "FRA04100118 — ST_GEORGES_SUR_CHER",
-    "description": "**Numéro de Work Order** : WO-246368\n**État du WO** : Devis Envoyé\n**Travaux à réaliser** : Action\n\nLe bailleur souhaite qu'il y ait une clôture et un accès indépendant aux équipements.\nprévoir une VT et contacter le bailleur.\n\nM. JOUANNEAU : 0682445411\n**Scope de maintenance** : EVT - Environnement Technique\n**Priorité** : P4\n**Date de planification** : 2027-01-04\n**Verdict d'autonomie** : non_autonome\n**Motif du verdict** : un tiers ouvre le site\n**Délai de prévenance** : 5 jours\n**Provenance du repère** : airtable\n**Numéro de département** : 41\n**Nom du site** : ST_GEORGES_SUR_CHER\n**Coordonnées** : 47.298607, 1.131856\n[[https://www.google.com/maps?q=47.298607,1.131856|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.298607,1.131856|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.3306,1.08046|Déchèterie de Chisseaux (Chisseaux, 5.3 km)]] — 0247308106\n[[https://www.google.com/maps?q=47.3574,1.17957|Déchèterie de Montrichard (Montrichard, 7.5 km)]] — 0254326462\n[[https://www.google.com/maps?q=47.3245,1.02138|Déchèterie de Bléré (Bléré, 8.8 km)]] — 0247308106\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.298607,1.131856,12z|Toutes les déchèteries autour du site 🗑️]]\n**Contacts d'accès** :\nAccès — conforme le 2026-11-26\nMr Jean François JOUANNEAU — Accès — 06 82 44 54 41 — à prévenir — conforme le 2025-11-19\n**Parties liées** :\nSIAEP VAL DE CHER — Bailleur, Contact Bailleur (Migration GID part4) — 02 54 32 07 83\n\n**Fiche d'accès**\nDigicode: / NON Badge: / Boite à clés: Non / TOTEM BOX: / Nécessité trousseau: / Cadenas: / Délais de prévenance: 5.0 Accès autonome ? Non Commentaire d'accès: 19/11/2025 M cockpit O+M: *Pour toute intervention, merci d'envoyer un mail à tec@siaepvaldecher.fr *Délai de prévenance: 5 jours ouvrés à l'avance *Un agent ouvrira aux techniciens. *Contacts: responsable Mr Jean François JOUANNEAU: 0682445441 Accueil SIAP: 02 54 32 07 83 / 02 54 32 30 19",
-    "etat_wo": "Devis Envoyé",
+    "description": "**Numéro de Work Order** : WO-246368\n**État du WO** : Travaux planifiés\n**Travaux à réaliser** : Action\n\nLe bailleur souhaite qu'il y ait une clôture et un accès indépendant aux équipements.\nprévoir une VT et contacter le bailleur.\n\nM. JOUANNEAU : 0682445411\n**Scope de maintenance** : EVT - Environnement Technique\n**Priorité** : P4\n**Date de planification** : 2027-01-04\n**Verdict d'autonomie** : non_autonome\n**Motif du verdict** : un tiers ouvre le site\n**Délai de prévenance** : 5 jours\n**Provenance du repère** : airtable\n**Numéro de département** : 41\n**Nom du site** : ST_GEORGES_SUR_CHER\n**Coordonnées** : 47.298607, 1.131856\n[[https://www.google.com/maps?q=47.298607,1.131856|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.298607,1.131856|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.3306,1.08046|Déchèterie de Chisseaux (Chisseaux, 5.3 km)]] — 0247308106\n[[https://www.google.com/maps?q=47.3574,1.17957|Déchèterie de Montrichard (Montrichard, 7.5 km)]] — 0254326462\n[[https://www.google.com/maps?q=47.3245,1.02138|Déchèterie de Bléré (Bléré, 8.8 km)]] — 0247308106\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.298607,1.131856,12z|Toutes les déchèteries autour du site 🗑️]]\n**Contacts d'accès** :\nAccès — conforme le 2026-11-26\nMr Jean François JOUANNEAU — Accès — 06 82 44 54 41 — à prévenir — conforme le 2025-11-19\n**Parties liées** :\nSIAEP VAL DE CHER — Bailleur, Contact Bailleur (Migration GID part4) — 02 54 32 07 83\n\n**Fiche d'accès**\nDigicode: / NON Badge: / Boite à clés: Non / TOTEM BOX: / Nécessité trousseau: / Cadenas: / Délais de prévenance: 5.0 Accès autonome ? Non Commentaire d'accès: 19/11/2025 M cockpit O+M: *Pour toute intervention, merci d'envoyer un mail à tec@siaepvaldecher.fr *Délai de prévenance: 5 jours ouvrés à l'avance *Un agent ouvrira aux techniciens. *Contacts: responsable Mr Jean François JOUANNEAU: 0682445441 Accueil SIAP: 02 54 32 07 83 / 02 54 32 30 19",
+    "etat_wo": "Travaux planifiés",
     "origine": "airtable",
     "nom_site": "ST_GEORGES_SUR_CHER",
     "wo": "WO-246368",
@@ -448,7 +486,7 @@
     "acces_autonome": "non_autonome",
     "acces_motif": "un tiers ouvre le site",
     "_umap_options": {
-     "color": "#2563EB",
+     "color": "#F59E0B",
      "iconClass": "Drop"
     }
    }
@@ -612,50 +650,6 @@
      "color": "#F59E0B",
      "iconClass": "Drop",
      "iconUrl": "LK/H"
-    }
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.021058,
-     45.699491
-    ]
-   },
-   "properties": {
-    "name": "FRA06900424 — ST_BONNET_MAG",
-    "description": "**Numéro de Work Order** : WO-247994\n**État du WO** : Travaux planifiés\n**Travaux à réaliser** : Végétation dense\n\nmerci de réaliser un espace vert du site + 1m autour du sit\n**Scope de maintenance** : EV - Espaces Verts\n**Priorité** : Travaux Programmés\n**Date de planification** : 2026-12-18\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : la fiche ne tranche pas\n**Numéro de DAS** : DAS-N0273056\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-17\n**Fin de validité** : 2026-12-18\n**Délai de prévenance** : non renseigné par TOTEM\n**Origine de la DAS** : airtable\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : Manu\n**Date de la déclaration** : 2026-12-16\n**Équipe affectée** : Said\n**Seconde personne de l'équipe** : Manu\n**Provenance du repère** : airtable\n**Numéro de département** : 69\n**Nom du site** : ST_BONNET_MAG\n**Coordonnées** : 45.699491, 5.021058\n[[https://www.google.com/maps?q=45.699491,5.021058|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=45.699491,5.021058|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=45.6716,5.01534|Déchèterie Saint-Laurent-de-Mure (Saint-Laurent-de-Mure, 3.1 km)]] — 0478400330\n[[https://www.google.com/maps?q=45.7452,5.00739|Déchèterie Genas (Genas, 5.2 km)]] — 0478906403\n[[https://www.google.com/maps?q=45.6778,5.09305|Déchèterie Satolas-et-Bonce (Satolas-et-Bonce, 6.1 km)]] — 0478400330\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@45.699491,5.021058,12z|Toutes les déchèteries autour du site 🗑️]]\n**Pièces jointes du WO** (2) :\n[[https://drive.google.com/file/d/12vhB8NsJQ2_A5x-JuU9HvpHVnt5S0CCT/view|{{https://drive.google.com/thumbnail?id=12vhB8NsJQ2_A5x-JuU9HvpHVnt5S0CCT&sz=w200}}]] [[https://drive.google.com/file/d/1pA8FJwf6XhWtfCpEWbXnWuRFDFkENxm4/view|{{https://drive.google.com/thumbnail?id=1pA8FJwf6XhWtfCpEWbXnWuRFDFkENxm4&sz=w200}}]]\n[[https://drive.google.com/drive/folders/155BAZMvWzt0winkMBSIOoPmcHUuibe7-|📁 Toutes les pièces (2)]]\n**Contacts d'accès** :\nAutre contact — Accès — 810358300\n**Parties liées** :\nCOMMUNE DE SAINT BONNET DE MURE — Bailleur, Contact Bailleur (Migration GID part3) — conforme le 2026-10-02\n\n**Fiche d'accès**\nDigicode: / NON\nBadge: /\nBoite à clés: Oui /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance:\nAccès autonome ? Oui\n\nCommentaire d'accès:",
-    "etat_wo": "Travaux planifiés",
-    "origine": "airtable",
-    "nom_site": "ST_BONNET_MAG",
-    "wo": "WO-247994",
-    "travaux": "Végétation dense\n\nmerci de réaliser un espace vert du site + 1m autour du sit",
-    "priorite": "Travaux Programmés",
-    "scope": "EV - Espaces Verts",
-    "departement": "69",
-    "acces_detail": "Digicode: / NON\nBadge: /\nBoite à clés: Oui /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance:\nAccès autonome ? Oui\n\nCommentaire d'accès:",
-    "date_planification": "2026-12-18",
-    "das_numero": "DAS-N0273056",
-    "das_statut": "Acceptée",
-    "das_debut": "2026-12-17",
-    "das_fin": "2026-12-18",
-    "das_provenance": "airtable",
-    "equipe": "Said",
-    "equipier": "Manu",
-    "etat_terrain": "fait",
-    "declare_par": "Manu",
-    "declare_le": "2026-12-16",
-    "calque": "mc",
-    "code_fra": "FRA06900424",
-    "das_prevenance": "non renseigné par TOTEM",
-    "acces_autonome": "a_confirmer",
-    "acces_motif": "la fiche ne tranche pas",
-    "_umap_options": {
-     "color": "#15803D",
-     "iconClass": "Drop",
-     "iconUrl": "Sd/M"
     }
    }
   },
@@ -990,8 +984,8 @@
    },
    "properties": {
     "name": "FRA09100194 — BRIIS_CENTRE",
-    "description": "**Numéro de Work Order** : WO-248107\n**État du WO** : Devis Envoyé\n**Travaux à réaliser** : nettoyer le site, le local est sale du sol au plafond.\n**Scope de maintenance** : EVT - Environnement Technique\n**Priorité** : Travaux Programmés\n**Date de planification** : 2026-12-18\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : la fiche ne tranche pas\n**Numéro de DAS** : DAS-N0275084\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-16\n**Fin de validité** : 2026-12-16\n**Délai de prévenance** : non renseigné par TOTEM\n**Origine de la DAS** : airtable\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : L K\n**Date de la déclaration** : 2026-12-16\n**Provenance du repère** : airtable\n**Numéro de département** : 91\n**Nom du site** : BRIIS_CENTRE\n**Coordonnées** : 48.626995, 2.133124\n[[https://www.google.com/maps?q=48.626995,2.133124|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.626995,2.133124|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=48.6304,2.12537|Déchèterie Briis-sous-forges (Briis-sous-Forges, 0.7 km)]]\n[[https://www.google.com/maps?q=48.6649,2.21826|Déchèterie Nozay (Nozay, 7.5 km)]] — 0169639021\n[[https://www.google.com/maps?q=48.6265,2.02833|Déchèterie de Bonnelles (BONNELLES, 7.7 km)]] — 0130886778\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@48.626995,2.133124,12z|Toutes les déchèteries autour du site 🗑️]]\n**Pièces jointes du WO** (1) :\n[[https://drive.google.com/file/d/1Wbp515ifKNCkMZP_NYwQb-P7HKZii9hs/view|{{https://drive.google.com/thumbnail?id=1Wbp515ifKNCkMZP_NYwQb-P7HKZii9hs&sz=w200}}]]\n[[https://drive.google.com/drive/folders/1T3rbHzStP-dxiORe2ZsHczykocyzFm4R|📁 Toutes les pièces (1)]]\n**Contacts d'accès** :\nAutre contact — Accès — 164907026\n**Parties liées** :\nCOMMUNE DE BRIIS SOUS FORGES — Bailleur, Contact Bailleur (Migration GID part3) — 0164705842\n\n**Fiche d'accès**\nDigicode: /\nBadge: /\nBoite à clés: Non /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: Cadenas à code / Code cadenas du ZT : 4987\nDélais de prévenance:\nAccès autonome ? Oui\n\nCommentaire d'accès: Commentaire moyen d'accès: - Digicode :Non CADENAS A CODE SUR LE PORTAIL: 4987 CONFORME LE 03/02/2021\n\n03/11/2025 Cockpit O+M / A\nCode cadenas du ZT : 4987",
-    "etat_wo": "Devis Envoyé",
+    "description": "**Numéro de Work Order** : WO-248107\n**État du WO** : Travaux planifiés\n**Travaux à réaliser** : nettoyer le site, le local est sale du sol au plafond.\n**Scope de maintenance** : EVT - Environnement Technique\n**Priorité** : Travaux Programmés\n**Date de planification** : 2026-12-18\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : la fiche ne tranche pas\n**Numéro de DAS** : DAS-N0275084\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-16\n**Fin de validité** : 2026-12-16\n**Délai de prévenance** : non renseigné par TOTEM\n**Origine de la DAS** : airtable\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : L K\n**Date de la déclaration** : 2026-12-16\n**Provenance du repère** : airtable\n**Numéro de département** : 91\n**Nom du site** : BRIIS_CENTRE\n**Coordonnées** : 48.626995, 2.133124\n[[https://www.google.com/maps?q=48.626995,2.133124|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.626995,2.133124|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=48.6304,2.12537|Déchèterie Briis-sous-forges (Briis-sous-Forges, 0.7 km)]]\n[[https://www.google.com/maps?q=48.6649,2.21826|Déchèterie Nozay (Nozay, 7.5 km)]] — 0169639021\n[[https://www.google.com/maps?q=48.6265,2.02833|Déchèterie de Bonnelles (BONNELLES, 7.7 km)]] — 0130886778\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@48.626995,2.133124,12z|Toutes les déchèteries autour du site 🗑️]]\n**Pièces jointes du WO** (1) :\n[[https://drive.google.com/file/d/1Wbp515ifKNCkMZP_NYwQb-P7HKZii9hs/view|{{https://drive.google.com/thumbnail?id=1Wbp515ifKNCkMZP_NYwQb-P7HKZii9hs&sz=w200}}]]\n[[https://drive.google.com/drive/folders/1T3rbHzStP-dxiORe2ZsHczykocyzFm4R|📁 Toutes les pièces (1)]]\n**Contacts d'accès** :\nAutre contact — Accès — 164907026\n**Parties liées** :\nCOMMUNE DE BRIIS SOUS FORGES — Bailleur, Contact Bailleur (Migration GID part3) — 0164705842\n\n**Fiche d'accès**\nDigicode: /\nBadge: /\nBoite à clés: Non /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: Cadenas à code / Code cadenas du ZT : 4987\nDélais de prévenance:\nAccès autonome ? Oui\n\nCommentaire d'accès: Commentaire moyen d'accès: - Digicode :Non CADENAS A CODE SUR LE PORTAIL: 4987 CONFORME LE 03/02/2021\n\n03/11/2025 Cockpit O+M / A\nCode cadenas du ZT : 4987",
+    "etat_wo": "Travaux planifiés",
     "origine": "airtable",
     "nom_site": "BRIIS_CENTRE",
     "wo": "WO-248107",
