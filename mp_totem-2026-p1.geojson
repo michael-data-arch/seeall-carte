@@ -1170,9 +1170,9 @@
    },
    "properties": {
     "name": "FRA07600281 — FONTAINE_LE_BOURG",
-    "description": "**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : la fiche ne tranche pas\n**Numéro de DAS** : DAS-N0265157\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-11-24\n**Fin de validité** : 2026-11-25\n**Délai de prévenance** : non renseigné par TOTEM\n**Origine de la DAS** : airtable\n**Commentaire terrain** : Lundi 21/12 sous réserve, après Neufchâtel (Raed + Mehrez) — WO-205344 — DAS N0277329 08 h–18 h — confirmer les conditions d'accès en hauteur : pas de montée sans autorisation ou levée formelle — local : éclairage extérieur HS, filtre à remplacer, extincteur et BAES manquants — palier 2 : 3 PA — panneaux : stock signalé indisponible, commande en attente — DAS signalées acceptées par Jaouad, non visibles dans Airtable SEE ALL (Michael, 2026-12-21)\n**Auteur de la déclaration** : Michael\n**Date de la déclaration** : 2026-12-21\n**Équipe affectée** : Raed\n**Seconde personne de l'équipe** : Mehrez\n**Semaine ISO d'intervention** : 52\n**Provenance du repère** : ensio\n**Nom du site** : FONTAINE_LE_BOURG\n**Coordonnées** : 49.569727, 1.165234\n[[https://www.google.com/maps?q=49.569727,1.165234|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.569727,1.165234|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=49.635,1.17411|Déchèterie Bosc le Hard (Bosc-le-Hard, 7.3 km)]] — 0235769343\n[[https://www.google.com/maps?q=49.5912,1.34958|Déchèterie Buchy (Buchy*, 13.5 km)]] — 0235231883\n[[https://www.google.com/maps?q=49.4348,1.10409|Déchèterie Rouen (Rouen, 15.6 km)]] — 0235889258\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@49.569727,1.165234,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode: /\nBadge: /\nBoite à clés: Non /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance:\nAccès autonome ? Oui\n\nCommentaire d'accès:",
+    "description": "**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : la fiche ne tranche pas\n**Numéro de DAS** : DAS-N0265157\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-11-24\n**Fin de validité** : 2026-11-25\n**Délai de prévenance** : non renseigné par TOTEM\n**Origine de la DAS** : airtable\n**Déclaration du terrain** : fait\n**Commentaire terrain** : Lundi 21/12 sous réserve, après Neufchâtel (Raed + Mehrez) — WO-205344 — DAS N0277329 08 h–18 h — confirmer les conditions d'accès en hauteur : pas de montée sans autorisation ou levée formelle — local : éclairage extérieur HS, filtre à remplacer, extincteur et BAES manquants — palier 2 : 3 PA — panneaux : stock signalé indisponible, commande en attente — DAS signalées acceptées par Jaouad, non visibles dans Airtable SEE ALL (Michael, 2026-12-21)\n**Auteur de la déclaration** : Raed + Mehrez (via Raed Ayari)\n**Date de la déclaration** : 2026-12-21\n**Équipe affectée** : Raed\n**Seconde personne de l'équipe** : Mehrez\n**Semaine ISO d'intervention** : 52\n**Provenance du repère** : ensio\n**Nom du site** : FONTAINE_LE_BOURG\n**Coordonnées** : 49.569727, 1.165234\n[[https://www.google.com/maps?q=49.569727,1.165234|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.569727,1.165234|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=49.635,1.17411|Déchèterie Bosc le Hard (Bosc-le-Hard, 7.3 km)]] — 0235769343\n[[https://www.google.com/maps?q=49.5912,1.34958|Déchèterie Buchy (Buchy*, 13.5 km)]] — 0235231883\n[[https://www.google.com/maps?q=49.4348,1.10409|Déchèterie Rouen (Rouen, 15.6 km)]] — 0235889258\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@49.569727,1.165234,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode: /\nBadge: /\nBoite à clés: Non /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance:\nAccès autonome ? Oui\n\nCommentaire d'accès:",
     "origine": "ensio",
-    "declare_par": "Michael",
+    "declare_par": "Raed + Mehrez (via Raed Ayari)",
     "declare_le": "2026-12-21",
     "nom_site": "FONTAINE_LE_BOURG",
     "das_numero": "DAS-N0265157",
@@ -1184,6 +1184,7 @@
     "equipe": "Raed",
     "equipier": "Mehrez",
     "semaine": 52,
+    "etat_terrain": "fait",
     "commentaire_terrain": "Lundi 21/12 sous réserve, après Neufchâtel (Raed + Mehrez) — WO-205344 — DAS N0277329 08 h–18 h — confirmer les conditions d'accès en hauteur : pas de montée sans autorisation ou levée formelle — local : éclairage extérieur HS, filtre à remplacer, extincteur et BAES manquants — palier 2 : 3 PA — panneaux : stock signalé indisponible, commande en attente — DAS signalées acceptées par Jaouad, non visibles dans Airtable SEE ALL (Michael, 2026-12-21)",
     "calque": "mp-totem-2026-p1",
     "code_fra": "FRA07600281",
@@ -1191,7 +1192,7 @@
     "acces_autonome": "a_confirmer",
     "acces_motif": "la fiche ne tranche pas",
     "_umap_options": {
-     "color": "#67718A",
+     "color": "#15803D",
      "iconClass": "LargeCircle",
      "iconSize": 32,
      "iconUrl": "R/Mz"
