@@ -260,42 +260,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     1.4368488,
-     48.7737006
-    ]
-   },
-   "properties": {
-    "name": "FRA02800105 — BRISSARD",
-    "description": "**Numéro de Work Order** : WO-204460\n**État du WO** : CR Refusé\n**Scope de maintenance** : EVT - Environnement Technique + SH - Structure Haute\n**Date de planification** : 2026-11-30\n**Nécessité d'une nacelle** : oui\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : la fiche ne tranche pas\n**Délai de prévenance** : 10 jours\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL - A prioriser\n**Provenance du repère** : airtable\n**Adresse du site** : Imp. de la Corne de Cerf\n**Numéro de département** : 28\n**Nom du site** : BRISSARD\n**Coordonnées** : 48.773701, 1.436849\n[[https://www.google.com/maps?q=48.773701,1.436849|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.773701,1.436849|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=48.8078,1.48914|Déchèterie de Bû (Bû, 5.4 km)]] — 0686811224\n[[https://www.google.com/maps?q=48.7548,1.36637|Déchèterie de Dreux (Dreux, 5.6 km)]] — 0237500598\n[[https://www.google.com/maps?q=48.8645,1.45787|Déchèterie d'Anet (Anet, 10.2 km)]] — 0686813001\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@48.773701,1.436849,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode: / Badge: / Boite à clés: Non / TOTEM BOX: / Nécessité trousseau: / Cadenas: / Délais de prévenance: 10.0 Accès autonome ? Non Commentaire d'accès:",
-    "origine": "airtable",
-    "campagne": "TOTEM 2026 passage 1",
-    "towerco": "TOTEM",
-    "ressources": "SEE ALL - A prioriser",
-    "nom_site": "BRISSARD",
-    "adresse": "Imp. de la Corne de Cerf",
-    "departement": "28",
-    "scope": "EVT - Environnement Technique + SH - Structure Haute",
-    "etat_wo": "CR Refusé",
-    "wo": "WO-204460",
-    "acces_detail": "Digicode: / Badge: / Boite à clés: Non / TOTEM BOX: / Nécessité trousseau: / Cadenas: / Délais de prévenance: 10.0 Accès autonome ? Non Commentaire d'accès:",
-    "date_planification": "2026-11-30",
-    "nacelle": true,
-    "calque": "mp-totem-2026-p1",
-    "code_fra": "FRA02800105",
-    "das_prevenance": "10 jours",
-    "acces_autonome": "a_confirmer",
-    "acces_motif": "la fiche ne tranche pas",
-    "_umap_options": {
-     "color": "#DB2777",
-     "iconClass": "Circle"
-    }
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      1.066097,
      46.85479
     ]
@@ -432,49 +396,6 @@
      "iconClass": "LargeCircle",
      "iconSize": 32,
      "iconUrl": "R/Mz"
-    }
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     0.816513,
-     47.023854
-    ]
-   },
-   "properties": {
-    "name": "FRA03700090 — LIGUEIL",
-    "description": "**Numéro de Work Order** : WO-204571\n**État du WO** : Travaux planifiés\n**Scope de maintenance** : EVT - Environnement Technique + EV - Espaces Verts + SH - Structure Haute\n**Date de planification** : 2026-11-30\n**Nécessité d'une nacelle** : oui\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : la fiche ne tranche pas\n**Numéro de DAS** : DAS-N0268933\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-17\n**Fin de validité** : 2026-12-17\n**Délai de prévenance** : 7 jours\n**Origine de la DAS** : airtable\n**Déclaration du terrain** : fait\n**Auteur de la déclaration** : L K\n**Date de la déclaration** : 2026-12-18\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Numéro de département** : 37\n**Nom du site** : LIGUEIL\n**Coordonnées** : 47.023854, 0.816513\n[[https://www.google.com/maps?q=47.023854,0.816513|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.023854,0.816513|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.0809,0.774274|Déchèterie de la Chapelle Blanche Saint Martin (La Chapelle-Blanche-Saint-Martin, 7.1 km)]] — 0247599373\n[[https://www.google.com/maps?q=46.9223,0.793056|Déchèterie du Grand Pressigny (Le Grand-Pressigny, 11.4 km)]] — 0247910489\n[[https://www.google.com/maps?q=46.9814,0.673157|Déchèterie de Descartes (Descartes, 11.9 km)]] — 0640659685\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.023854,0.816513,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode: /\nBadge: /\nBoite à clés: /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance: 7.0\nAccès autonome ? Non\n\nCommentaire d'accès:",
-    "origine": "airtable",
-    "campagne": "TOTEM 2026 passage 1",
-    "towerco": "TOTEM",
-    "ressources": "SEE ALL",
-    "nom_site": "LIGUEIL",
-    "departement": "37",
-    "scope": "EVT - Environnement Technique + EV - Espaces Verts + SH - Structure Haute",
-    "etat_wo": "Travaux planifiés",
-    "wo": "WO-204571",
-    "acces_detail": "Digicode: /\nBadge: /\nBoite à clés: /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance: 7.0\nAccès autonome ? Non\n\nCommentaire d'accès:",
-    "date_planification": "2026-11-30",
-    "nacelle": true,
-    "das_numero": "DAS-N0268933",
-    "das_statut": "Acceptée",
-    "das_debut": "2026-12-17",
-    "das_fin": "2026-12-17",
-    "das_provenance": "airtable",
-    "das_prevenance": "7 jours",
-    "etat_terrain": "fait",
-    "declare_par": "L K",
-    "declare_le": "2026-12-18",
-    "calque": "mp-totem-2026-p1",
-    "code_fra": "FRA03700090",
-    "acces_autonome": "a_confirmer",
-    "acces_motif": "la fiche ne tranche pas",
-    "_umap_options": {
-     "color": "#15803D",
-     "iconClass": "Circle"
     }
    }
   },
@@ -738,54 +659,6 @@
      "color": "#15803D",
      "iconClass": "LargeCircle",
      "iconSize": 32,
-     "iconUrl": "LK/H"
-    }
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     2.7791667,
-     47.9719444
-    ]
-   },
-   "properties": {
-    "name": "FRA04500087 — MONTARGIS_AMILLY",
-    "description": "**Numéro de Work Order** : WO-205970\n**État du WO** : Travaux planifiés\n**Scope de maintenance** : EVT - Environnement Technique + SH - Structure Haute\n**Date de planification** : 2026-12-21\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : le bailleur n'a pas encore donné les modalités\n**Numéro de DAS** : DAS-N0272589\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-21\n**Fin de validité** : 2026-12-21\n**Délai de prévenance** : 10 jours\n**Origine de la DAS** : airtable\n**Déclaration du terrain** : fait\n**Commentaire terrain** : Retenu — Lundi 21/12, RDV confirmé 9 h (Lassana + Haikel) — MP EVT / SH — DAS N0272589 acceptée le 21 — non autonome : ouverture du château d'eau par Luc Lambert 06 78 73 02 31 — CNI à présenter — pas de rappel bailleur — autre contact si besoin : 02 40 18 26 93 (Michael, 2026-12-21)\n**Auteur de la déclaration** : L K\n**Date de la déclaration** : 2026-12-21\n**Équipe affectée** : Lassana Konate\n**Seconde personne de l'équipe** : Haikel\n**Semaine ISO d'intervention** : 52\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Adresse du site** : 552, Rue du Maréchal Juin\n**Numéro de département** : 45\n**Nom du site** : MONTARGIS_AMILLY\n**Coordonnées** : 47.971944, 2.779167\n[[https://www.google.com/maps?q=47.971944,2.779167|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.971944,2.779167|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=48.0038,2.7704|Déchèterie d'Amilly (Amilly, 3.6 km)]] — 0238891604\n[[https://www.google.com/maps?q=48.0352,2.66458|Déchèterie de Corquilleroy (CORQUILLEROY, 11.1 km)]] — 0238873742\n[[https://www.google.com/maps?q=47.9277,2.92389|Déchèterie de Châteaurenard (Château-Renard, 11.8 km)]] — 0679208983\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.971944,2.779167,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode: / NON\nBadge: /\nBoite à clés: /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance: 10.0\nAccès autonome ? Non\n\nCommentaire d'accès: 08/01/2026 M cockpit O+M :\n📝 Formulaire à remplir par TOTEM :\n👉 www.antennistegdo.toutsurmesservices.fr\n⏳ Délai de prévenance : 10 jours à l’avance\n🔑 Accès : Les modalités seront précisées par le bailleur dans sa réponse",
-    "origine": "airtable",
-    "campagne": "TOTEM 2026 passage 1",
-    "towerco": "TOTEM",
-    "ressources": "SEE ALL",
-    "nom_site": "MONTARGIS_AMILLY",
-    "adresse": "552, Rue du Maréchal Juin",
-    "departement": "45",
-    "scope": "EVT - Environnement Technique + SH - Structure Haute",
-    "etat_wo": "Travaux planifiés",
-    "wo": "WO-205970",
-    "acces_detail": "Digicode: / NON\nBadge: /\nBoite à clés: /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance: 10.0\nAccès autonome ? Non\n\nCommentaire d'accès: 08/01/2026 M cockpit O+M :\n📝 Formulaire à remplir par TOTEM :\n👉 www.antennistegdo.toutsurmesservices.fr\n⏳ Délai de prévenance : 10 jours à l’avance\n🔑 Accès : Les modalités seront précisées par le bailleur dans sa réponse",
-    "date_planification": "2026-12-21",
-    "das_numero": "DAS-N0272589",
-    "das_statut": "Acceptée",
-    "das_debut": "2026-12-21",
-    "das_fin": "2026-12-21",
-    "das_provenance": "airtable",
-    "das_prevenance": "10 jours",
-    "equipe": "Lassana Konate",
-    "equipier": "Haikel",
-    "semaine": 52,
-    "etat_terrain": "fait",
-    "declare_par": "L K",
-    "declare_le": "2026-12-21",
-    "commentaire_terrain": "Retenu — Lundi 21/12, RDV confirmé 9 h (Lassana + Haikel) — MP EVT / SH — DAS N0272589 acceptée le 21 — non autonome : ouverture du château d'eau par Luc Lambert 06 78 73 02 31 — CNI à présenter — pas de rappel bailleur — autre contact si besoin : 02 40 18 26 93 (Michael, 2026-12-21)",
-    "calque": "mp-totem-2026-p1",
-    "code_fra": "FRA04500087",
-    "acces_autonome": "a_confirmer",
-    "acces_motif": "le bailleur n'a pas encore donné les modalités",
-    "_umap_options": {
-     "color": "#15803D",
-     "iconClass": "Circle",
      "iconUrl": "LK/H"
     }
    }
