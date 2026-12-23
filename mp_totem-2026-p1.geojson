@@ -137,53 +137,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     0.869844,
-     49.380351
-    ]
-   },
-   "properties": {
-    "name": "FRA02700003 — BARNEVILLE_SUR_SEINE",
-    "description": "**Numéro de Work Order** : WO-204856\n**État du WO** : Travaux planifiés\n**Scope de maintenance** : EVT - Environnement Technique + EV - Espaces Verts + SH - Structure Haute\n**Date de planification** : 2026-12-21\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : la fiche ne tranche pas\n**Numéro de DAS** : DAS-N0271199\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-21\n**Fin de validité** : 2026-12-21\n**Délai de prévenance** : 15 jours\n**Origine de la DAS** : airtable\n**Déclaration du terrain** : fait\n**Commentaire terrain** : Retenu — Lundi 21/12, 11 h (1er passage Manu + Saïd) — MP EV / EVT / SH — DAS N0271199 acceptée — confirmer le RDV par l'appel de lundi 8 h : M. Levasseur 06 25 41 31 26 — emporter les cartes pro originales (Michael, 2026-12-21)\n**Auteur de la déclaration** : Manu\n**Date de la déclaration** : 2026-12-21\n**Équipe affectée** : Manu\n**Seconde personne de l'équipe** : Said\n**Semaine ISO d'intervention** : 52\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Numéro de département** : 27\n**Nom du site** : BARNEVILLE_SUR_SEINE\n**Coordonnées** : 49.380351, 0.869844\n[[https://www.google.com/maps?q=49.380351,0.869844|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.380351,0.869844|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=49.3394,0.787762|Déchèterie Bourg Achard (Bourg-Achard, 7.5 km)]] — 0232425604\n[[https://www.google.com/maps?q=49.2995,0.876742|Déchèterie de Grand-Bourgtheroulde (Bourgtheroulde-Infreville*, 9.0 km)]] — 0235815860\n[[https://www.google.com/maps?q=49.4705,0.74472|Déchèterie la Mailleraye sur Seine (La Mailleraye-sur-Seine*, 13.5 km)]] — 0235781446\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@49.380351,0.869844,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode: /\nBadge: /\nBoite à clés: Non / 163:1\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance: 15.0\nAccès autonome ? Non\n\nCommentaire d'accès:",
-    "origine": "airtable",
-    "campagne": "TOTEM 2026 passage 1",
-    "towerco": "TOTEM",
-    "ressources": "SEE ALL",
-    "nom_site": "BARNEVILLE_SUR_SEINE",
-    "departement": "27",
-    "scope": "EVT - Environnement Technique + EV - Espaces Verts + SH - Structure Haute",
-    "etat_wo": "Travaux planifiés",
-    "wo": "WO-204856",
-    "acces_detail": "Digicode: /\nBadge: /\nBoite à clés: Non / 163:1\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance: 15.0\nAccès autonome ? Non\n\nCommentaire d'accès:",
-    "date_planification": "2026-12-21",
-    "das_numero": "DAS-N0271199",
-    "das_statut": "Acceptée",
-    "das_debut": "2026-12-21",
-    "das_fin": "2026-12-21",
-    "das_provenance": "airtable",
-    "das_prevenance": "15 jours",
-    "equipe": "Manu",
-    "equipier": "Said",
-    "semaine": 52,
-    "etat_terrain": "fait",
-    "declare_par": "Manu",
-    "declare_le": "2026-12-21",
-    "commentaire_terrain": "Retenu — Lundi 21/12, 11 h (1er passage Manu + Saïd) — MP EV / EVT / SH — DAS N0271199 acceptée — confirmer le RDV par l'appel de lundi 8 h : M. Levasseur 06 25 41 31 26 — emporter les cartes pro originales (Michael, 2026-12-21)",
-    "calque": "mp-totem-2026-p1",
-    "code_fra": "FRA02700003",
-    "acces_autonome": "a_confirmer",
-    "acces_motif": "la fiche ne tranche pas",
-    "_umap_options": {
-     "color": "#15803D",
-     "iconClass": "Circle",
-     "iconUrl": "M/Sd"
-    }
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      0.425227,
      49.443838
     ]
@@ -252,6 +205,42 @@
      "iconClass": "LargeCircle",
      "iconSize": 32,
      "iconUrl": "M/Sd"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.4368488,
+     48.7737006
+    ]
+   },
+   "properties": {
+    "name": "FRA02800105 — BRISSARD",
+    "description": "**Numéro de Work Order** : WO-204460\n**État du WO** : CR Refusé\n**Scope de maintenance** : EVT - Environnement Technique + SH - Structure Haute\n**Date de planification** : 2026-11-30\n**Nécessité d'une nacelle** : oui\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : la fiche ne tranche pas\n**Délai de prévenance** : 10 jours\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL - A prioriser\n**Provenance du repère** : airtable\n**Adresse du site** : Imp. de la Corne de Cerf\n**Numéro de département** : 28\n**Nom du site** : BRISSARD\n**Coordonnées** : 48.773701, 1.436849\n[[https://www.google.com/maps?q=48.773701,1.436849|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.773701,1.436849|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=48.8078,1.48914|Déchèterie de Bû (Bû, 5.4 km)]] — 0686811224\n[[https://www.google.com/maps?q=48.7548,1.36637|Déchèterie de Dreux (Dreux, 5.6 km)]] — 0237500598\n[[https://www.google.com/maps?q=48.8645,1.45787|Déchèterie d'Anet (Anet, 10.2 km)]] — 0686813001\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@48.773701,1.436849,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode: / Badge: / Boite à clés: Non / TOTEM BOX: / Nécessité trousseau: / Cadenas: / Délais de prévenance: 10.0 Accès autonome ? Non Commentaire d'accès:",
+    "origine": "airtable",
+    "campagne": "TOTEM 2026 passage 1",
+    "towerco": "TOTEM",
+    "ressources": "SEE ALL - A prioriser",
+    "nom_site": "BRISSARD",
+    "adresse": "Imp. de la Corne de Cerf",
+    "departement": "28",
+    "scope": "EVT - Environnement Technique + SH - Structure Haute",
+    "etat_wo": "CR Refusé",
+    "wo": "WO-204460",
+    "acces_detail": "Digicode: / Badge: / Boite à clés: Non / TOTEM BOX: / Nécessité trousseau: / Cadenas: / Délais de prévenance: 10.0 Accès autonome ? Non Commentaire d'accès:",
+    "date_planification": "2026-11-30",
+    "nacelle": true,
+    "calque": "mp-totem-2026-p1",
+    "code_fra": "FRA02800105",
+    "das_prevenance": "10 jours",
+    "acces_autonome": "a_confirmer",
+    "acces_motif": "la fiche ne tranche pas",
+    "_umap_options": {
+     "color": "#DB2777",
+     "iconClass": "Circle"
     }
    }
   },
@@ -338,7 +327,7 @@
    },
    "properties": {
     "name": "FRA03700082 — VOUVRAY",
-    "description": "**Numéro de Work Order** : WO-204570\n**État du WO** : Travaux planifiés\n**Scope de maintenance** : EVT - Environnement Technique + EV - Espaces Verts + SH - Structure Haute\n**Date de planification** : 2026-10-28\n**Nécessité d'une nacelle** : oui\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : la fiche ne tranche pas\n**Numéro de DAS** : DAS-N0277144\n**Statut de la DAS** : En attente\n**Début de validité** : 2026-12-21\n**Fin de validité** : 2026-12-22\n**Délai de prévenance** : 15 jours\n**Origine de la DAS** : airtable\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Numéro de département** : 37\n**Nom du site** : VOUVRAY\n**Coordonnées** : 47.428027, 0.793607\n[[https://www.google.com/maps?q=47.428027,0.793607|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.428027,0.793607|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.4327,0.84376|Déchèterie de Vernou sur Brenne (Vernou-sur-Brenne, 3.8 km)]] — 0247255550\n[[https://www.google.com/maps?q=47.3917,0.799823|Déchèterie de Montlouis sur Loire (Montlouis-sur-Loire, 4.1 km)]] — 0247255550\n[[https://www.google.com/maps?q=47.519,0.91555|Déchèterie de Neuillé le Lierre (Neuillé-le-Lierre, 13.7 km)]] — 0247296669\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.428027,0.793607,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode: /\nBadge: /\nBoite à clés: Non /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance: 15.0\nAccès autonome ? Non\n\nCommentaire d'accès:",
+    "description": "**Numéro de Work Order** : WO-204570\n**État du WO** : Travaux planifiés\n**Scope de maintenance** : EVT - Environnement Technique + EV - Espaces Verts + SH - Structure Haute\n**Date de planification** : 2026-10-28\n**Nécessité d'une nacelle** : oui\n**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : la fiche ne tranche pas\n**Numéro de DAS** : DAS-N0277144\n**Statut de la DAS** : Refusée\n**Début de validité** : 2026-12-21\n**Fin de validité** : 2026-12-22\n**Délai de prévenance** : 15 jours\n**Origine de la DAS** : airtable\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Numéro de département** : 37\n**Nom du site** : VOUVRAY\n**Coordonnées** : 47.428027, 0.793607\n[[https://www.google.com/maps?q=47.428027,0.793607|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.428027,0.793607|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.4327,0.84376|Déchèterie de Vernou sur Brenne (Vernou-sur-Brenne, 3.8 km)]] — 0247255550\n[[https://www.google.com/maps?q=47.3917,0.799823|Déchèterie de Montlouis sur Loire (Montlouis-sur-Loire, 4.1 km)]] — 0247255550\n[[https://www.google.com/maps?q=47.519,0.91555|Déchèterie de Neuillé le Lierre (Neuillé-le-Lierre, 13.7 km)]] — 0247296669\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.428027,0.793607,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode: /\nBadge: /\nBoite à clés: Non /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance: 15.0\nAccès autonome ? Non\n\nCommentaire d'accès:",
     "origine": "airtable",
     "campagne": "TOTEM 2026 passage 1",
     "towerco": "TOTEM",
@@ -352,7 +341,7 @@
     "date_planification": "2026-10-28",
     "nacelle": true,
     "das_numero": "DAS-N0277144",
-    "das_statut": "En attente",
+    "das_statut": "Refusée",
     "das_debut": "2026-12-21",
     "das_fin": "2026-12-22",
     "das_provenance": "airtable",
@@ -821,7 +810,7 @@
    },
    "properties": {
     "name": "FRA04500268 — BEAUGENCY_SUD_NEW",
-    "description": "**Verdict d'autonomie** : autonome\n**Motif du verdict** : accès libre\n**Numéro de DAS** : DAS-N0276589\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-22\n**Fin de validité** : 2026-12-22\n**Origine de la DAS** : airtable\n**Déclaration du terrain** : fait\n**Commentaire terrain** : Retenu — Mardi 22/12, 1er passage Lassana + Haikel — MP EV V2 — DAS N0276589 acceptée le 22 — validé, accès autonome confirmé, aucune ouverture à organiser — repère indicatif : confirmer le point d'accès — ordre mardi : Beaugency → Courgenou → Saint-Amand (Michael, 2026-12-21)\n**Auteur de la déclaration** : L K\n**Date de la déclaration** : 2026-12-22\n**Équipe affectée** : Lassana Konate\n**Seconde personne de l'équipe** : Haikel\n**Semaine ISO d'intervention** : 52\n**Provenance du repère** : ensio\n**Nom du site** : BEAUGENCY_SUD_NEW\n**Coordonnées** : 47.776642, 1.624459\n[[https://www.google.com/maps?q=47.776642,1.624459|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.776642,1.624459|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.7887,1.60984|Déchèterie de Villorceau (Villorceau, 1.7 km)]] — 0608861959\n[[https://www.google.com/maps?q=47.7887,1.5215|Déchèterie de Josnes (Josnes, 7.8 km)]] — 0254814138\n[[https://www.google.com/maps?q=47.8419,1.7137|Déchèterie de Meung sur Loire (Meung-sur-Loire, 9.9 km)]] — 0640214530\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.776642,1.624459,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode: /\nBadge: /\nBoite à clés: /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance:\nAccès autonome ? Oui\n\nCommentaire d'accès: 09/07/2026 M cockpit O+M\nSite en accès libre",
+    "description": "**Verdict d'autonomie** : a_confirmer\n**Motif du verdict** : la fiche ne tranche pas\n**Numéro de DAS** : DAS-N0276589\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-22\n**Fin de validité** : 2026-12-22\n**Origine de la DAS** : airtable\n**Déclaration du terrain** : fait\n**Commentaire terrain** : Retenu — Mardi 22/12, 1er passage Lassana + Haikel — MP EV V2 — DAS N0276589 acceptée le 22 — validé, accès autonome confirmé, aucune ouverture à organiser — repère indicatif : confirmer le point d'accès — ordre mardi : Beaugency → Courgenou → Saint-Amand (Michael, 2026-12-21)\n**Auteur de la déclaration** : L K\n**Date de la déclaration** : 2026-12-22\n**Équipe affectée** : Lassana Konate\n**Seconde personne de l'équipe** : Haikel\n**Semaine ISO d'intervention** : 52\n**Provenance du repère** : ensio\n**Nom du site** : BEAUGENCY_SUD_NEW\n**Coordonnées** : 47.776642, 1.624459\n[[https://www.google.com/maps?q=47.776642,1.624459|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.776642,1.624459|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=47.7887,1.60984|Déchèterie de Villorceau (Villorceau, 1.7 km)]] — 0608861959\n[[https://www.google.com/maps?q=47.7887,1.5215|Déchèterie de Josnes (Josnes, 7.8 km)]] — 0254814138\n[[https://www.google.com/maps?q=47.8419,1.7137|Déchèterie de Meung sur Loire (Meung-sur-Loire, 9.9 km)]] — 0640214530\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@47.776642,1.624459,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode: /\nBadge: /\nBoite à clés: /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance:\nAccès autonome ? Oui\n\nCommentaire d'accès:",
     "origine": "ensio",
     "declare_par": "L K",
     "declare_le": "2026-12-22",
@@ -831,7 +820,7 @@
     "das_debut": "2026-12-22",
     "das_fin": "2026-12-22",
     "das_provenance": "airtable",
-    "acces_detail": "Digicode: /\nBadge: /\nBoite à clés: /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance:\nAccès autonome ? Oui\n\nCommentaire d'accès: 09/07/2026 M cockpit O+M\nSite en accès libre",
+    "acces_detail": "Digicode: /\nBadge: /\nBoite à clés: /\nTOTEM BOX: /\nNécessité trousseau: /\nCadenas: /\nDélais de prévenance:\nAccès autonome ? Oui\n\nCommentaire d'accès:",
     "equipe": "Lassana Konate",
     "equipier": "Haikel",
     "semaine": 52,
@@ -839,61 +828,13 @@
     "commentaire_terrain": "Retenu — Mardi 22/12, 1er passage Lassana + Haikel — MP EV V2 — DAS N0276589 acceptée le 22 — validé, accès autonome confirmé, aucune ouverture à organiser — repère indicatif : confirmer le point d'accès — ordre mardi : Beaugency → Courgenou → Saint-Amand (Michael, 2026-12-21)",
     "calque": "mp-totem-2026-p1",
     "code_fra": "FRA04500268",
-    "acces_autonome": "autonome",
-    "acces_motif": "accès libre",
+    "acces_autonome": "a_confirmer",
+    "acces_motif": "la fiche ne tranche pas",
     "_umap_options": {
      "color": "#15803D",
      "iconClass": "LargeCircle",
      "iconSize": 32,
      "iconUrl": "LK/H"
-    }
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     1.0348375,
-     49.4075853
-    ]
-   },
-   "properties": {
-    "name": "FRA07600023 — GRAND_AULNAY_ZI",
-    "description": "**Numéro de Work Order** : WO-205891\n**État du WO** : Travaux planifiés\n**Scope de maintenance** : EVT - Environnement Technique + SH - Structure Haute\n**Date de planification** : 2026-10-06\n**Verdict d'autonomie** : non_autonome\n**Motif du verdict** : site DIG Orange, non autonome par prudence\n**Numéro de DAS** : DAS-N0276054\n**Statut de la DAS** : Acceptée\n**Début de validité** : 2026-12-21\n**Fin de validité** : 2026-12-22\n**Délai de prévenance** : aucune\n**Origine de la DAS** : airtable\n**Déclaration du terrain** : fait\n**Commentaire terrain** : Option lundi 21/12 à 9 h, sinon mardi 22/12 après Luneray — Manu + Saïd — MP EVT / SH — DAS N0276054 acceptée 21–22 — autonome, badge CMS uniquement (pas COBALT) — lundi : commencer à 9 h en gardant la marge de trajet avant Barneville 11 h ; si démarrage en retard ou délai trop court, garder mardi — un seul passage (Michael, 2026-12-21)\n**Auteur de la déclaration** : Manu\n**Date de la déclaration** : 2026-12-21\n**Équipe affectée** : Manu\n**Seconde personne de l'équipe** : Said\n**Semaine ISO d'intervention** : 52\n**Campagne d'appartenance** : TOTEM 2026 passage 1\n**Donneur d'ordre de la campagne** : TOTEM\n**Colonne Ressources du périmètre** : SEE ALL\n**Provenance du repère** : airtable\n**Adresse du site** : 4 Chemin de la Voute\n**Numéro de département** : 76\n**Nom du site** : GRAND_AULNAY_ZI\n**Coordonnées** : 49.407585, 1.034838\n[[https://www.google.com/maps?q=49.407585,1.034838|Google Maps 🌍]] · [[https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.407585,1.034838|Street View]]\n**Déchèteries pro les plus proches** :\n[[https://www.google.com/maps?q=49.4348,1.10409|Déchèterie Rouen (Rouen, 5.9 km)]] — 0235889258\n[[https://www.google.com/maps?q=49.296,1.1539|Déchèterie Pont de l'Arche (Pont-de-l'Arche, 15.1 km)]]\n[[https://www.google.com/maps?q=49.3182,1.19194|Déchèterie d'Alizay (Alizay, 15.1 km)]] — 0235231926\n[[https://www.google.com/maps/search/d%C3%A9ch%C3%A8terie/@49.407585,1.034838,12z|Toutes les déchèteries autour du site 🗑️]]\n\n**Fiche d'accès**\nDigicode: /\nBadge: Oui / CMS\nBoite à clés: Non /\nTOTEM BOX: Non /\nNécessité trousseau: Non /\nCadenas: /\nDélais de prévenance: 0.0\nAccès autonome ?\n\nCommentaire d'accès: 14/04/2026 Na cockpit O+M :\nSite DIG 11, responsable à contacter en cas de soucis d'accès: henrik.hiblot@orange.com",
-    "origine": "airtable",
-    "campagne": "TOTEM 2026 passage 1",
-    "towerco": "TOTEM",
-    "ressources": "SEE ALL",
-    "nom_site": "GRAND_AULNAY_ZI",
-    "adresse": "4 Chemin de la Voute",
-    "departement": "76",
-    "scope": "EVT - Environnement Technique + SH - Structure Haute",
-    "etat_wo": "Travaux planifiés",
-    "wo": "WO-205891",
-    "acces_detail": "Digicode: /\nBadge: Oui / CMS\nBoite à clés: Non /\nTOTEM BOX: Non /\nNécessité trousseau: Non /\nCadenas: /\nDélais de prévenance: 0.0\nAccès autonome ?\n\nCommentaire d'accès: 14/04/2026 Na cockpit O+M :\nSite DIG 11, responsable à contacter en cas de soucis d'accès: henrik.hiblot@orange.com",
-    "date_planification": "2026-10-06",
-    "das_numero": "DAS-N0276054",
-    "das_statut": "Acceptée",
-    "das_debut": "2026-12-21",
-    "das_fin": "2026-12-22",
-    "das_provenance": "airtable",
-    "das_prevenance": "aucune",
-    "equipe": "Manu",
-    "equipier": "Said",
-    "semaine": 52,
-    "etat_terrain": "fait",
-    "declare_par": "Manu",
-    "declare_le": "2026-12-21",
-    "commentaire_terrain": "Option lundi 21/12 à 9 h, sinon mardi 22/12 après Luneray — Manu + Saïd — MP EVT / SH — DAS N0276054 acceptée 21–22 — autonome, badge CMS uniquement (pas COBALT) — lundi : commencer à 9 h en gardant la marge de trajet avant Barneville 11 h ; si démarrage en retard ou délai trop court, garder mardi — un seul passage (Michael, 2026-12-21)",
-    "calque": "mp-totem-2026-p1",
-    "code_fra": "FRA07600023",
-    "acces_autonome": "non_autonome",
-    "acces_motif": "site DIG Orange, non autonome par prudence",
-    "_umap_options": {
-     "color": "#15803D",
-     "iconClass": "Circle",
-     "iconUrl": "M/Sd"
     }
    }
   },
