@@ -228,12 +228,13 @@
    },
    "properties": {
     "name": "⛔ CONSIGNÉ — FRA07600031 — RM_EST",
-    "description": "**⛔ SITE CONSIGNÉ — accès interdit**\nCatégorie : Acces Site-Site ou Accès Deteriore Localisation de la consignation : Infrastructures aériennes Date consignation : 2025-10-31 Motif: ACCES INTERDIT : LE PLANCHER BOIS DU CLOCHER EST EN MAUVAIS ÉTAT, INTERDICTION DE MARCHER DANS LES ZONES BALISEES. RISQUE DE CHUTE.\nTOTEM 2026 passage 1 — WO-204395 — Travaux planifiés",
+    "description": "**⛔ SITE CONSIGNÉ — accès interdit**\nCatégorie : Acces Site-Site ou Accès Deteriore Localisation de la consignation : Infrastructures aériennes Date consignation : 2025-10-31 Motif: ACCES INTERDIT : LE PLANCHER BOIS DU CLOCHER EST EN MAUVAIS ÉTAT, INTERDICTION DE MARCHER DANS LES ZONES BALISEES. RISQUE DE CHUTE.\nMC à faire — WO-248263 — Activé\nTOTEM 2026 passage 1 — WO-204395 — Travaux planifiés",
     "code_fra": "FRA07600031",
     "nom_site": "RM_EST",
     "consignation": "Consignation",
     "consignation_detail": "Catégorie : Acces Site-Site ou Accès Deteriore Localisation de la consignation : Infrastructures aériennes Date consignation : 2025-10-31 Motif: ACCES INTERDIT : LE PLANCHER BOIS DU CLOCHER EST EN MAUVAIS ÉTAT, INTERDICTION DE MARCHER DANS LES ZONES BALISEES. RISQUE DE CHUTE.",
     "calques": [
+     "MC à faire",
      "TOTEM 2026 passage 1"
     ],
     "_umap_options": {
