@@ -6,6 +6,33 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.898481,
+     43.692633
+    ]
+   },
+   "properties": {
+    "name": "⛔ CONSIGNÉ — FRA00600284 — SAINT_VALLIER_DE_THIEY_DOUBLIER_FT",
+    "description": "**⛔ SITE CONSIGNÉ — accès interdit**\nCatégorie : Organes De Securite-Securite Individuelle Localisation de la consignation : Infrastructures aériennes Date consignation : 2022-05-20 Motif: MULTIPYLONE (8) : PYLONE B : INTERDICTION D ASCENSIONNER OU AJOUTER DE LA CHARGE. CABLOC CORRODE. ------ Pylône F : ASCENSION INTERDITE. BUTEE BASSE TROP BASSE. ECHELLE ETROITE ( 10,0 cm /côté) . ACCES PLATEFORME 1 TROP ETROIT IMPOSSIBLE DE FERMER LE PORTILLON SANS DESASSURAGE. PA TROP HAUT OU ENCOMBRE.GC INSTABLE ET NON CONFORME ( SOUS LISSE ABSENT COTE FH ). ECHELLE INSTABLE SUR 2 EME ET 3 EME TRONCON ( 6M SANS BARRE DE RENFORT ) . MANQUE SORTIE SOLL POUR SECURISER ACCES PALIER TRAVAIL SECURITE COLLECTIVE. RISQUE DE CHUTE DE HAUTEUR\nMC à faire — WO-248245 — Activé",
+    "code_fra": "FRA00600284",
+    "nom_site": "SAINT_VALLIER_DE_THIEY_DOUBLIER_FT",
+    "consignation": "Consignation",
+    "consignation_detail": "Catégorie : Organes De Securite-Securite Individuelle Localisation de la consignation : Infrastructures aériennes Date consignation : 2022-05-20 Motif: MULTIPYLONE (8) : PYLONE B : INTERDICTION D ASCENSIONNER OU AJOUTER DE LA CHARGE. CABLOC CORRODE. ------ Pylône F : ASCENSION INTERDITE. BUTEE BASSE TROP BASSE. ECHELLE ETROITE ( 10,0 cm /côté) . ACCES PLATEFORME 1 TROP ETROIT IMPOSSIBLE DE FERMER LE PORTILLON SANS DESASSURAGE. PA TROP HAUT OU ENCOMBRE.GC INSTABLE ET NON CONFORME ( SOUS LISSE ABSENT COTE FH ). ECHELLE INSTABLE SUR 2 EME ET 3 EME TRONCON ( 6M SANS BARRE DE RENFORT ) . MANQUE SORTIE SOLL POUR SECURISER ACCES PALIER TRAVAIL SECURITE COLLECTIVE. RISQUE DE CHUTE DE HAUTEUR",
+    "calques": [
+     "MC à faire"
+    ],
+    "_umap_options": {
+     "color": "#C0392B",
+     "iconClass": "Drop",
+     "iconUrl": "⛔",
+     "iconSize": 32
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      0.425227,
      49.443838
     ]
